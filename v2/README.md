@@ -63,6 +63,7 @@ touches the saved state. It needs a saved week without trades.
 | `run_weekly.py` | The weekly cycle above |
 | `acceptance.py` | Checks against `OUTCOME.md` (run on every PR: `python -m v2.acceptance`) |
 | `start.py`, `simulate.py`, `probe.py` | One-off opening, historical test from cash, source probe |
+| `research.py` | Train/test comparison of rule variants (2017–2021 / 2022–2026, MSCI World proxy); result in `evidence/research_rules_*.json` |
 
 ## Secrets
 
@@ -83,9 +84,19 @@ touches the saved state. It needs a saved week without trades.
   `status: verified` if the EUR line and name match.
 - **A run failed:** read the alert's log link. `RUN_BLOCKED` lines say why. Fix, then rerun manually with rehearsal off.
 
+## Research of 2026-12-14
+
+Five rule variants fixed in advance (more satellite weight, fewer and larger satellites, 12-1 momentum),
+plus one post-hoc variant without the one-per-region limit. Chosen on the training period: the current
+rules. No variant beat the benchmark in a way that holds up: all trail MSCI World by 1–3 points a year
+over 2017–2026; more concentration adds volatility and turnover, not return. Details:
+`evidence/research_rules_20261214.json`.
+
 ## Known limits
 
 - Price returns only: distributions of distributing funds (IAEX, XSMI, IQQB) are not added back.
+- Yahoo history has level breaks (the four MSCI World factor lines before 2017-06-05) and one-day spikes
+  (e.g. 2025-10-24 on IJPA, IQQ0, DBX5, DBX8, XDUK); `research.py` drops the former.
 - Yahoo is an unofficial source and Alpha Vantage likely shares its exchange feed;
   the cross-check catches wrong symbols and dates, not a shared bad print.
 - The number check proves every number exists in the facts, not that it is attached to the right item.
