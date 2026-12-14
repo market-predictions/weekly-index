@@ -1,0 +1,3320 @@
+{
+ "summary": {
+  "run": "index_second_half",
+  "from": "2023-10-25",
+  "to": "2026-12-09",
+  "weeks": 164,
+  "start_value": 100000.0,
+  "end_value": 171863.03,
+  "return_pct": 71.86,
+  "benchmark_return_pct": 70.21,
+  "max_drawdown_pct": -18.41,
+  "ann_vol_pct": 14.24,
+  "instrument_changes": 92,
+  "trades": 142,
+  "turnover_per_year_pct": 262.0,
+  "costs_eur": 1141.42,
+  "weeks_risk_off": 8,
+  "rule_checks": {
+   "max_changes_in_a_week": 2,
+   "max_satellite_weight_pct": 9.92,
+   "max_satellites_held": 5,
+   "weeks_core_outside_40_60": 2,
+   "weeks_cash_above_5pct": 14,
+   "first_week_cash_at_or_below_5pct": "2023-11-08"
+  },
+  "final_holdings": {
+   "VWCE": 585,
+   "XDEW": 126,
+   "XSMI": 84,
+   "IQQ0": 189,
+   "IS3Q": 166,
+   "XDUK": 623
+  },
+  "final_cash": 5313.26
+ },
+ "weeks": [
+  {
+   "date": "2023-10-25",
+   "nav": 99903.44,
+   "bench": 100.0,
+   "regime": "risk_off",
+   "breadth": 26.1,
+   "n_trades": 5,
+   "sats": "IS3Q,QDV5,SXRV",
+   "deferred": 0,
+   "notes": "13% parked in XEON: 0 of 3 satellite slots unfilled (risk-off)"
+  },
+  {
+   "date": "2023-11-01",
+   "nav": 100277.69,
+   "bench": 100.5294,
+   "regime": "risk_on",
+   "breadth": 39.1,
+   "n_trades": 3,
+   "sats": "IJPA,IS3Q,QDV5,SXRV",
+   "deferred": 1,
+   "notes": ""
+  },
+  {
+   "date": "2023-11-08",
+   "nav": 101844.67,
+   "bench": 102.5046,
+   "regime": "risk_on",
+   "breadth": 47.8,
+   "n_trades": 3,
+   "sats": "DBX5,IJPA,IS3Q,QDV5,SXRV",
+   "deferred": 0,
+   "notes": "buys scaled to 84% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2023-11-15",
+   "nav": 103601.95,
+   "bench": 104.4594,
+   "regime": "risk_on",
+   "breadth": 73.9,
+   "n_trades": 2,
+   "sats": "DBX5,IQQB,IS3Q,QDV5,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2023-11-22",
+   "nav": 104199.07,
+   "bench": 105.0906,
+   "regime": "risk_on",
+   "breadth": 73.9,
+   "n_trades": 0,
+   "sats": "DBX5,IQQB,IS3Q,QDV5,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2023-11-29",
+   "nav": 103773.14,
+   "bench": 104.5816,
+   "regime": "risk_on",
+   "breadth": 73.9,
+   "n_trades": 0,
+   "sats": "DBX5,IQQB,IS3Q,QDV5,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2023-12-06",
+   "nav": 105099.62,
+   "bench": 106.0069,
+   "regime": "risk_on",
+   "breadth": 87.0,
+   "n_trades": 0,
+   "sats": "DBX5,IQQB,IS3Q,QDV5,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2023-12-13",
+   "nav": 106852.06,
+   "bench": 107.8599,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 2,
+   "sats": "DBX5,IS3Q,QDV5,SXRT,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2023-12-20",
+   "nav": 107663.6,
+   "bench": 109.0409,
+   "regime": "risk_on",
+   "breadth": 95.7,
+   "n_trades": 0,
+   "sats": "DBX5,IS3Q,QDV5,SXRT,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2023-12-27",
+   "nav": 107305.94,
+   "bench": 108.2875,
+   "regime": "risk_on",
+   "breadth": 95.7,
+   "n_trades": 0,
+   "sats": "DBX5,IS3Q,QDV5,SXRT,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-01-03",
+   "nav": 107238.79,
+   "bench": 108.5522,
+   "regime": "risk_on",
+   "breadth": 95.7,
+   "n_trades": 0,
+   "sats": "DBX5,IS3Q,QDV5,SXRT,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-01-10",
+   "nav": 107707.29,
+   "bench": 109.0206,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 2,
+   "sats": "IS3Q,IS3R,QDV5,SXRT,SXRV",
+   "deferred": 0,
+   "notes": "buys scaled to 91% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2024-01-17",
+   "nav": 107623.79,
+   "bench": 108.6948,
+   "regime": "risk_on",
+   "breadth": 82.6,
+   "n_trades": 0,
+   "sats": "IS3Q,IS3R,QDV5,SXRT,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-01-24",
+   "nav": 110594.07,
+   "bench": 111.5251,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 0,
+   "sats": "IS3Q,IS3R,QDV5,SXRT,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-01-31",
+   "nav": 111243.8,
+   "bench": 112.136,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 0,
+   "sats": "IS3Q,IS3R,QDV5,SXRT,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-02-07",
+   "nav": 113915.66,
+   "bench": 114.5184,
+   "regime": "risk_on",
+   "breadth": 95.7,
+   "n_trades": 0,
+   "sats": "IS3Q,IS3R,QDV5,SXRT,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-02-14",
+   "nav": 114319.57,
+   "bench": 114.7628,
+   "regime": "risk_on",
+   "breadth": 95.7,
+   "n_trades": 0,
+   "sats": "IS3Q,IS3R,QDV5,SXRT,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-02-21",
+   "nav": 113857.72,
+   "bench": 114.4573,
+   "regime": "risk_on",
+   "breadth": 95.7,
+   "n_trades": 0,
+   "sats": "IS3Q,IS3R,QDV5,SXRT,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-02-28",
+   "nav": 115562.9,
+   "bench": 115.9845,
+   "regime": "risk_on",
+   "breadth": 95.7,
+   "n_trades": 0,
+   "sats": "IS3Q,IS3R,QDV5,SXRT,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-03-06",
+   "nav": 116560.98,
+   "bench": 116.7176,
+   "regime": "risk_on",
+   "breadth": 95.7,
+   "n_trades": 0,
+   "sats": "IS3Q,IS3R,QDV5,SXRT,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-03-13",
+   "nav": 116721.57,
+   "bench": 117.4913,
+   "regime": "risk_on",
+   "breadth": 95.7,
+   "n_trades": 2,
+   "sats": "DBX5,IS3Q,IS3R,SXRT,SXRV",
+   "deferred": 0,
+   "notes": "buys scaled to 96% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2024-03-20",
+   "nav": 117316.01,
+   "bench": 118.2244,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 0,
+   "sats": "DBX5,IS3Q,IS3R,SXRT,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-03-27",
+   "nav": 118722.42,
+   "bench": 119.609,
+   "regime": "risk_on",
+   "breadth": 95.7,
+   "n_trades": 0,
+   "sats": "DBX5,IS3Q,IS3R,SXRT,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-04-03",
+   "nav": 118887.19,
+   "bench": 119.6701,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 0,
+   "sats": "DBX5,IS3Q,IS3R,SXRT,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-04-10",
+   "nav": 118415.05,
+   "bench": 119.1611,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 0,
+   "sats": "DBX5,IS3Q,IS3R,SXRT,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-04-17",
+   "nav": 116253.15,
+   "bench": 117.0026,
+   "regime": "risk_on",
+   "breadth": 87.0,
+   "n_trades": 0,
+   "sats": "DBX5,IS3Q,IS3R,SXRT,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-04-24",
+   "nav": 116623.32,
+   "bench": 117.8782,
+   "regime": "risk_on",
+   "breadth": 95.7,
+   "n_trades": 2,
+   "sats": "DBX5,IS3Q,IS3R,QDV5,SXRT",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-05-01",
+   "nav": 117179.19,
+   "bench": 118.3466,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 0,
+   "sats": "DBX5,IS3Q,IS3R,QDV5,SXRT",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-05-08",
+   "nav": 118916.59,
+   "bench": 120.2199,
+   "regime": "risk_on",
+   "breadth": 100.0,
+   "n_trades": 0,
+   "sats": "DBX5,IS3Q,IS3R,QDV5,SXRT",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-05-15",
+   "nav": 120337.46,
+   "bench": 121.5435,
+   "regime": "risk_on",
+   "breadth": 95.7,
+   "n_trades": 0,
+   "sats": "DBX5,IS3Q,IS3R,QDV5,SXRT",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-05-22",
+   "nav": 120865.54,
+   "bench": 122.0525,
+   "regime": "risk_on",
+   "breadth": 95.7,
+   "n_trades": 0,
+   "sats": "DBX5,IS3Q,IS3R,QDV5,SXRT",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-05-29",
+   "nav": 120205.06,
+   "bench": 120.8308,
+   "regime": "risk_on",
+   "breadth": 95.7,
+   "n_trades": 0,
+   "sats": "DBX5,IS3Q,IS3R,QDV5,SXRT",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-06-05",
+   "nav": 120809.72,
+   "bench": 121.6453,
+   "regime": "risk_on",
+   "breadth": 95.7,
+   "n_trades": 0,
+   "sats": "DBX5,IS3Q,IS3R,QDV5,SXRT",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-06-12",
+   "nav": 123082.78,
+   "bench": 123.5797,
+   "regime": "risk_on",
+   "breadth": 95.7,
+   "n_trades": 2,
+   "sats": "DBX5,IS3Q,IS3R,QDV5,SXRV",
+   "deferred": 0,
+   "notes": "buys scaled to 96% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2024-06-19",
+   "nav": 125142.6,
+   "bench": 124.8422,
+   "regime": "risk_on",
+   "breadth": 95.7,
+   "n_trades": 0,
+   "sats": "DBX5,IS3Q,IS3R,QDV5,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-06-26",
+   "nav": 124860.57,
+   "bench": 124.9847,
+   "regime": "risk_on",
+   "breadth": 95.7,
+   "n_trades": 0,
+   "sats": "DBX5,IS3Q,IS3R,QDV5,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-07-03",
+   "nav": 125549.55,
+   "bench": 125.3513,
+   "regime": "risk_on",
+   "breadth": 95.7,
+   "n_trades": 0,
+   "sats": "DBX5,IS3Q,IS3R,QDV5,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-07-10",
+   "nav": 127136.7,
+   "bench": 126.6748,
+   "regime": "risk_on",
+   "breadth": 95.7,
+   "n_trades": 0,
+   "sats": "DBX5,IS3Q,IS3R,QDV5,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-07-17",
+   "nav": 125311.17,
+   "bench": 125.8196,
+   "regime": "risk_on",
+   "breadth": 95.7,
+   "n_trades": 0,
+   "sats": "DBX5,IS3Q,IS3R,QDV5,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-07-24",
+   "nav": 122965.46,
+   "bench": 123.9055,
+   "regime": "risk_on",
+   "breadth": 95.7,
+   "n_trades": 0,
+   "sats": "DBX5,IS3Q,IS3R,QDV5,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-07-31",
+   "nav": 124833.71,
+   "bench": 125.7381,
+   "regime": "risk_on",
+   "breadth": 95.7,
+   "n_trades": 0,
+   "sats": "DBX5,IS3Q,IS3R,QDV5,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-08-07",
+   "nav": 118688.9,
+   "bench": 119.6294,
+   "regime": "risk_on",
+   "breadth": 78.3,
+   "n_trades": 0,
+   "sats": "DBX5,IS3Q,IS3R,QDV5,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-08-14",
+   "nav": 120931.48,
+   "bench": 121.7064,
+   "regime": "risk_on",
+   "breadth": 82.6,
+   "n_trades": 0,
+   "sats": "DBX5,IS3Q,IS3R,QDV5,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-08-21",
+   "nav": 123333.47,
+   "bench": 124.1295,
+   "regime": "risk_on",
+   "breadth": 95.7,
+   "n_trades": 0,
+   "sats": "DBX5,IS3Q,IS3R,QDV5,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-08-28",
+   "nav": 123230.89,
+   "bench": 124.2517,
+   "regime": "risk_on",
+   "breadth": 87.0,
+   "n_trades": 0,
+   "sats": "DBX5,IS3Q,IS3R,QDV5,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-09-04",
+   "nav": 121891.65,
+   "bench": 123.3557,
+   "regime": "risk_on",
+   "breadth": 87.0,
+   "n_trades": 2,
+   "sats": "DBX5,IQQ0,IS3Q,IS3R,QDV5",
+   "deferred": 0,
+   "notes": "buys scaled to 93% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2024-09-11",
+   "nav": 120510.31,
+   "bench": 121.9711,
+   "regime": "risk_on",
+   "breadth": 87.0,
+   "n_trades": 2,
+   "sats": "DBX5,IQQ0,IS3Q,QDV5,SXR1",
+   "deferred": 0,
+   "notes": "buys scaled to 96% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2024-09-18",
+   "nav": 122696.52,
+   "bench": 124.5368,
+   "regime": "risk_on",
+   "breadth": 87.0,
+   "n_trades": 0,
+   "sats": "DBX5,IQQ0,IS3Q,QDV5,SXR1",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-09-25",
+   "nav": 125074.12,
+   "bench": 126.7359,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 0,
+   "sats": "DBX5,IQQ0,IS3Q,QDV5,SXR1",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-10-02",
+   "nav": 126217.28,
+   "bench": 128.4871,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 2,
+   "sats": "DBX5,ICGA,IQQ0,QDV5,SXR1",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-10-09",
+   "nav": 126579.43,
+   "bench": 129.831,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 0,
+   "sats": "DBX5,ICGA,IQQ0,QDV5,SXR1",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-10-16",
+   "nav": 127518.73,
+   "bench": 131.0527,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 2,
+   "sats": "DBX5,ICGA,IQQ0,SXR1,SXR8",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-10-23",
+   "nav": 127814.38,
+   "bench": 131.1953,
+   "regime": "risk_on",
+   "breadth": 87.0,
+   "n_trades": 2,
+   "sats": "DBX5,ICGA,IS3R,SXR1,SXR8",
+   "deferred": 0,
+   "notes": "buys scaled to 96% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2024-10-30",
+   "nav": 126733.95,
+   "bench": 130.5844,
+   "regime": "risk_on",
+   "breadth": 87.0,
+   "n_trades": 0,
+   "sats": "DBX5,ICGA,IS3R,SXR1,SXR8",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-11-06",
+   "nav": 128749.17,
+   "bench": 132.7835,
+   "regime": "risk_on",
+   "breadth": 82.6,
+   "n_trades": 0,
+   "sats": "DBX5,ICGA,IS3R,SXR1,SXR8",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-11-13",
+   "nav": 130811.47,
+   "bench": 135.451,
+   "regime": "risk_on",
+   "breadth": 73.9,
+   "n_trades": 0,
+   "sats": "DBX5,ICGA,IS3R,SXR1,SXR8",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-11-20",
+   "nav": 129829.25,
+   "bench": 134.1886,
+   "regime": "risk_on",
+   "breadth": 73.9,
+   "n_trades": 0,
+   "sats": "DBX5,ICGA,IS3R,SXR1,SXR8",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-11-27",
+   "nav": 130771.09,
+   "bench": 135.899,
+   "regime": "risk_on",
+   "breadth": 73.9,
+   "n_trades": 1,
+   "sats": "DBX5,ICGA,IS3R,SXR1,SXR8",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-12-04",
+   "nav": 133239.51,
+   "bench": 138.5258,
+   "regime": "risk_on",
+   "breadth": 87.0,
+   "n_trades": 3,
+   "sats": "DBX5,ICGA,IS3R,SXR1,SXR8",
+   "deferred": 0,
+   "notes": "buys scaled to 95% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2024-12-11",
+   "nav": 133843.91,
+   "bench": 139.1774,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 0,
+   "sats": "DBX5,ICGA,IS3R,SXR1,SXR8",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-12-18",
+   "nav": 133079.75,
+   "bench": 138.2407,
+   "regime": "risk_on",
+   "breadth": 82.6,
+   "n_trades": 0,
+   "sats": "DBX5,ICGA,IS3R,SXR1,SXR8",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2024-12-25",
+   "nav": 131625.75,
+   "bench": 136.1841,
+   "regime": "risk_on",
+   "breadth": 73.9,
+   "n_trades": 0,
+   "sats": "DBX5,ICGA,IS3R,SXR1,SXR8",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2025-01-01",
+   "nav": 131063.81,
+   "bench": 135.6343,
+   "regime": "risk_on",
+   "breadth": 73.9,
+   "n_trades": 0,
+   "sats": "DBX5,ICGA,IS3R,SXR1,SXR8",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2025-01-08",
+   "nav": 132373.95,
+   "bench": 137.4465,
+   "regime": "risk_on",
+   "breadth": 82.6,
+   "n_trades": 0,
+   "sats": "DBX5,ICGA,IS3R,SXR1,SXR8",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2025-01-15",
+   "nav": 132514.24,
+   "bench": 137.8334,
+   "regime": "risk_on",
+   "breadth": 78.3,
+   "n_trades": 2,
+   "sats": "DBX5,EXS1,ICGA,IS3R,SXR8",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2025-01-22",
+   "nav": 134820.74,
+   "bench": 139.9715,
+   "regime": "risk_on",
+   "breadth": 87.0,
+   "n_trades": 0,
+   "sats": "DBX5,EXS1,ICGA,IS3R,SXR8",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2025-01-29",
+   "nav": 134736.88,
+   "bench": 139.6253,
+   "regime": "risk_on",
+   "breadth": 87.0,
+   "n_trades": 0,
+   "sats": "DBX5,EXS1,ICGA,IS3R,SXR8",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2025-02-05",
+   "nav": 135228.59,
+   "bench": 139.8697,
+   "regime": "risk_on",
+   "breadth": 87.0,
+   "n_trades": 0,
+   "sats": "DBX5,EXS1,ICGA,IS3R,SXR8",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2025-02-12",
+   "nav": 137039.79,
+   "bench": 140.8064,
+   "regime": "risk_on",
+   "breadth": 87.0,
+   "n_trades": 2,
+   "sats": "EXS1,ICGA,IS3R,SXR8,SXRT",
+   "deferred": 0,
+   "notes": "buys scaled to 99% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2025-02-19",
+   "nav": 138915.98,
+   "bench": 142.5372,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 0,
+   "sats": "EXS1,ICGA,IS3R,SXR8,SXRT",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2025-02-26",
+   "nav": 137330.56,
+   "bench": 139.7068,
+   "regime": "risk_on",
+   "breadth": 87.0,
+   "n_trades": 0,
+   "sats": "EXS1,ICGA,IS3R,SXR8,SXRT",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2025-03-05",
+   "nav": 131819.15,
+   "bench": 132.6614,
+   "regime": "risk_on",
+   "breadth": 60.9,
+   "n_trades": 2,
+   "sats": "EXS1,ICGA,IS3R,SXRT,XDUK",
+   "deferred": 0,
+   "notes": "buys scaled to 95% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2025-03-12",
+   "nav": 128372.5,
+   "bench": 128.6907,
+   "regime": "risk_off",
+   "breadth": 39.1,
+   "n_trades": 3,
+   "sats": "EXS1,ICGA,SXRT",
+   "deferred": 1,
+   "notes": "13% parked in XEON: 0 of 3 satellite slots unfilled (risk-off)"
+  },
+  {
+   "date": "2025-03-19",
+   "nav": 130845.96,
+   "bench": 130.788,
+   "regime": "risk_on",
+   "breadth": 47.8,
+   "n_trades": 3,
+   "sats": "EXS1,ICGA,SXRT,XDUK,XSMI",
+   "deferred": 0,
+   "notes": "buys scaled to 61% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2025-03-26",
+   "nav": 130777.93,
+   "bench": 132.3763,
+   "regime": "risk_on",
+   "breadth": 52.2,
+   "n_trades": 2,
+   "sats": "EXS1,ICGA,SXRT,XDUK,XSMI",
+   "deferred": 0,
+   "notes": "buys scaled to 49% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2025-04-02",
+   "nav": 128123.38,
+   "bench": 129.607,
+   "regime": "risk_off",
+   "breadth": 34.8,
+   "n_trades": 3,
+   "sats": "EXS1,ICGA,SXRT",
+   "deferred": 1,
+   "notes": "13% parked in XEON: 0 of 3 satellite slots unfilled (risk-off)"
+  },
+  {
+   "date": "2025-04-09",
+   "nav": 113335.87,
+   "bench": 112.5025,
+   "regime": "risk_off",
+   "breadth": 0.0,
+   "n_trades": 2,
+   "sats": "EXS1,ICGA,SXRT",
+   "deferred": 0,
+   "notes": "13% parked in XEON: 0 of 3 satellite slots unfilled (risk-off) | buys scaled to 49% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2025-04-16",
+   "nav": 119153.25,
+   "bench": 119.0185,
+   "regime": "risk_off",
+   "breadth": 4.3,
+   "n_trades": 4,
+   "sats": "EXS1",
+   "deferred": 0,
+   "notes": "29% parked in XEON: 2 of 3 satellite slots unfilled (risk-off) | buys scaled to 95% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2025-04-23",
+   "nav": 120383.03,
+   "bench": 120.5661,
+   "regime": "risk_off",
+   "breadth": 21.7,
+   "n_trades": 3,
+   "sats": "EXS1,ICGA,XDUK",
+   "deferred": 0,
+   "notes": "13% parked in XEON: 0 of 3 satellite slots unfilled (risk-off) | buys scaled to 92% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2025-04-30",
+   "nav": 122379.92,
+   "bench": 123.3354,
+   "regime": "risk_off",
+   "breadth": 26.1,
+   "n_trades": 0,
+   "sats": "EXS1,ICGA,XDUK",
+   "deferred": 0,
+   "notes": "13% parked in XEON: 0 of 3 satellite slots unfilled (risk-off)"
+  },
+  {
+   "date": "2025-05-07",
+   "nav": 124212.98,
+   "bench": 125.3716,
+   "regime": "risk_on",
+   "breadth": 43.5,
+   "n_trades": 3,
+   "sats": "EXS1,ICGA,SXRT,XDUK",
+   "deferred": 1,
+   "notes": ""
+  },
+  {
+   "date": "2025-05-14",
+   "nav": 129099.89,
+   "bench": 131.8061,
+   "regime": "risk_on",
+   "breadth": 65.2,
+   "n_trades": 3,
+   "sats": "EXS1,IAEX,ICGA,SXRT,XDUK",
+   "deferred": 0,
+   "notes": "buys scaled to 73% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2025-05-21",
+   "nav": 129549.78,
+   "bench": 131.6636,
+   "regime": "risk_on",
+   "breadth": 65.2,
+   "n_trades": 1,
+   "sats": "EXS1,IAEX,ICGA,SXRT,XDUK",
+   "deferred": 0,
+   "notes": "buys scaled to 38% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2025-05-28",
+   "nav": 128903.9,
+   "bench": 131.5211,
+   "regime": "risk_on",
+   "breadth": 65.2,
+   "n_trades": 0,
+   "sats": "EXS1,IAEX,ICGA,SXRT,XDUK",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2025-06-04",
+   "nav": 129529.3,
+   "bench": 131.9283,
+   "regime": "risk_on",
+   "breadth": 60.9,
+   "n_trades": 0,
+   "sats": "EXS1,IAEX,ICGA,SXRT,XDUK",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2025-06-11",
+   "nav": 130079.17,
+   "bench": 132.7225,
+   "regime": "risk_on",
+   "breadth": 65.2,
+   "n_trades": 0,
+   "sats": "EXS1,IAEX,ICGA,SXRT,XDUK",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2025-06-18",
+   "nav": 127952.47,
+   "bench": 131.0935,
+   "regime": "risk_on",
+   "breadth": 56.5,
+   "n_trades": 0,
+   "sats": "EXS1,IAEX,ICGA,SXRT,XDUK",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2025-06-25",
+   "nav": 128241.75,
+   "bench": 131.4193,
+   "regime": "risk_on",
+   "breadth": 56.5,
+   "n_trades": 2,
+   "sats": "EXS1,ICGA,SXR1,SXRT,XDUK",
+   "deferred": 0,
+   "notes": "buys scaled to 82% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2025-07-02",
+   "nav": 128669.22,
+   "bench": 132.2745,
+   "regime": "risk_on",
+   "breadth": 69.6,
+   "n_trades": 0,
+   "sats": "EXS1,ICGA,SXR1,SXRT,XDUK",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2025-07-09",
+   "nav": 130137.29,
+   "bench": 133.4759,
+   "regime": "risk_on",
+   "breadth": 60.9,
+   "n_trades": 0,
+   "sats": "EXS1,ICGA,SXR1,SXRT,XDUK",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2025-07-16",
+   "nav": 129472.29,
+   "bench": 132.7632,
+   "regime": "risk_on",
+   "breadth": 56.5,
+   "n_trades": 0,
+   "sats": "EXS1,ICGA,SXR1,SXRT,XDUK",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2025-07-23",
+   "nav": 132086.3,
+   "bench": 135.4714,
+   "regime": "risk_on",
+   "breadth": 73.9,
+   "n_trades": 0,
+   "sats": "EXS1,ICGA,SXR1,SXRT,XDUK",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2025-07-30",
+   "nav": 133933.44,
+   "bench": 138.1592,
+   "regime": "risk_on",
+   "breadth": 78.3,
+   "n_trades": 0,
+   "sats": "EXS1,ICGA,SXR1,SXRT,XDUK",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2025-08-06",
+   "nav": 131942.41,
+   "bench": 135.8786,
+   "regime": "risk_on",
+   "breadth": 65.2,
+   "n_trades": 2,
+   "sats": "DBX5,EXS1,ICGA,SXR1,XDUK",
+   "deferred": 0,
+   "notes": "buys scaled to 94% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2025-08-13",
+   "nav": 134076.78,
+   "bench": 137.752,
+   "regime": "risk_on",
+   "breadth": 73.9,
+   "n_trades": 0,
+   "sats": "DBX5,EXS1,ICGA,SXR1,XDUK",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2025-08-20",
+   "nav": 133671.25,
+   "bench": 137.528,
+   "regime": "risk_on",
+   "breadth": 73.9,
+   "n_trades": 0,
+   "sats": "DBX5,EXS1,ICGA,SXR1,XDUK",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2025-08-27",
+   "nav": 134970.89,
+   "bench": 139.2995,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 0,
+   "sats": "DBX5,EXS1,ICGA,SXR1,XDUK",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2025-09-03",
+   "nav": 133532.41,
+   "bench": 137.752,
+   "regime": "risk_on",
+   "breadth": 78.3,
+   "n_trades": 2,
+   "sats": "DBX5,ICGA,SXR1,SXRV,XDUK",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2025-09-10",
+   "nav": 136090.05,
+   "bench": 139.8697,
+   "regime": "risk_on",
+   "breadth": 82.6,
+   "n_trades": 2,
+   "sats": "DBX5,DBX8,ICGA,SXR1,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2025-09-17",
+   "nav": 136981.39,
+   "bench": 140.1344,
+   "regime": "risk_on",
+   "breadth": 82.6,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,ICGA,SXR1,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2025-09-24",
+   "nav": 138388.8,
+   "bench": 141.8652,
+   "regime": "risk_on",
+   "breadth": 87.0,
+   "n_trades": 2,
+   "sats": "DBX5,DBX8,EMIM,ICGA,SXRV",
+   "deferred": 0,
+   "notes": "buys scaled to 88% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2025-10-01",
+   "nav": 139751.38,
+   "bench": 143.0462,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,EMIM,ICGA,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2025-10-08",
+   "nav": 142753.66,
+   "bench": 145.7544,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,EMIM,ICGA,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2025-10-15",
+   "nav": 141290.1,
+   "bench": 144.2476,
+   "regime": "risk_on",
+   "breadth": 95.7,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,EMIM,ICGA,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2025-10-22",
+   "nav": 142567.89,
+   "bench": 144.9603,
+   "regime": "risk_on",
+   "breadth": 95.7,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,EMIM,ICGA,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2025-10-29",
+   "nav": 147065.07,
+   "bench": 148.2386,
+   "regime": "risk_on",
+   "breadth": 95.7,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,EMIM,ICGA,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2025-11-05",
+   "nav": 146550.46,
+   "bench": 148.0961,
+   "regime": "risk_on",
+   "breadth": 95.7,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,EMIM,ICGA,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2025-11-12",
+   "nav": 146230.62,
+   "bench": 148.3812,
+   "regime": "risk_on",
+   "breadth": 95.7,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,EMIM,ICGA,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2025-11-19",
+   "nav": 141417.33,
+   "bench": 143.9422,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,EMIM,ICGA,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2025-11-26",
+   "nav": 143767.76,
+   "bench": 147.0373,
+   "regime": "risk_on",
+   "breadth": 100.0,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,EMIM,ICGA,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2025-12-03",
+   "nav": 143628.29,
+   "bench": 146.7929,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 2,
+   "sats": "DBX5,DBX8,EMIM,IQQB,SXRV",
+   "deferred": 0,
+   "notes": "buys scaled to 94% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2025-12-10",
+   "nav": 144289.88,
+   "bench": 147.3427,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 2,
+   "sats": "DBX5,DBX8,IQQB,IS3S,SXRV",
+   "deferred": 0,
+   "notes": "buys scaled to 87% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2025-12-17",
+   "nav": 140384.72,
+   "bench": 144.3698,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 2,
+   "sats": "DBX5,DBX8,IQQB,IS3S,XDUK",
+   "deferred": 0,
+   "notes": "buys scaled to 98% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2025-12-24",
+   "nav": 143315.94,
+   "bench": 147.3223,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,IQQB,IS3S,XDUK",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2025-12-31",
+   "nav": 145228.65,
+   "bench": 148.0554,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,IQQB,IS3S,XDUK",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2026-01-07",
+   "nav": 149679.65,
+   "bench": 150.6821,
+   "regime": "risk_on",
+   "breadth": 95.7,
+   "n_trades": 1,
+   "sats": "DBX5,DBX8,IQQB,IS3S,XDUK",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2026-01-14",
+   "nav": 150614.68,
+   "bench": 151.0894,
+   "regime": "risk_on",
+   "breadth": 95.7,
+   "n_trades": 4,
+   "sats": "DBX5,DBX8,IQQB,IS3S,XDUK",
+   "deferred": 0,
+   "notes": "buys scaled to 97% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2026-01-21",
+   "nav": 151247.46,
+   "bench": 149.664,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,IQQB,IS3S,XDUK",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2026-01-28",
+   "nav": 153648.3,
+   "bench": 150.0509,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,IQQB,IS3S,XDUK",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2026-02-04",
+   "nav": 154245.09,
+   "bench": 150.4378,
+   "regime": "risk_on",
+   "breadth": 95.7,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,IQQB,IS3S,XDUK",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2026-02-11",
+   "nav": 157089.1,
+   "bench": 151.7817,
+   "regime": "risk_on",
+   "breadth": 95.7,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,IQQB,IS3S,XDUK",
+   "deferred": 0,
+   "notes": "buys scaled to 0% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2026-02-18",
+   "nav": 158282.93,
+   "bench": 152.2093,
+   "regime": "risk_on",
+   "breadth": 95.7,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,IQQB,IS3S,XDUK",
+   "deferred": 0,
+   "notes": "buys scaled to 0% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2026-02-25",
+   "nav": 161958.1,
+   "bench": 153.594,
+   "regime": "risk_on",
+   "breadth": 95.7,
+   "n_trades": 2,
+   "sats": "DBX5,DBX8,IQQB,IS3S,XDUK",
+   "deferred": 0,
+   "notes": "buys scaled to 65% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2026-03-04",
+   "nav": 157969.12,
+   "bench": 152.0057,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,IQQB,IS3S,XDUK",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2026-03-11",
+   "nav": 156982.16,
+   "bench": 150.6821,
+   "regime": "risk_on",
+   "breadth": 87.0,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,IQQB,IS3S,XDUK",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2026-03-18",
+   "nav": 156537.5,
+   "bench": 149.4604,
+   "regime": "risk_on",
+   "breadth": 87.0,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,IQQB,IS3S,XDUK",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2026-03-25",
+   "nav": 154245.36,
+   "bench": 147.302,
+   "regime": "risk_on",
+   "breadth": 87.0,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,IQQB,IS3S,XDUK",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2026-04-01",
+   "nav": 154806.24,
+   "bench": 147.526,
+   "regime": "risk_on",
+   "breadth": 82.6,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,IQQB,IS3S,XDUK",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2026-04-08",
+   "nav": 159030.55,
+   "bench": 150.7636,
+   "regime": "risk_on",
+   "breadth": 87.0,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,IQQB,IS3S,XDUK",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2026-04-15",
+   "nav": 162468.31,
+   "bench": 153.5125,
+   "regime": "risk_on",
+   "breadth": 82.6,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,IQQB,IS3S,XDUK",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2026-04-22",
+   "nav": 165832.56,
+   "bench": 156.1596,
+   "regime": "risk_on",
+   "breadth": 87.0,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,IQQB,IS3S,XDUK",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2026-04-29",
+   "nav": 165643.0,
+   "bench": 155.8949,
+   "regime": "risk_on",
+   "breadth": 82.6,
+   "n_trades": 2,
+   "sats": "DBX5,DBX8,EMIM,IQQB,IS3S",
+   "deferred": 0,
+   "notes": "buys scaled to 91% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2026-05-06",
+   "nav": 173852.46,
+   "bench": 160.9245,
+   "regime": "risk_on",
+   "breadth": 87.0,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,EMIM,IQQB,IS3S",
+   "deferred": 0,
+   "notes": "buys scaled to 0% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2026-05-13",
+   "nav": 174866.61,
+   "bench": 162.024,
+   "regime": "risk_on",
+   "breadth": 82.6,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,EMIM,IQQB,IS3S",
+   "deferred": 0,
+   "notes": "buys scaled to 0% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2026-05-20",
+   "nav": 173669.42,
+   "bench": 162.6553,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 2,
+   "sats": "DBX5,DBX8,EMIM,IS3S,SXRV",
+   "deferred": 0,
+   "notes": "buys scaled to 93% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2026-05-27",
+   "nav": 180051.79,
+   "bench": 165.1395,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 2,
+   "sats": "DBX5,DBX8,EMIM,IS3S,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2026-06-03",
+   "nav": 184512.55,
+   "bench": 167.1146,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 1,
+   "sats": "DBX5,DBX8,EMIM,IS3S,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2026-06-10",
+   "nav": 175992.96,
+   "bench": 162.1258,
+   "regime": "risk_on",
+   "breadth": 82.6,
+   "n_trades": 3,
+   "sats": "DBX5,DBX8,EMIM,IS3S,SXRV",
+   "deferred": 0,
+   "notes": "buys scaled to 79% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2026-06-17",
+   "nav": 184756.49,
+   "bench": 167.6237,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,EMIM,IS3S,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2026-06-24",
+   "nav": 183863.9,
+   "bench": 167.7866,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,EMIM,IS3S,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2026-07-01",
+   "nav": 184302.77,
+   "bench": 168.9473,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,EMIM,IS3S,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2026-07-08",
+   "nav": 179605.23,
+   "bench": 166.7481,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,EMIM,IS3S,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2026-07-15",
+   "nav": 180655.64,
+   "bench": 168.8047,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,EMIM,IS3S,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2026-07-22",
+   "nav": 180792.86,
+   "bench": 168.3975,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,EMIM,IS3S,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2026-07-29",
+   "nav": 173561.81,
+   "bench": 165.3431,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 3,
+   "sats": "DBX5,DBX8,IS3S",
+   "deferred": 2,
+   "notes": ""
+  },
+  {
+   "date": "2026-08-05",
+   "nav": 180497.33,
+   "bench": 171.0853,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 4,
+   "sats": "DBX5,DBX8,IS3S,SXRT,ZPRR",
+   "deferred": 0,
+   "notes": "buys scaled to 40% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2026-08-12",
+   "nav": 182180.56,
+   "bench": 171.8591,
+   "regime": "risk_on",
+   "breadth": 87.0,
+   "n_trades": 4,
+   "sats": "DBX5,DBX8,IS3S,SXRT,ZPRR",
+   "deferred": 0,
+   "notes": "buys scaled to 67% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2026-08-19",
+   "nav": 179691.15,
+   "bench": 169.5174,
+   "regime": "risk_on",
+   "breadth": 87.0,
+   "n_trades": 4,
+   "sats": "DBX5,DBX8,IS3S,SXRT,ZPRR",
+   "deferred": 0,
+   "notes": "buys scaled to 82% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2026-08-26",
+   "nav": 180430.77,
+   "bench": 169.5581,
+   "regime": "risk_on",
+   "breadth": 87.0,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,IS3S,SXRT,ZPRR",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2026-09-02",
+   "nav": 180509.98,
+   "bench": 169.8432,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,IS3S,SXRT,ZPRR",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2026-09-09",
+   "nav": 181506.54,
+   "bench": 169.2323,
+   "regime": "risk_on",
+   "breadth": 87.0,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,IS3S,SXRT,ZPRR",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2026-09-16",
+   "nav": 180266.17,
+   "bench": 169.3138,
+   "regime": "risk_on",
+   "breadth": 87.0,
+   "n_trades": 2,
+   "sats": "DBX5,DBX8,IJPA,IS3S,ZPRR",
+   "deferred": 0,
+   "notes": "buys scaled to 95% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2026-09-23",
+   "nav": 184602.02,
+   "bench": 173.1216,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 2,
+   "sats": "DBX5,DBX8,IJPA,IS3S,SXRV",
+   "deferred": 0,
+   "notes": "buys scaled to 89% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2026-09-30",
+   "nav": 184274.71,
+   "bench": 172.8569,
+   "regime": "risk_on",
+   "breadth": 87.0,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,IJPA,IS3S,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2026-10-07",
+   "nav": 187903.61,
+   "bench": 176.0538,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,IJPA,IS3S,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2026-10-14",
+   "nav": 184271.87,
+   "bench": 175.6058,
+   "regime": "risk_on",
+   "breadth": 91.3,
+   "n_trades": 0,
+   "sats": "DBX5,DBX8,IJPA,IS3S,SXRV",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2026-10-21",
+   "nav": 181999.98,
+   "bench": 174.4248,
+   "regime": "risk_on",
+   "breadth": 87.0,
+   "n_trades": 2,
+   "sats": "DBX5,IJPA,IQQB,IS3S,SXRV",
+   "deferred": 0,
+   "notes": "buys scaled to 97% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2026-10-28",
+   "nav": 179613.74,
+   "bench": 175.056,
+   "regime": "risk_on",
+   "breadth": 87.0,
+   "n_trades": 2,
+   "sats": "DBX5,IJPA,IS3Q,IS3S,SXRV",
+   "deferred": 0,
+   "notes": "buys scaled to 78% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2026-11-04",
+   "nav": 175535.6,
+   "bench": 172.9383,
+   "regime": "risk_on",
+   "breadth": 78.3,
+   "n_trades": 3,
+   "sats": "DBX5,IJPA,IS3Q,IS3S,XDEW",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2026-11-11",
+   "nav": 177024.39,
+   "bench": 174.0175,
+   "regime": "risk_on",
+   "breadth": 87.0,
+   "n_trades": 2,
+   "sats": "DBX5,IS3Q,IS3S,XDEW,XSMI",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2026-11-18",
+   "nav": 170705.9,
+   "bench": 168.316,
+   "regime": "risk_on",
+   "breadth": 73.9,
+   "n_trades": 2,
+   "sats": "IQQ0,IS3Q,IS3S,XDEW,XSMI",
+   "deferred": 0,
+   "notes": ""
+  },
+  {
+   "date": "2026-11-25",
+   "nav": 165600.07,
+   "bench": 161.5964,
+   "regime": "risk_off",
+   "breadth": 30.4,
+   "n_trades": 3,
+   "sats": "IQQ0,XDEW,XSMI",
+   "deferred": 1,
+   "notes": "13% parked in XEON: 0 of 3 satellite slots unfilled (risk-off)"
+  },
+  {
+   "date": "2026-12-02",
+   "nav": 174041.61,
+   "bench": 173.1216,
+   "regime": "risk_on",
+   "breadth": 73.9,
+   "n_trades": 3,
+   "sats": "IQQ0,IS3Q,XDEW,XDUK,XSMI",
+   "deferred": 0,
+   "notes": "buys scaled to 69% of target by the cash/deployment limit"
+  },
+  {
+   "date": "2026-12-09",
+   "nav": 171863.03,
+   "bench": 170.2097,
+   "regime": "risk_on",
+   "breadth": 69.6,
+   "n_trades": 3,
+   "sats": "IQQ0,IS3Q,XDEW,XDUK,XSMI",
+   "deferred": 0,
+   "notes": "buys scaled to 89% of target by the cash/deployment limit"
+  }
+ ],
+ "checks": [
+  {
+   "date": "2023-10-25",
+   "opening": true,
+   "changes": 5,
+   "max_sat_weight": 0.08,
+   "n_sats": 3,
+   "core_weight": 0.5997,
+   "cash_weight": 0.0335
+  },
+  {
+   "date": "2023-11-01",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.08,
+   "n_sats": 4,
+   "core_weight": 0.5701,
+   "cash_weight": 0.1124
+  },
+  {
+   "date": "2023-11-08",
+   "opening": false,
+   "changes": 1,
+   "max_sat_weight": 0.0802,
+   "n_sats": 5,
+   "core_weight": 0.5724,
+   "cash_weight": 0.0412
+  },
+  {
+   "date": "2023-11-15",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.0804,
+   "n_sats": 5,
+   "core_weight": 0.5734,
+   "cash_weight": 0.0397
+  },
+  {
+   "date": "2023-11-22",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0805,
+   "n_sats": 5,
+   "core_weight": 0.5736,
+   "cash_weight": 0.0395
+  },
+  {
+   "date": "2023-11-29",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0801,
+   "n_sats": 5,
+   "core_weight": 0.5731,
+   "cash_weight": 0.0397
+  },
+  {
+   "date": "2023-12-06",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0801,
+   "n_sats": 5,
+   "core_weight": 0.5736,
+   "cash_weight": 0.0392
+  },
+  {
+   "date": "2023-12-13",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.0816,
+   "n_sats": 5,
+   "core_weight": 0.5741,
+   "cash_weight": 0.0361
+  },
+  {
+   "date": "2023-12-20",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0813,
+   "n_sats": 5,
+   "core_weight": 0.576,
+   "cash_weight": 0.0359
+  },
+  {
+   "date": "2023-12-27",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0815,
+   "n_sats": 5,
+   "core_weight": 0.5739,
+   "cash_weight": 0.036
+  },
+  {
+   "date": "2024-01-03",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0826,
+   "n_sats": 5,
+   "core_weight": 0.5757,
+   "cash_weight": 0.036
+  },
+  {
+   "date": "2024-01-10",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.0829,
+   "n_sats": 5,
+   "core_weight": 0.5756,
+   "cash_weight": 0.0304
+  },
+  {
+   "date": "2024-01-17",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0833,
+   "n_sats": 5,
+   "core_weight": 0.5744,
+   "cash_weight": 0.0304
+  },
+  {
+   "date": "2024-01-24",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0831,
+   "n_sats": 5,
+   "core_weight": 0.5735,
+   "cash_weight": 0.0296
+  },
+  {
+   "date": "2024-01-31",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0829,
+   "n_sats": 5,
+   "core_weight": 0.5733,
+   "cash_weight": 0.0294
+  },
+  {
+   "date": "2024-02-07",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.083,
+   "n_sats": 5,
+   "core_weight": 0.5717,
+   "cash_weight": 0.0288
+  },
+  {
+   "date": "2024-02-14",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0829,
+   "n_sats": 5,
+   "core_weight": 0.5709,
+   "cash_weight": 0.0287
+  },
+  {
+   "date": "2024-02-21",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0833,
+   "n_sats": 5,
+   "core_weight": 0.5717,
+   "cash_weight": 0.0288
+  },
+  {
+   "date": "2024-02-28",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0816,
+   "n_sats": 5,
+   "core_weight": 0.5708,
+   "cash_weight": 0.0283
+  },
+  {
+   "date": "2024-03-06",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0824,
+   "n_sats": 5,
+   "core_weight": 0.5695,
+   "cash_weight": 0.0281
+  },
+  {
+   "date": "2024-03-13",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.0819,
+   "n_sats": 5,
+   "core_weight": 0.5724,
+   "cash_weight": 0.0301
+  },
+  {
+   "date": "2024-03-20",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0821,
+   "n_sats": 5,
+   "core_weight": 0.5731,
+   "cash_weight": 0.0299
+  },
+  {
+   "date": "2024-03-27",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0816,
+   "n_sats": 5,
+   "core_weight": 0.5729,
+   "cash_weight": 0.0296
+  },
+  {
+   "date": "2024-04-03",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0814,
+   "n_sats": 5,
+   "core_weight": 0.5724,
+   "cash_weight": 0.0295
+  },
+  {
+   "date": "2024-04-10",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0812,
+   "n_sats": 5,
+   "core_weight": 0.5723,
+   "cash_weight": 0.0297
+  },
+  {
+   "date": "2024-04-17",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0816,
+   "n_sats": 5,
+   "core_weight": 0.5724,
+   "cash_weight": 0.0302
+  },
+  {
+   "date": "2024-04-24",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.0813,
+   "n_sats": 5,
+   "core_weight": 0.5748,
+   "cash_weight": 0.0303
+  },
+  {
+   "date": "2024-05-01",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0812,
+   "n_sats": 5,
+   "core_weight": 0.5744,
+   "cash_weight": 0.0301
+  },
+  {
+   "date": "2024-05-08",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0814,
+   "n_sats": 5,
+   "core_weight": 0.5749,
+   "cash_weight": 0.0297
+  },
+  {
+   "date": "2024-05-15",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0814,
+   "n_sats": 5,
+   "core_weight": 0.5744,
+   "cash_weight": 0.0293
+  },
+  {
+   "date": "2024-05-22",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0814,
+   "n_sats": 5,
+   "core_weight": 0.5743,
+   "cash_weight": 0.0292
+  },
+  {
+   "date": "2024-05-29",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0818,
+   "n_sats": 5,
+   "core_weight": 0.5717,
+   "cash_weight": 0.0294
+  },
+  {
+   "date": "2024-06-05",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0823,
+   "n_sats": 5,
+   "core_weight": 0.5726,
+   "cash_weight": 0.0292
+  },
+  {
+   "date": "2024-06-12",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.0824,
+   "n_sats": 5,
+   "core_weight": 0.571,
+   "cash_weight": 0.0318
+  },
+  {
+   "date": "2024-06-19",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0837,
+   "n_sats": 5,
+   "core_weight": 0.5673,
+   "cash_weight": 0.0313
+  },
+  {
+   "date": "2024-06-26",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0821,
+   "n_sats": 5,
+   "core_weight": 0.5693,
+   "cash_weight": 0.0313
+  },
+  {
+   "date": "2024-07-03",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0832,
+   "n_sats": 5,
+   "core_weight": 0.5678,
+   "cash_weight": 0.0312
+  },
+  {
+   "date": "2024-07-10",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.085,
+   "n_sats": 5,
+   "core_weight": 0.5666,
+   "cash_weight": 0.0308
+  },
+  {
+   "date": "2024-07-17",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0825,
+   "n_sats": 5,
+   "core_weight": 0.571,
+   "cash_weight": 0.0312
+  },
+  {
+   "date": "2024-07-24",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0817,
+   "n_sats": 5,
+   "core_weight": 0.573,
+   "cash_weight": 0.0318
+  },
+  {
+   "date": "2024-07-31",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0835,
+   "n_sats": 5,
+   "core_weight": 0.5728,
+   "cash_weight": 0.0313
+  },
+  {
+   "date": "2024-08-07",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0841,
+   "n_sats": 5,
+   "core_weight": 0.5732,
+   "cash_weight": 0.033
+  },
+  {
+   "date": "2024-08-14",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.082,
+   "n_sats": 5,
+   "core_weight": 0.5723,
+   "cash_weight": 0.0323
+  },
+  {
+   "date": "2024-08-21",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.082,
+   "n_sats": 5,
+   "core_weight": 0.5724,
+   "cash_weight": 0.0317
+  },
+  {
+   "date": "2024-08-28",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0823,
+   "n_sats": 5,
+   "core_weight": 0.5734,
+   "cash_weight": 0.0317
+  },
+  {
+   "date": "2024-09-04",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.084,
+   "n_sats": 5,
+   "core_weight": 0.5755,
+   "cash_weight": 0.0304
+  },
+  {
+   "date": "2024-09-11",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.0838,
+   "n_sats": 5,
+   "core_weight": 0.5756,
+   "cash_weight": 0.0312
+  },
+  {
+   "date": "2024-09-18",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0829,
+   "n_sats": 5,
+   "core_weight": 0.5772,
+   "cash_weight": 0.0306
+  },
+  {
+   "date": "2024-09-25",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0831,
+   "n_sats": 5,
+   "core_weight": 0.5762,
+   "cash_weight": 0.0301
+  },
+  {
+   "date": "2024-10-02",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.0811,
+   "n_sats": 5,
+   "core_weight": 0.5789,
+   "cash_weight": 0.0314
+  },
+  {
+   "date": "2024-10-09",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0805,
+   "n_sats": 5,
+   "core_weight": 0.5833,
+   "cash_weight": 0.0313
+  },
+  {
+   "date": "2024-10-16",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.0823,
+   "n_sats": 5,
+   "core_weight": 0.5845,
+   "cash_weight": 0.0353
+  },
+  {
+   "date": "2024-10-23",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.0839,
+   "n_sats": 5,
+   "core_weight": 0.5837,
+   "cash_weight": 0.0303
+  },
+  {
+   "date": "2024-10-30",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0822,
+   "n_sats": 5,
+   "core_weight": 0.586,
+   "cash_weight": 0.0306
+  },
+  {
+   "date": "2024-11-06",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0821,
+   "n_sats": 5,
+   "core_weight": 0.5865,
+   "cash_weight": 0.0301
+  },
+  {
+   "date": "2024-11-13",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0808,
+   "n_sats": 5,
+   "core_weight": 0.5889,
+   "cash_weight": 0.0297
+  },
+  {
+   "date": "2024-11-20",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0803,
+   "n_sats": 5,
+   "core_weight": 0.5878,
+   "cash_weight": 0.0299
+  },
+  {
+   "date": "2024-11-27",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0782,
+   "n_sats": 5,
+   "core_weight": 0.5696,
+   "cash_weight": 0.0511
+  },
+  {
+   "date": "2024-12-04",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0811,
+   "n_sats": 5,
+   "core_weight": 0.5698,
+   "cash_weight": 0.0324
+  },
+  {
+   "date": "2024-12-11",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0821,
+   "n_sats": 5,
+   "core_weight": 0.5699,
+   "cash_weight": 0.0322
+  },
+  {
+   "date": "2024-12-18",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0816,
+   "n_sats": 5,
+   "core_weight": 0.5693,
+   "cash_weight": 0.0324
+  },
+  {
+   "date": "2024-12-25",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.083,
+   "n_sats": 5,
+   "core_weight": 0.567,
+   "cash_weight": 0.0328
+  },
+  {
+   "date": "2025-01-01",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0835,
+   "n_sats": 5,
+   "core_weight": 0.5672,
+   "cash_weight": 0.0329
+  },
+  {
+   "date": "2025-01-08",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0829,
+   "n_sats": 5,
+   "core_weight": 0.5691,
+   "cash_weight": 0.0326
+  },
+  {
+   "date": "2025-01-15",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.0807,
+   "n_sats": 5,
+   "core_weight": 0.5701,
+   "cash_weight": 0.0315
+  },
+  {
+   "date": "2025-01-22",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0818,
+   "n_sats": 5,
+   "core_weight": 0.569,
+   "cash_weight": 0.0309
+  },
+  {
+   "date": "2025-01-29",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0838,
+   "n_sats": 5,
+   "core_weight": 0.568,
+   "cash_weight": 0.031
+  },
+  {
+   "date": "2025-02-05",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0832,
+   "n_sats": 5,
+   "core_weight": 0.5669,
+   "cash_weight": 0.0309
+  },
+  {
+   "date": "2025-02-12",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.088,
+   "n_sats": 5,
+   "core_weight": 0.5631,
+   "cash_weight": 0.0314
+  },
+  {
+   "date": "2025-02-19",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0896,
+   "n_sats": 5,
+   "core_weight": 0.5624,
+   "cash_weight": 0.031
+  },
+  {
+   "date": "2025-02-26",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0931,
+   "n_sats": 5,
+   "core_weight": 0.5576,
+   "cash_weight": 0.0313
+  },
+  {
+   "date": "2025-03-05",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.094,
+   "n_sats": 5,
+   "core_weight": 0.5516,
+   "cash_weight": 0.03
+  },
+  {
+   "date": "2025-03-12",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.0956,
+   "n_sats": 3,
+   "core_weight": 0.5996,
+   "cash_weight": 0.1328
+  },
+  {
+   "date": "2025-03-19",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.0987,
+   "n_sats": 5,
+   "core_weight": 0.5704,
+   "cash_weight": 0.0613
+  },
+  {
+   "date": "2025-03-26",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0944,
+   "n_sats": 5,
+   "core_weight": 0.5776,
+   "cash_weight": 0.0311
+  },
+  {
+   "date": "2025-04-02",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.0941,
+   "n_sats": 3,
+   "core_weight": 0.5991,
+   "cash_weight": 0.1365
+  },
+  {
+   "date": "2025-04-09",
+   "opening": false,
+   "changes": 1,
+   "max_sat_weight": 0.0892,
+   "n_sats": 3,
+   "core_weight": 0.5938,
+   "cash_weight": 0.0853
+  },
+  {
+   "date": "2025-04-16",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.0907,
+   "n_sats": 1,
+   "core_weight": 0.5994,
+   "cash_weight": 0.0318
+  },
+  {
+   "date": "2025-04-23",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.0925,
+   "n_sats": 3,
+   "core_weight": 0.601,
+   "cash_weight": 0.0301
+  },
+  {
+   "date": "2025-04-30",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0931,
+   "n_sats": 3,
+   "core_weight": 0.6048,
+   "cash_weight": 0.0296
+  },
+  {
+   "date": "2025-05-07",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.0944,
+   "n_sats": 4,
+   "core_weight": 0.57,
+   "cash_weight": 0.1113
+  },
+  {
+   "date": "2025-05-14",
+   "opening": false,
+   "changes": 1,
+   "max_sat_weight": 0.0922,
+   "n_sats": 5,
+   "core_weight": 0.5766,
+   "cash_weight": 0.0384
+  },
+  {
+   "date": "2025-05-21",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0942,
+   "n_sats": 5,
+   "core_weight": 0.574,
+   "cash_weight": 0.0303
+  },
+  {
+   "date": "2025-05-28",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0943,
+   "n_sats": 5,
+   "core_weight": 0.5762,
+   "cash_weight": 0.0305
+  },
+  {
+   "date": "2025-06-04",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0948,
+   "n_sats": 5,
+   "core_weight": 0.5752,
+   "cash_weight": 0.0303
+  },
+  {
+   "date": "2025-06-11",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0931,
+   "n_sats": 5,
+   "core_weight": 0.5762,
+   "cash_weight": 0.0302
+  },
+  {
+   "date": "2025-06-18",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0922,
+   "n_sats": 5,
+   "core_weight": 0.5786,
+   "cash_weight": 0.0307
+  },
+  {
+   "date": "2025-06-25",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.0926,
+   "n_sats": 5,
+   "core_weight": 0.5788,
+   "cash_weight": 0.0303
+  },
+  {
+   "date": "2025-07-02",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0935,
+   "n_sats": 5,
+   "core_weight": 0.5806,
+   "cash_weight": 0.0302
+  },
+  {
+   "date": "2025-07-09",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0954,
+   "n_sats": 5,
+   "core_weight": 0.5793,
+   "cash_weight": 0.0299
+  },
+  {
+   "date": "2025-07-16",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0937,
+   "n_sats": 5,
+   "core_weight": 0.5791,
+   "cash_weight": 0.0301
+  },
+  {
+   "date": "2025-07-23",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0927,
+   "n_sats": 5,
+   "core_weight": 0.5792,
+   "cash_weight": 0.0295
+  },
+  {
+   "date": "2025-07-30",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0916,
+   "n_sats": 5,
+   "core_weight": 0.5826,
+   "cash_weight": 0.0291
+  },
+  {
+   "date": "2025-08-06",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.0917,
+   "n_sats": 5,
+   "core_weight": 0.5816,
+   "cash_weight": 0.0305
+  },
+  {
+   "date": "2025-08-13",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0911,
+   "n_sats": 5,
+   "core_weight": 0.5802,
+   "cash_weight": 0.03
+  },
+  {
+   "date": "2025-08-20",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0918,
+   "n_sats": 5,
+   "core_weight": 0.5811,
+   "cash_weight": 0.0301
+  },
+  {
+   "date": "2025-08-27",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0901,
+   "n_sats": 5,
+   "core_weight": 0.5829,
+   "cash_weight": 0.0298
+  },
+  {
+   "date": "2025-09-03",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.0808,
+   "n_sats": 5,
+   "core_weight": 0.5826,
+   "cash_weight": 0.0419
+  },
+  {
+   "date": "2025-09-10",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.0809,
+   "n_sats": 5,
+   "core_weight": 0.5805,
+   "cash_weight": 0.0389
+  },
+  {
+   "date": "2025-09-17",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0834,
+   "n_sats": 5,
+   "core_weight": 0.5778,
+   "cash_weight": 0.0386
+  },
+  {
+   "date": "2025-09-24",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.0826,
+   "n_sats": 5,
+   "core_weight": 0.579,
+   "cash_weight": 0.0301
+  },
+  {
+   "date": "2025-10-01",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0836,
+   "n_sats": 5,
+   "core_weight": 0.5781,
+   "cash_weight": 0.0298
+  },
+  {
+   "date": "2025-10-08",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0852,
+   "n_sats": 5,
+   "core_weight": 0.5766,
+   "cash_weight": 0.0291
+  },
+  {
+   "date": "2025-10-15",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0868,
+   "n_sats": 5,
+   "core_weight": 0.5766,
+   "cash_weight": 0.0294
+  },
+  {
+   "date": "2025-10-22",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0909,
+   "n_sats": 5,
+   "core_weight": 0.5742,
+   "cash_weight": 0.0292
+  },
+  {
+   "date": "2025-10-29",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0954,
+   "n_sats": 5,
+   "core_weight": 0.5693,
+   "cash_weight": 0.0283
+  },
+  {
+   "date": "2025-11-05",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0958,
+   "n_sats": 5,
+   "core_weight": 0.5707,
+   "cash_weight": 0.0284
+  },
+  {
+   "date": "2025-11-12",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0946,
+   "n_sats": 5,
+   "core_weight": 0.5731,
+   "cash_weight": 0.0284
+  },
+  {
+   "date": "2025-11-19",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0926,
+   "n_sats": 5,
+   "core_weight": 0.5748,
+   "cash_weight": 0.0294
+  },
+  {
+   "date": "2025-11-26",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0919,
+   "n_sats": 5,
+   "core_weight": 0.5776,
+   "cash_weight": 0.0289
+  },
+  {
+   "date": "2025-12-03",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.0926,
+   "n_sats": 5,
+   "core_weight": 0.5772,
+   "cash_weight": 0.0301
+  },
+  {
+   "date": "2025-12-10",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.095,
+   "n_sats": 5,
+   "core_weight": 0.5767,
+   "cash_weight": 0.0303
+  },
+  {
+   "date": "2025-12-17",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.0929,
+   "n_sats": 5,
+   "core_weight": 0.5808,
+   "cash_weight": 0.0301
+  },
+  {
+   "date": "2025-12-24",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0939,
+   "n_sats": 5,
+   "core_weight": 0.5806,
+   "cash_weight": 0.0295
+  },
+  {
+   "date": "2025-12-31",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0992,
+   "n_sats": 5,
+   "core_weight": 0.5758,
+   "cash_weight": 0.0291
+  },
+  {
+   "date": "2026-01-07",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0802,
+   "n_sats": 5,
+   "core_weight": 0.5685,
+   "cash_weight": 0.055
+  },
+  {
+   "date": "2026-01-14",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0808,
+   "n_sats": 5,
+   "core_weight": 0.5695,
+   "cash_weight": 0.0308
+  },
+  {
+   "date": "2026-01-21",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0855,
+   "n_sats": 5,
+   "core_weight": 0.5618,
+   "cash_weight": 0.0307
+  },
+  {
+   "date": "2026-01-28",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0888,
+   "n_sats": 5,
+   "core_weight": 0.5544,
+   "cash_weight": 0.0302
+  },
+  {
+   "date": "2026-02-04",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0885,
+   "n_sats": 5,
+   "core_weight": 0.5537,
+   "cash_weight": 0.0301
+  },
+  {
+   "date": "2026-02-11",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0901,
+   "n_sats": 5,
+   "core_weight": 0.5485,
+   "cash_weight": 0.0296
+  },
+  {
+   "date": "2026-02-18",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0937,
+   "n_sats": 5,
+   "core_weight": 0.5459,
+   "cash_weight": 0.0293
+  },
+  {
+   "date": "2026-02-25",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0883,
+   "n_sats": 5,
+   "core_weight": 0.5589,
+   "cash_weight": 0.0301
+  },
+  {
+   "date": "2026-03-04",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.087,
+   "n_sats": 5,
+   "core_weight": 0.5671,
+   "cash_weight": 0.0309
+  },
+  {
+   "date": "2026-03-11",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0882,
+   "n_sats": 5,
+   "core_weight": 0.5657,
+   "cash_weight": 0.0311
+  },
+  {
+   "date": "2026-03-18",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0871,
+   "n_sats": 5,
+   "core_weight": 0.5627,
+   "cash_weight": 0.0312
+  },
+  {
+   "date": "2026-03-25",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0883,
+   "n_sats": 5,
+   "core_weight": 0.5628,
+   "cash_weight": 0.0316
+  },
+  {
+   "date": "2026-04-01",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0902,
+   "n_sats": 5,
+   "core_weight": 0.5616,
+   "cash_weight": 0.0315
+  },
+  {
+   "date": "2026-04-08",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0889,
+   "n_sats": 5,
+   "core_weight": 0.5587,
+   "cash_weight": 0.0307
+  },
+  {
+   "date": "2026-04-15",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.091,
+   "n_sats": 5,
+   "core_weight": 0.5568,
+   "cash_weight": 0.03
+  },
+  {
+   "date": "2026-04-22",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0934,
+   "n_sats": 5,
+   "core_weight": 0.5549,
+   "cash_weight": 0.0294
+  },
+  {
+   "date": "2026-04-29",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.0959,
+   "n_sats": 5,
+   "core_weight": 0.5546,
+   "cash_weight": 0.03
+  },
+  {
+   "date": "2026-05-06",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0986,
+   "n_sats": 5,
+   "core_weight": 0.5455,
+   "cash_weight": 0.0286
+  },
+  {
+   "date": "2026-05-13",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0982,
+   "n_sats": 5,
+   "core_weight": 0.546,
+   "cash_weight": 0.0284
+  },
+  {
+   "date": "2026-05-20",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.0969,
+   "n_sats": 5,
+   "core_weight": 0.5519,
+   "cash_weight": 0.0379
+  },
+  {
+   "date": "2026-05-27",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.095,
+   "n_sats": 5,
+   "core_weight": 0.5693,
+   "cash_weight": 0.0325
+  },
+  {
+   "date": "2026-06-03",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0851,
+   "n_sats": 5,
+   "core_weight": 0.5622,
+   "cash_weight": 0.0532
+  },
+  {
+   "date": "2026-06-10",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0851,
+   "n_sats": 5,
+   "core_weight": 0.5718,
+   "cash_weight": 0.0355
+  },
+  {
+   "date": "2026-06-17",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0854,
+   "n_sats": 5,
+   "core_weight": 0.5632,
+   "cash_weight": 0.0338
+  },
+  {
+   "date": "2026-06-24",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0845,
+   "n_sats": 5,
+   "core_weight": 0.5665,
+   "cash_weight": 0.0339
+  },
+  {
+   "date": "2026-07-01",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.084,
+   "n_sats": 5,
+   "core_weight": 0.569,
+   "cash_weight": 0.0339
+  },
+  {
+   "date": "2026-07-08",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.084,
+   "n_sats": 5,
+   "core_weight": 0.5763,
+   "cash_weight": 0.0347
+  },
+  {
+   "date": "2026-07-15",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0841,
+   "n_sats": 5,
+   "core_weight": 0.58,
+   "cash_weight": 0.0345
+  },
+  {
+   "date": "2026-07-22",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0858,
+   "n_sats": 5,
+   "core_weight": 0.5782,
+   "cash_weight": 0.0345
+  },
+  {
+   "date": "2026-07-29",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.0877,
+   "n_sats": 3,
+   "core_weight": 0.5698,
+   "cash_weight": 0.205
+  },
+  {
+   "date": "2026-08-05",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.0863,
+   "n_sats": 5,
+   "core_weight": 0.5679,
+   "cash_weight": 0.1285
+  },
+  {
+   "date": "2026-08-12",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0864,
+   "n_sats": 5,
+   "core_weight": 0.568,
+   "cash_weight": 0.0599
+  },
+  {
+   "date": "2026-08-19",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0867,
+   "n_sats": 5,
+   "core_weight": 0.5689,
+   "cash_weight": 0.0334
+  },
+  {
+   "date": "2026-08-26",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.087,
+   "n_sats": 5,
+   "core_weight": 0.5667,
+   "cash_weight": 0.0332
+  },
+  {
+   "date": "2026-09-02",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0875,
+   "n_sats": 5,
+   "core_weight": 0.5674,
+   "cash_weight": 0.0332
+  },
+  {
+   "date": "2026-09-09",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0879,
+   "n_sats": 5,
+   "core_weight": 0.5623,
+   "cash_weight": 0.033
+  },
+  {
+   "date": "2026-09-16",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.0882,
+   "n_sats": 5,
+   "core_weight": 0.5664,
+   "cash_weight": 0.0302
+  },
+  {
+   "date": "2026-09-23",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.0878,
+   "n_sats": 5,
+   "core_weight": 0.5656,
+   "cash_weight": 0.0346
+  },
+  {
+   "date": "2026-09-30",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0872,
+   "n_sats": 5,
+   "core_weight": 0.5657,
+   "cash_weight": 0.0346
+  },
+  {
+   "date": "2026-10-07",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0884,
+   "n_sats": 5,
+   "core_weight": 0.565,
+   "cash_weight": 0.034
+  },
+  {
+   "date": "2026-10-14",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0865,
+   "n_sats": 5,
+   "core_weight": 0.5747,
+   "cash_weight": 0.0346
+  },
+  {
+   "date": "2026-10-21",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.0868,
+   "n_sats": 5,
+   "core_weight": 0.578,
+   "cash_weight": 0.03
+  },
+  {
+   "date": "2026-10-28",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.0891,
+   "n_sats": 5,
+   "core_weight": 0.5878,
+   "cash_weight": 0.0301
+  },
+  {
+   "date": "2026-11-04",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.0892,
+   "n_sats": 5,
+   "core_weight": 0.57,
+   "cash_weight": 0.0418
+  },
+  {
+   "date": "2026-11-11",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.089,
+   "n_sats": 5,
+   "core_weight": 0.5687,
+   "cash_weight": 0.0371
+  },
+  {
+   "date": "2026-11-18",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.0885,
+   "n_sats": 5,
+   "core_weight": 0.5704,
+   "cash_weight": 0.0338
+  },
+  {
+   "date": "2026-11-25",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.0842,
+   "n_sats": 3,
+   "core_weight": 0.6,
+   "cash_weight": 0.1515
+  },
+  {
+   "date": "2026-12-02",
+   "opening": false,
+   "changes": 2,
+   "max_sat_weight": 0.082,
+   "n_sats": 5,
+   "core_weight": 0.5706,
+   "cash_weight": 0.0746
+  },
+  {
+   "date": "2026-12-09",
+   "opening": false,
+   "changes": 0,
+   "max_sat_weight": 0.0821,
+   "n_sats": 5,
+   "core_weight": 0.5691,
+   "cash_weight": 0.0309
+  }
+ ]
+}

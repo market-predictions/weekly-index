@@ -1,0 +1,36 @@
+{
+ "source": {
+  "en": "fallback",
+  "nl": "fallback"
+ },
+ "problems": {
+  "en": [
+   "no OPENAI_API_KEY"
+  ],
+  "nl": [
+   "no OPENAI_API_KEY"
+  ]
+ },
+ "en": {
+  "headline": "Portfolio rose 0.00% this week",
+  "what_happened": "The model portfolio rose 0.00% this week, against 0.00% for the benchmark (100% VWCE (FTSE All-World)). Since 9 December 2026 it returned 0.00% against 0.00%.",
+  "why": "",
+  "what_we_do": "The rules lead to 0 trades this week; 0 new positions follow in the coming weeks because of the limit of 2 fund changes per week.",
+  "trades": [],
+  "markets": "Strongest index this week: Netherlands: AEX (0.39%); weakest: US: S&P 500 (-2.20%).",
+  "watch": [
+   "No planned changes."
+  ]
+ },
+ "nl": {
+  "headline": "Portefeuille steeg 0,00% deze week",
+  "what_happened": "De modelportefeuille steeg deze week 0,00%, tegen 0,00% voor de benchmark (100% VWCE (FTSE All-World)). Sinds 9 december 2026 is het rendement 0,00% tegen 0,00%.",
+  "why": "",
+  "what_we_do": "De regels leiden deze week tot 0 transacties; 0 nieuwe posities volgen in de komende weken vanwege het maximum van 2 fondswissels per week.",
+  "trades": [],
+  "markets": "Sterkste index deze week: Nederland: AEX (0,39%); zwakste: VS: S&P 500 (-2,20%).",
+  "watch": [
+   "Geen geplande wijzigingen."
+  ]
+ }
+}

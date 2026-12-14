@@ -1,0 +1,55 @@
+# Weekly Index — investment policy (decided by the owner 2026-12-14)
+#
+# Same rules as weekly-etf-eu v2 (policy of 2026-11-14), adapted to an equity-only
+# index portfolio: no bond core, no inflation rule. Rules are not tuned on history.
+# All numbers here are applied mechanically by the code; the AI only explains them.
+
+schema_version: weekly_index_policy_v1
+benchmark:                       # what the report compares against
+  label: "100% VWCE (FTSE All-World)"
+  weights: {VWCE: 1.0}
+trend_reference: VWCE            # world-equity trend used by the defensive switch
+
+core:
+  # Core = world equity; its weight floats inside the band.
+  weight_band: [0.40, 0.60]
+  equity: VWCE
+  equity_share: {risk_on: 1.0, risk_off: 1.0}   # no bond core: 100% equity
+
+satellites:
+  count: {risk_on: 5, risk_off: 3}
+  weight_each: 0.08
+  max_weight_each: 0.10
+  min_history_days: 252          # need 12 months of prices to be ranked
+  hold_buffer_rank_multiple: 3   # a held satellite stays while rank <= count * 3 (top 15) and trend is up
+  replacement_margin_pts: 25     # a newcomer must beat the weakest holding by 25 score points
+  trend_exit_confirm_weeks: 2    # sell on trend only after 2 consecutive weekly closes below the 200-day average
+
+scoring:
+  # Composite = mean of percentile ranks (0–100) of these total returns in EUR.
+  momentum_windows_days: [63, 126, 252]   # ~3, 6 and 12 months
+  trend_sma_days: 200                     # trend up = close above its 200-day average
+  volatility_days: 63
+
+defensive_switch:
+  # Risk-off when world equity is in a downtrend AND most indices are too.
+  benchmark_below_trend: true
+  max_breadth_pct: 40            # share of rankable satellites in an uptrend
+  instrument: XEON               # unfilled satellite budget is parked here
+
+cash:
+  target: 0.03
+  band: [0.02, 0.05]
+  max_net_deployment_per_week_pct_nav: 7
+
+turnover:
+  max_instrument_changes_per_week: 2   # an entry or a full exit counts as one change
+  rebalance_band_pts: 2                # resize a holding only if off target by > 2 percentage points
+
+execution:
+  price: wednesday_close         # model trades at the valuation close
+  whole_shares: true
+  cost_bps: 10                   # assumed spread + commission per trade, both directions
+
+opening:                         # the first week only: invest the starting cash in one go
+  start_cash_eur: 100000

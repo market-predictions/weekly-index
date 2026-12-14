@@ -1,0 +1,660 @@
+[
+ {
+  "id": "VWCE",
+  "isin": "IE00BK5BQT80",
+  "expected": "Vanguard FTSE All-World UCITS ETF Acc",
+  "isin_search": [
+   {
+    "symbol": "VWRA.L",
+    "exchange": "LSE",
+    "name": "Vanguard FTSE All-World UCITS ETF USD Accumulation"
+   },
+   {
+    "symbol": "IE00BK5BQT80.SG",
+    "exchange": "STU",
+    "name": "Vanguard FTSE All-World UCITS E"
+   }
+  ],
+  "tries": [
+   {
+    "ticker": "VWCE",
+    "exchange": "Xetra",
+    "currency": "EUR",
+    "name": "Vanguard FTSE All-World UCITS ETF USD Accumulation",
+    "n": 1876,
+    "first": "2019-07-29",
+    "last": "2026-12-11",
+    "name_match": true
+   },
+   {
+    "ticker": "VWCE",
+    "exchange": "Euronext Amsterdam",
+    "currency": "EUR",
+    "name": "Vanguard FTSE All-World UCITS ETF USD Accumulation",
+    "n": 975,
+    "first": "2023-02-16",
+    "last": "2026-12-14",
+    "name_match": true
+   }
+  ]
+ },
+ {
+  "id": "XEON",
+  "isin": "LU0290358497",
+  "expected": "Xtrackers II EUR Overnight Rate Swap UCITS ETF",
+  "isin_search": [
+   {
+    "symbol": "XEON.DE",
+    "exchange": "GER",
+    "name": "Xtrackers II EUR Overnight Rate Swap UCITS ETF 1C"
+   }
+  ],
+  "tries": [
+   {
+    "ticker": "XEON",
+    "exchange": "Xetra",
+    "currency": "EUR",
+    "name": "Xtrackers II EUR Overnight Rate Swap UCITS ETF 1C",
+    "n": 2793,
+    "first": "2015-12-17",
+    "last": "2026-12-11",
+    "name_match": true
+   }
+  ]
+ },
+ {
+  "id": "SXR8",
+  "isin": "IE00B5BMR087",
+  "expected": "iShares Core S&P 500 UCITS ETF Acc",
+  "isin_search": [
+   {
+    "symbol": "CSSPX.MI",
+    "exchange": "MIL",
+    "name": "iShares Core S&P 500 UCITS ETF USD (Acc)"
+   }
+  ],
+  "tries": [
+   {
+    "ticker": "SXR8",
+    "exchange": "Xetra",
+    "currency": "EUR",
+    "name": "iShares Core S&P 500 UCITS ETF USD (Acc)",
+    "n": 2791,
+    "first": "2015-12-17",
+    "last": "2026-12-11",
+    "name_match": true
+   }
+  ]
+ },
+ {
+  "id": "SXRV",
+  "isin": "IE00B53SZB19",
+  "expected": "iShares Nasdaq 100 UCITS ETF Acc",
+  "isin_search": [
+   {
+    "symbol": "CSNDX.SW",
+    "exchange": "EBS",
+    "name": "iShares NASDAQ 100 UCITS ETF USD (Acc)"
+   }
+  ],
+  "tries": [
+   {
+    "ticker": "SXRV",
+    "exchange": "Xetra",
+    "currency": "EUR",
+    "name": "iShares NASDAQ 100 UCITS ETF USD (Acc)",
+    "n": 2791,
+    "first": "2015-12-17",
+    "last": "2026-12-11",
+    "name_match": true
+   }
+  ]
+ },
+ {
+  "id": "ZPRR",
+  "isin": "IE00BJ38QD84",
+  "expected": "SPDR Russell 2000 US Small Cap UCITS ETF",
+  "isin_search": [
+   {
+    "symbol": "R2US.L",
+    "exchange": "LSE",
+    "name": "State Street SPDR Russell 2000 US Small Cap UCITS ETF"
+   }
+  ],
+  "tries": [
+   {
+    "ticker": "ZPRR",
+    "exchange": "Xetra",
+    "currency": "EUR",
+    "name": "State Street SPDR Russell 2000 US Small Cap UCITS ETF",
+    "n": 2789,
+    "first": "2015-12-17",
+    "last": "2026-12-11",
+    "name_match": true
+   }
+  ]
+ },
+ {
+  "id": "XDEW",
+  "isin": "IE00BLNMYC90",
+  "expected": "Xtrackers S&P 500 Equal Weight UCITS ETF 1C",
+  "isin_search": [
+   {
+    "symbol": "XDEW.L",
+    "exchange": "LSE",
+    "name": "Xtrackers S&P 500 Equal Weight UCITS ETF 1C"
+   }
+  ],
+  "tries": [
+   {
+    "ticker": "XDEW",
+    "exchange": "Xetra",
+    "currency": "EUR",
+    "name": "Xtrackers S&P 500 Equal Weight UCITS ETF 1C",
+    "n": 2790,
+    "first": "2015-12-17",
+    "last": "2026-12-11",
+    "name_match": true
+   }
+  ]
+ },
+ {
+  "id": "EUNK",
+  "isin": "IE00B4K48X80",
+  "expected": "iShares Core MSCI Europe UCITS ETF Acc",
+  "isin_search": [
+   {
+    "symbol": "IMEA.SW",
+    "exchange": "EBS",
+    "name": "iShares Core MSCI Europe UCITS ETF EUR (Acc)"
+   }
+  ],
+  "tries": [
+   {
+    "ticker": "EUNK",
+    "exchange": "Xetra",
+    "currency": "EUR",
+    "name": "iShares Core MSCI Europe UCITS ETF EUR (Acc)",
+    "n": 2789,
+    "first": "2015-12-17",
+    "last": "2026-12-11",
+    "name_match": true
+   }
+  ]
+ },
+ {
+  "id": "SXRT",
+  "isin": "IE00B53L3W79",
+  "expected": "iShares Core EURO STOXX 50 UCITS ETF Acc",
+  "isin_search": [],
+  "tries": [
+   {
+    "ticker": "SXRT",
+    "exchange": "Xetra",
+    "currency": "EUR",
+    "name": "iShares VII PLC - iShares Core EURO STOXX 50 ETF EUR Acc",
+    "n": 2791,
+    "first": "2015-12-17",
+    "last": "2026-12-11",
+    "name_match": true
+   }
+  ]
+ },
+ {
+  "id": "EXS1",
+  "isin": "DE0005933931",
+  "expected": "iShares Core DAX UCITS ETF (DE)",
+  "isin_search": [],
+  "tries": [
+   {
+    "ticker": "EXS1",
+    "exchange": "Xetra",
+    "currency": "EUR",
+    "name": "iShares Core DAX UCITS ETF (DE) EUR (Acc)",
+    "n": 2790,
+    "first": "2015-12-17",
+    "last": "2026-12-11",
+    "name_match": true
+   },
+   {
+    "ticker": "EXS1",
+    "exchange": "Euronext Amsterdam",
+    "currency": "EUR",
+    "name": "iShares Core DAX UCITS ETF (DE)",
+    "n": 1346,
+    "first": "2021-09-03",
+    "last": "2026-12-14",
+    "name_match": true
+   }
+  ]
+ },
+ {
+  "id": "IAEX",
+  "isin": "IE00B0M62Y33",
+  "expected": "iShares AEX UCITS ETF",
+  "isin_search": [
+   {
+    "symbol": "IAEX.AS",
+    "exchange": "AMS",
+    "name": "iShares AEX UCITS ETF EUR (Dist)"
+   },
+   {
+    "symbol": "IE00B0M62Y33.SG",
+    "exchange": "STU",
+    "name": "iShares AEX UCITS ETF"
+   }
+  ],
+  "tries": [
+   {
+    "ticker": "IAEX",
+    "exchange": "Euronext Amsterdam",
+    "currency": "EUR",
+    "name": "iShares AEX UCITS ETF EUR (Dist)",
+    "n": 2812,
+    "first": "2015-12-17",
+    "last": "2026-12-14",
+    "name_match": true
+   }
+  ]
+ },
+ {
+  "id": "XSMI",
+  "isin": "LU0274221281",
+  "expected": "Xtrackers Switzerland UCITS ETF 1D",
+  "isin_search": [
+   {
+    "symbol": "XSMI.DE",
+    "exchange": "GER",
+    "name": "Xtrackers Switzerland UCITS ETF 1D"
+   }
+  ],
+  "tries": [
+   {
+    "ticker": "XSMI",
+    "exchange": "Xetra",
+    "currency": "EUR",
+    "name": "Xtrackers Switzerland UCITS ETF 1D",
+    "n": 2790,
+    "first": "2015-12-17",
+    "last": "2026-12-11",
+    "name_match": true
+   }
+  ]
+ },
+ {
+  "id": "XDUK",
+  "isin": "LU0838780707",
+  "expected": "Xtrackers FTSE 100 UCITS ETF 1C",
+  "isin_search": [
+   {
+    "symbol": "XDUK.L",
+    "exchange": "LSE",
+    "name": "Xtrackers FTSE 100 UCITS ETF 1C"
+   }
+  ],
+  "tries": [
+   {
+    "ticker": "XDUK",
+    "exchange": "Xetra",
+    "currency": "EUR",
+    "name": "Xtrackers FTSE 100 UCITS ETF 1C",
+    "n": 2790,
+    "first": "2015-12-17",
+    "last": "2026-12-11",
+    "name_match": true
+   },
+   {
+    "ticker": "IUSZ",
+    "exchange": "Xetra",
+    "currency": "EUR",
+    "name": "iShares Core FTSE 100 UCITS ETF GBP (Dist)",
+    "n": 2589,
+    "first": "2016-09-29",
+    "last": "2026-12-11",
+    "name_match": false
+   },
+   {
+    "ticker": "SXRW",
+    "exchange": "Xetra",
+    "currency": "EUR",
+    "name": "iShares VII PLC - iShares Core FTSE 100 ETF GBP Acc",
+    "n": 2782,
+    "first": "2015-12-17",
+    "last": "2026-12-11",
+    "name_match": false
+   }
+  ]
+ },
+ {
+  "id": "IJPA",
+  "isin": "IE00B4L5YX21",
+  "expected": "iShares Core MSCI Japan IMI UCITS ETF Acc",
+  "isin_search": [
+   {
+    "symbol": "IJPA.L",
+    "exchange": "LSE",
+    "name": "iShares Core MSCI Japan IMI UCITS ETF USD (Acc)"
+   }
+  ],
+  "tries": [
+   {
+    "ticker": "IJPA",
+    "exchange": "Euronext Amsterdam",
+    "currency": "EUR",
+    "name": "iShares Core MSCI Japan IMI UCITS ETF USD (Acc)",
+    "n": 2812,
+    "first": "2015-12-17",
+    "last": "2026-12-14",
+    "name_match": true
+   }
+  ]
+ },
+ {
+  "id": "SXR1",
+  "isin": "IE00B52MJY50",
+  "expected": "iShares Core MSCI Pacific ex Japan UCITS ETF",
+  "isin_search": [
+   {
+    "symbol": "CSPXJ.SW",
+    "exchange": "EBS",
+    "name": "iShares VII PLC - iShares Core MSCI Pac ex-Jpn ETF USD Acc"
+   }
+  ],
+  "tries": [
+   {
+    "ticker": "SXR1",
+    "exchange": "Xetra",
+    "currency": "EUR",
+    "name": "iShares VII PLC - iShares Core MSCI Pac ex-Jpn ETF USD Acc",
+    "n": 2791,
+    "first": "2015-12-17",
+    "last": "2026-12-11",
+    "name_match": true
+   },
+   {
+    "ticker": "CPXJ",
+    "exchange": "Euronext Amsterdam",
+    "currency": "EUR",
+    "name": "iShares VII PLC - iShares Core MSCI Pac ex-Jpn ETF USD Acc",
+    "n": 2811,
+    "first": "2015-12-17",
+    "last": "2026-12-14",
+    "name_match": true
+   }
+  ]
+ },
+ {
+  "id": "EMIM",
+  "isin": "IE00BKM4GZ66",
+  "expected": "iShares Core MSCI EM IMI UCITS ETF Acc",
+  "isin_search": [
+   {
+    "symbol": "EIMI.L",
+    "exchange": "LSE",
+    "name": "iShares Core MSCI EM IMI UCITS ETF USD (Acc)"
+   }
+  ],
+  "tries": [
+   {
+    "ticker": "EMIM",
+    "exchange": "Euronext Amsterdam",
+    "currency": "EUR",
+    "name": "iShares Core MSCI EM IMI UCITS ETF USD (Acc)",
+    "n": 2811,
+    "first": "2015-12-17",
+    "last": "2026-12-14",
+    "name_match": true
+   }
+  ]
+ },
+ {
+  "id": "ICGA",
+  "isin": "IE00BJ5JPG56",
+  "expected": "iShares MSCI China UCITS ETF Acc",
+  "isin_search": [
+   {
+    "symbol": "IE00BJ5JPG56.SG",
+    "exchange": "STU",
+    "name": "iShares MSCI China UCITS ETF"
+   }
+  ],
+  "tries": [
+   {
+    "ticker": "ICGA",
+    "exchange": "Xetra",
+    "currency": "EUR",
+    "name": "iShares MSCI China UCITS ETF USD Acc",
+    "n": 1895,
+    "first": "2019-07-02",
+    "last": "2026-12-11",
+    "name_match": true
+   }
+  ]
+ },
+ {
+  "id": "QDV5",
+  "isin": "IE00BZCQB185",
+  "expected": "iShares MSCI India UCITS ETF Acc",
+  "isin_search": [
+   {
+    "symbol": "NDIA.L",
+    "exchange": "LSE",
+    "name": "iShares MSCI India UCITS ETF USD Acc"
+   }
+  ],
+  "tries": [
+   {
+    "ticker": "QDV5",
+    "exchange": "Xetra",
+    "currency": "EUR",
+    "name": "iShares MSCI India UCITS ETF USD Acc",
+    "n": 2168,
+    "first": "2018-05-31",
+    "last": "2026-12-11",
+    "name_match": true
+   }
+  ]
+ },
+ {
+  "id": "XMTW",
+  "isin": "LU0292109187",
+  "expected": "Xtrackers MSCI Taiwan UCITS ETF 1C",
+  "isin_search": [
+   {
+    "symbol": "XMTD.L",
+    "exchange": "LSE",
+    "name": "Xtrackers MSCI Taiwan UCITS ETF 1C"
+   }
+  ],
+  "tries": [
+   {
+    "ticker": "DBX5",
+    "exchange": "Xetra",
+    "currency": "EUR",
+    "name": "Xtrackers MSCI Taiwan UCITS ETF 1C",
+    "n": 2787,
+    "first": "2015-12-17",
+    "last": "2026-12-08",
+    "name_match": true
+   }
+  ]
+ },
+ {
+  "id": "XMKO",
+  "isin": "LU0292100046",
+  "expected": "Xtrackers MSCI Korea UCITS ETF 1C",
+  "isin_search": [
+   {
+    "symbol": "XKS2.L",
+    "exchange": "LSE",
+    "name": "Xtrackers MSCI Korea UCITS ETF 1C"
+   }
+  ],
+  "tries": [
+   {
+    "ticker": "DBX8",
+    "exchange": "Xetra",
+    "currency": "EUR",
+    "name": "Xtrackers MSCI Korea UCITS ETF 1C",
+    "n": 2787,
+    "first": "2015-12-17",
+    "last": "2026-12-08",
+    "name_match": true
+   }
+  ]
+ },
+ {
+  "id": "IQQB",
+  "isin": "IE00B0M63516",
+  "expected": "iShares MSCI Brazil UCITS ETF (Dist)",
+  "isin_search": [
+   {
+    "symbol": "IBZL.L",
+    "exchange": "LSE",
+    "name": "iShares MSCI Brazil UCITS ETF USD (Dist)"
+   }
+  ],
+  "tries": [
+   {
+    "ticker": "IQQB",
+    "exchange": "Xetra",
+    "currency": "EUR",
+    "name": "iShares MSCI Brazil UCITS ETF USD (Dist)",
+    "n": 2790,
+    "first": "2015-12-17",
+    "last": "2026-12-11",
+    "name_match": true
+   },
+   {
+    "ticker": "IBZL",
+    "exchange": "Euronext Amsterdam",
+    "currency": "EUR",
+    "name": "iShares MSCI Brazil UCITS ETF USD (Dist)",
+    "n": 2811,
+    "first": "2015-12-17",
+    "last": "2026-12-14",
+    "name_match": true
+   }
+  ]
+ },
+ {
+  "id": "IS3Q",
+  "isin": "IE00BP3QZ601",
+  "expected": "iShares Edge MSCI World Quality Factor UCITS ETF",
+  "isin_search": [
+   {
+    "symbol": "IWFQ.L",
+    "exchange": "LSE",
+    "name": "iShares Edge MSCI World Quality Factor UCITS ETF USD (Acc)"
+   }
+  ],
+  "tries": [
+   {
+    "ticker": "IS3Q",
+    "exchange": "Xetra",
+    "currency": "EUR",
+    "name": "iShares Edge MSCI World Quality Factor UCITS ETF USD (Acc)",
+    "n": 2790,
+    "first": "2015-12-17",
+    "last": "2026-12-11",
+    "name_match": true
+   }
+  ]
+ },
+ {
+  "id": "IS3S",
+  "isin": "IE00BP3QZB59",
+  "expected": "iShares Edge MSCI World Value Factor UCITS ETF",
+  "isin_search": [
+   {
+    "symbol": "IWFV.L",
+    "exchange": "LSE",
+    "name": "iShares Edge MSCI World Value Factor UCITS ETF USD (Acc)"
+   }
+  ],
+  "tries": [
+   {
+    "ticker": "IS3S",
+    "exchange": "Xetra",
+    "currency": "EUR",
+    "name": "iShares Edge MSCI World Value Factor UCITS ETF USD (Acc)",
+    "n": 2790,
+    "first": "2015-12-17",
+    "last": "2026-12-11",
+    "name_match": true
+   }
+  ]
+ },
+ {
+  "id": "IS3R",
+  "isin": "IE00BP3QZ825",
+  "expected": "iShares Edge MSCI World Momentum Factor UCITS ETF",
+  "isin_search": [
+   {
+    "symbol": "IWFM.L",
+    "exchange": "LSE",
+    "name": "iShares Edge MSCI World Momentum Factor UCITS ETF USD (Acc)"
+   }
+  ],
+  "tries": [
+   {
+    "ticker": "IS3R",
+    "exchange": "Xetra",
+    "currency": "EUR",
+    "name": "iShares Edge MSCI World Momentum Factor UCITS ETF USD (Acc)",
+    "n": 2790,
+    "first": "2015-12-17",
+    "last": "2026-12-11",
+    "name_match": true
+   }
+  ]
+ },
+ {
+  "id": "IQQ0",
+  "isin": "IE00B8FHGS14",
+  "expected": "iShares Edge MSCI World Minimum Volatility UCITS ETF",
+  "isin_search": [
+   {
+    "symbol": "MINV.L",
+    "exchange": "LSE",
+    "name": "iShares Edge MSCI World Minimum Volatility UCITS ETF USD (Acc)"
+   }
+  ],
+  "tries": [
+   {
+    "ticker": "IQQ0",
+    "exchange": "Xetra",
+    "currency": "EUR",
+    "name": "iShares Edge MSCI World Minimum Volatility UCITS ETF USD (Acc)",
+    "n": 2791,
+    "first": "2015-12-17",
+    "last": "2026-12-11",
+    "name_match": true
+   }
+  ]
+ },
+ {
+  "id": "IUSN",
+  "isin": "IE00BF4RFH31",
+  "expected": "iShares MSCI World Small Cap UCITS ETF Acc",
+  "isin_search": [
+   {
+    "symbol": "WSML.L",
+    "exchange": "LSE",
+    "name": "iShares MSCI World Small Cap UCITS ETF USD (Acc)"
+   }
+  ],
+  "tries": [
+   {
+    "ticker": "IUSN",
+    "exchange": "Xetra",
+    "currency": "EUR",
+    "name": "iShares MSCI World Small Cap UCITS ETF USD (Acc)",
+    "n": 2192,
+    "first": "2018-04-26",
+    "last": "2026-12-11",
+    "name_match": true
+   }
+  ]
+ }
+]
