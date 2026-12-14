@@ -1,0 +1,44 @@
+VWCE: 1877 closes from 2019-07-29 err=None
+XEON: 2816 closes from 2015-11-17 err=None
+IWDA: 2834 closes from 2015-11-17 err=None
+SXR8: 2814 closes from 2015-11-17 err=None
+SXRV: 2814 closes from 2015-11-17 err=None
+ZPRR: 2812 closes from 2015-11-17 err=None
+XDEW: 2813 closes from 2015-11-17 err=None
+EUNK: 2812 closes from 2015-11-17 err=None
+SXRT: 2814 closes from 2015-11-17 err=None
+EXS1: 2813 closes from 2015-11-17 err=None
+IAEX: 2834 closes from 2015-11-17 err=None
+XSMI: 2813 closes from 2015-11-17 err=None
+XDUK: 2813 closes from 2015-11-17 err=None
+IJPA: 2834 closes from 2015-11-17 err=None
+SXR1: 2814 closes from 2015-11-17 err=None
+EMIM: 2833 closes from 2015-11-17 err=None
+ICGA: 1896 closes from 2019-07-02 err=None
+QDV5: 2169 closes from 2018-05-31 err=None
+DBX5: 2810 closes from 2015-11-17 err=None
+DBX8: 2810 closes from 2015-11-17 err=None
+IQQB: 2813 closes from 2015-11-17 err=None
+IS3Q: 2813 closes from 2015-11-17 err=None
+IS3S: 2813 closes from 2015-11-17 err=None
+IS3R: 2813 closes from 2015-11-17 err=None
+IQQ0: 2814 closes from 2015-11-17 err=None
+IUSN: 2193 closes from 2018-04-26 err=None
+RESULT train V0_baseline      {"cagr_pct": 10.77, "bench_cagr_pct": 14.67, "excess_pct_per_year": -3.9, "t_stat": -0.81, "max_drawdown_pct": -26.65, "bench_max_drawdown_pct": -55.03, "ann_vol_pct": 12.8, "turnover_per_year_pct": 263.0, "years_beating_benchmark": "4 of 6"}
+RESULT test  V0_baseline      {"cagr_pct": 9.48, "bench_cagr_pct": 18.64, "excess_pct_per_year": -9.16, "t_stat": -1.6, "max_drawdown_pct": -18.7, "bench_max_drawdown_pct": -39.87, "ann_vol_pct": 13.18, "turnover_per_year_pct": 300.6, "years_beating_benchmark": "1 of 5"}
+RESULT full  V0_baseline      {"cagr_pct": 10.08, "bench_cagr_pct": 16.73, "excess_pct_per_year": -6.64, "t_stat": -1.7, "max_drawdown_pct": -26.65, "bench_max_drawdown_pct": -55.03, "ann_vol_pct": 12.98, "turnover_per_year_pct": 276.7, "years_beating_benchmark": "5 of 11"}
+RESULT train V1_active        {"cagr_pct": 10.24, "bench_cagr_pct": 14.67, "excess_pct_per_year": -4.43, "t_stat": -0.86, "max_drawdown_pct": -28.22, "bench_max_drawdown_pct": -55.03, "ann_vol_pct": 13.38, "turnover_per_year_pct": 433.2, "years_beating_benchmark": "4 of 6"}
+RESULT test  V1_active        {"cagr_pct": 9.6, "bench_cagr_pct": 18.64, "excess_pct_per_year": -9.03, "t_stat": -1.53, "max_drawdown_pct": -19.33, "bench_max_drawdown_pct": -39.87, "ann_vol_pct": 14.7, "turnover_per_year_pct": 511.9, "years_beating_benchmark": "1 of 5"}
+RESULT full  V1_active        {"cagr_pct": 9.88, "bench_cagr_pct": 16.73, "excess_pct_per_year": -6.85, "t_stat": -1.7, "max_drawdown_pct": -28.22, "bench_max_drawdown_pct": -55.03, "ann_vol_pct": 14.02, "turnover_per_year_pct": 473.7, "years_beating_benchmark": "5 of 11"}
+RESULT train V2_concentrated  {"cagr_pct": 9.7, "bench_cagr_pct": 14.67, "excess_pct_per_year": -4.97, "t_stat": -0.91, "max_drawdown_pct": -28.48, "bench_max_drawdown_pct": -55.03, "ann_vol_pct": 13.81, "turnover_per_year_pct": 556.5, "years_beating_benchmark": "3 of 6"}
+RESULT test  V2_concentrated  {"cagr_pct": 10.65, "bench_cagr_pct": 18.64, "excess_pct_per_year": -7.98, "t_stat": -1.31, "max_drawdown_pct": -19.78, "bench_max_drawdown_pct": -39.87, "ann_vol_pct": 15.94, "turnover_per_year_pct": 634.0, "years_beating_benchmark": "2 of 5"}
+RESULT full  V2_concentrated  {"cagr_pct": 10.11, "bench_cagr_pct": 16.73, "excess_pct_per_year": -6.62, "t_stat": -1.59, "max_drawdown_pct": -28.48, "bench_max_drawdown_pct": -55.03, "ann_vol_pct": 14.88, "turnover_per_year_pct": 594.9, "years_beating_benchmark": "5 of 11"}
+RESULT train V3_active_12_1   {"cagr_pct": 10.07, "bench_cagr_pct": 14.67, "excess_pct_per_year": -4.6, "t_stat": -0.89, "max_drawdown_pct": -28.71, "bench_max_drawdown_pct": -55.03, "ann_vol_pct": 13.55, "turnover_per_year_pct": 553.0, "years_beating_benchmark": "4 of 6"}
+RESULT test  V3_active_12_1   {"cagr_pct": 9.43, "bench_cagr_pct": 18.64, "excess_pct_per_year": -9.21, "t_stat": -1.57, "max_drawdown_pct": -18.78, "bench_max_drawdown_pct": -39.87, "ann_vol_pct": 14.94, "turnover_per_year_pct": 631.6, "years_beating_benchmark": "1 of 5"}
+RESULT full  V3_active_12_1   {"cagr_pct": 9.74, "bench_cagr_pct": 16.73, "excess_pct_per_year": -6.99, "t_stat": -1.74, "max_drawdown_pct": -28.71, "bench_max_drawdown_pct": -55.03, "ann_vol_pct": 14.24, "turnover_per_year_pct": 588.2, "years_beating_benchmark": "5 of 11"}
+RESULT train V4_conc_12_1     {"cagr_pct": 11.19, "bench_cagr_pct": 14.67, "excess_pct_per_year": -3.48, "t_stat": -0.73, "max_drawdown_pct": -28.55, "bench_max_drawdown_pct": -55.03, "ann_vol_pct": 13.85, "turnover_per_year_pct": 731.2, "years_beating_benchmark": "4 of 6"}
+RESULT test  V4_conc_12_1     {"cagr_pct": 10.48, "bench_cagr_pct": 18.64, "excess_pct_per_year": -8.16, "t_stat": -1.33, "max_drawdown_pct": -18.51, "bench_max_drawdown_pct": -39.87, "ann_vol_pct": 15.68, "turnover_per_year_pct": 772.2, "years_beating_benchmark": "2 of 5"}
+RESULT full  V4_conc_12_1     {"cagr_pct": 10.95, "bench_cagr_pct": 16.73, "excess_pct_per_year": -5.78, "t_stat": -1.44, "max_drawdown_pct": -28.55, "bench_max_drawdown_pct": -55.03, "ann_vol_pct": 14.76, "turnover_per_year_pct": 748.5, "years_beating_benchmark": "6 of 11"}
+CHOSEN_ON_TRAIN V4_conc_12_1
+=== TASK=research exit=0
+secrets: alpha_vantage=yes twelvedata=no
