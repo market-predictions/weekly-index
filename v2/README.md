@@ -73,7 +73,7 @@ touches the saved state. It needs a saved week without trades.
 | `MRKT_RPRTS_SMTP_HOST/PORT/USER/PASS`, `MRKT_RPRTS_MAIL_FROM` | Sending |
 | `MRKT_RPRTS_MAIL_TO`, `MRKT_RPRTS_MAIL_TO_NL` | Readers (live mode) |
 | `V2_TRIAL_TO` (optional) | Owner address for trial emails and alerts; falls back to `MRKT_RPRTS_MAIL_FROM` |
-| `OPENAI_API_KEY` (optional) | AI commentary; without it the fallback text is used |
+| `CLAUDE_CODE_OAUTH_TOKEN` (optional) | AI commentary via the owner's Claude subscription (`claude setup-token`, no API credits); without it the fallback text is used |
 
 ## Operating
 

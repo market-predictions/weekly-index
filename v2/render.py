@@ -291,7 +291,7 @@ def page_scan(f, c, lang, method=""):
 {method}'''
 
 
-def page_method(f, lang):
+def page_method(f, lang, ai=False):
     r = f["rules"]
     if lang == "nl":
         how = [
@@ -305,8 +305,10 @@ def page_method(f, lang):
                 "Koersen: slotkoersen op Xetra en Euronext Amsterdam in euro (Yahoo Finance), posities gecontroleerd tegen een tweede bron (Alpha Vantage). "
                 "Rendementen zijn koersrendementen; bij uitkerende fondsen zijn dividenden niet meegerekend. Transacties worden gemodelleerd tegen de slotkoers van woensdag "
                 f"met hele stukken en {num(r['cost_bps'] / 100, 'nl')}% geschatte kosten per transactie. " +
-                "Macrodata: ECB Data Portal, Federal Reserve Bank of New York en Eurostat. Het commentaar is opgesteld met behulp van AI op basis van uitsluitend de cijfers in dit rapport; "
-                "elk getal in de tekst wordt automatisch gecontroleerd tegen die cijfers.")
+                "Macrodata: ECB Data Portal, Federal Reserve Bank of New York en Eurostat. "
+                + ("Het commentaar is opgesteld met behulp van AI op basis van uitsluitend de cijfers in dit rapport; "
+                   "elk getal in de tekst wordt automatisch gecontroleerd tegen die cijfers."
+                   if ai else "Het commentaar is vaste tekst, automatisch gevuld met de cijfers in dit rapport."))
         disc = ("Dit rapport beschrijft een fictieve modelportefeuille die volgens vaste regels wordt beheerd. Er wordt niet daadwerkelijk belegd. Het rapport is algemene informatie "
                 "en geen persoonlijk beleggingsadvies: het houdt geen rekening met uw financiële situatie, doelen of risicobereidheid. Beleggen brengt risico's met zich mee; u kunt "
                 "(een deel van) uw inleg verliezen. In het verleden behaalde resultaten bieden geen garantie voor de toekomst. Lees voor u belegt de essentiële-informatiedocumenten (KID) van de fondsen.")
@@ -322,7 +324,8 @@ def page_method(f, lang):
                 "Prices: closing prices on Xetra and Euronext Amsterdam in euro (Yahoo Finance), with holdings checked against a second source (Alpha Vantage). "
                 "Returns are price returns; for distributing funds dividends are not included. Trades are modelled at the Wednesday close in whole shares "
                 f"with an estimated {num(r['cost_bps'] / 100, 'en')}% cost per trade. Macro data: ECB Data Portal, Federal Reserve Bank of New York and Eurostat. "
-                "The commentary is drafted with the help of AI from the figures in this report only; every number in the text is checked automatically against those figures.")
+                + ("The commentary is drafted with the help of AI from the figures in this report only; every number in the text is checked automatically against those figures."
+                   if ai else "The commentary is fixed text, filled in automatically with the figures in this report."))
         disc = ("This report describes a hypothetical model portfolio managed by fixed rules. No money is actually invested. It is general information, not personal investment advice: "
                 "it does not take your financial situation, objectives or risk tolerance into account. Investing involves risk; you can lose some or all of your money. "
                 "Past performance is no guarantee of future results. Read the funds' key information documents (KID) before investing.")
@@ -390,9 +393,9 @@ ol.how li {{ margin-bottom: 2.5pt; font-size: 8.5pt; }}
 """
 
 
-def render_html(f: dict, c: dict, lang: str) -> str:
+def render_html(f: dict, c: dict, lang: str, ai: bool = False) -> str:
     css = CSS.replace("var(--footer)", f'"{T["footer"][lang]}"')
-    body = page_summary(f, c, lang) + page_performance(f, c, lang) + page_scan(f, c, lang, method=page_method(f, lang))
+    body = page_summary(f, c, lang) + page_performance(f, c, lang) + page_scan(f, c, lang, method=page_method(f, lang, ai=ai))
     return f'<!DOCTYPE html><html lang="{lang}"><head><meta charset="utf-8"><title>{t("title", lang)} {f["report_date"]}</title><style>{css}</style></head><body>{body}</body></html>'
 
 
@@ -416,7 +419,7 @@ def render(f: dict, c: dict, out_dir: Path) -> dict:
     out_dir.mkdir(parents=True, exist_ok=True)
     result = {}
     for lang in ("nl", "en"):
-        h = render_html(f, c[lang], lang)
+        h = render_html(f, c[lang], lang, ai=str(c.get("source", {}).get(lang, "")).startswith("ai:"))
         stem = f"weekly_index_review_{'nl_' if lang == 'nl' else ''}{f['report_date'].replace('-', '')}"
         (out_dir / f"{stem}.html").write_text(h, encoding="utf-8")
         doc = HTML(string=h, base_url=str(ROOT)).render()
