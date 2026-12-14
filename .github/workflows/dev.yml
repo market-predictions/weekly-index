@@ -34,6 +34,8 @@ jobs:
           TWELVEDATA_API_KEY: ${{ secrets.TWELVEDATA_API_KEY }}
           V2_AV_LIMIT: "3"
           V2_SIM_YEARS: "11"
+          V2_START_DATE: "2026-12-09"
+          V2_REPORT_DATE: "2026-12-09"
         run: |
           set -uo pipefail
           mkdir -p v2/evidence

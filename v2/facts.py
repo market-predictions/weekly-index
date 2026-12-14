@@ -17,15 +17,14 @@ from v2 import macro as M
 from v2.engine import Prices, apply, benchmark_index, benchmark_return, decide, scan
 
 ROOT = Path(__file__).resolve().parent
-MARKET_PANEL = [  # asset-class barometer shown in the report
-    ("VWCE", "World equity", "Wereldwijde aandelen"),
-    ("SXR8", "US equity (S&P 500)", "Amerikaanse aandelen (S&P 500)"),
-    ("EUNK", "European equity", "Europese aandelen"),
-    ("IJPA", "Japanese equity", "Japanse aandelen"),
-    ("EMIM", "Emerging-market equity", "Aandelen opkomende markten"),
-    ("EUNH", "Euro government bonds", "Euro-staatsobligaties"),
-    ("EUN5", "Euro corporate bonds", "Euro-bedrijfsobligaties"),
-    ("4GLD", "Gold", "Goud"),
+MARKET_PANEL = [  # index barometer shown in the report (via the UCITS trackers in the universe)
+    ("VWCE", "World (FTSE All-World)", "Wereld (FTSE All-World)"),
+    ("SXR8", "US: S&P 500", "VS: S&P 500"),
+    ("SXRV", "US: Nasdaq-100", "VS: Nasdaq-100"),
+    ("EUNK", "Europe: MSCI Europe", "Europa: MSCI Europe"),
+    ("IAEX", "Netherlands: AEX", "Nederland: AEX"),
+    ("IJPA", "Japan: MSCI Japan", "Japan: MSCI Japan"),
+    ("EMIM", "Emerging markets: MSCI EM", "Opkomende markten: MSCI EM"),
 ]
 
 

@@ -20,8 +20,8 @@ MONTHS = {
     "nl": ["januari", "februari", "maart", "april", "mei", "juni", "juli", "augustus", "september", "oktober", "november", "december"],
 }
 T = {
-    "title": {"en": "Weekly ETF Review", "nl": "Wekelijkse ETF Review"},
-    "subtitle": {"en": "European UCITS model portfolio", "nl": "Europese UCITS-modelportefeuille"},
+    "title": {"en": "Weekly Index Review", "nl": "Wekelijkse Index Review"},
+    "subtitle": {"en": "World equity indices · model portfolio of UCITS index ETFs", "nl": "Wereldwijde aandelenindices · modelportefeuille van UCITS-indexfondsen"},
     "footer": {"en": "Model portfolio · rules-based · not personal advice", "nl": "Modelportefeuille · regelgebaseerd · geen persoonlijk advies"},
     "value": {"en": "Portfolio value", "nl": "Waarde portefeuille"},
     "week": {"en": "This week", "nl": "Deze week"},
@@ -33,7 +33,7 @@ T = {
     "h_why": {"en": "Why", "nl": "Waarom"},
     "h_do": {"en": "What we are doing", "nl": "Wat we doen"},
     "att_title": {"en": "What explains the gap with the benchmark", "nl": "Wat verklaart het verschil met de benchmark"},
-    "bench_label": {"en": "Benchmark (70% VWCE / 30% EUNA)", "nl": "Benchmark (70% VWCE / 30% EUNA)"},
+    "bench_label": {"en": "Benchmark ({b})", "nl": "Benchmark ({b})"},
     "att_sub": {"en": "Contribution since {d}, percentage points", "nl": "Bijdrage sinds {d}, procentpunt"},
     "att_total": {"en": "Total gap", "nl": "Totaal verschil"},
     "cash_item": {"en": "Cash", "nl": "Kas"},
@@ -50,17 +50,17 @@ T = {
     "trend": {"en": "Trend", "nl": "Trend"}, "rank": {"en": "Rank", "nl": "Rang"}, "score": {"en": "Score", "nl": "Score"},
     "core": {"en": "Core", "nl": "Kern"}, "reference": {"en": "To sell", "nl": "Te verkopen"}, "satellite": {"en": "Satellite", "nl": "Satelliet"}, "defensive": {"en": "Defensive", "nl": "Defensief"},
     "up": {"en": "Up", "nl": "Op"}, "down": {"en": "Down", "nl": "Neer"},
-    "scan": {"en": "The scan: all funds ranked", "nl": "De scan: alle fondsen gerangschikt"},
-    "scan_intro": {"en": "{n} funds ranked on 3-, 6- and 12-month returns (score 0–100). Trend is up when the price is above its 200-day average.",
-                   "nl": "{n} fondsen gerangschikt op rendement over 3, 6 en 12 maanden (score 0–100). De trend is op wanneer de koers boven het 200-daags gemiddelde staat."},
+    "scan": {"en": "The scan: all indices ranked", "nl": "De scan: alle indices gerangschikt"},
+    "scan_intro": {"en": "{n} index funds ranked on 3-, 6- and 12-month returns (score 0–100). Trend is up when the price is above its 200-day average.",
+                   "nl": "{n} indexfondsen gerangschikt op rendement over 3, 6 en 12 maanden (score 0–100). De trend is op wanneer de koers boven het 200-daags gemiddelde staat."},
     "state": {"en": "Market state", "nl": "Markttoestand"},
     "risk_on": {"en": "Risk-on", "nl": "Risicobereid"}, "risk_off": {"en": "Risk-off (defensive)", "nl": "Defensief"},
-    "breadth": {"en": "{b}% of ranked funds in an uptrend (defensive below {t}% with world equity in a downtrend)",
-                "nl": "{b}% van de gerangschikte fondsen in een opwaartse trend (defensief onder {t}% bij een dalende trend in wereldaandelen)"},
+    "breadth": {"en": "{b}% of ranked indices in an uptrend (defensive below {t}% with world equity in a downtrend)",
+                "nl": "{b}% van de gerangschikte indices in een opwaartse trend (defensief onder {t}% bij een dalende trend in wereldaandelen)"},
     "top10": {"en": "Top 10", "nl": "Top 10"}, "bottom5": {"en": "Bottom 5", "nl": "Onderste 5"},
     "held": {"en": "held", "nl": "in bezit"}, "new": {"en": "new", "nl": "nieuw"},
     "markets": {"en": "Markets and macro", "nl": "Markten en macro"},
-    "asset": {"en": "Asset class", "nl": "Categorie"},
+    "asset": {"en": "Index", "nl": "Index"},
     "indicator": {"en": "Indicator", "nl": "Indicator"}, "latest": {"en": "Latest", "nl": "Laatste"},
     "m1ago": {"en": "1 mo ago", "nl": "1 mnd geleden"}, "y1ago": {"en": "1 yr ago", "nl": "1 jaar geleden"}, "asof": {"en": "Date", "nl": "Datum"},
     "unavailable": {"en": "unavailable", "nl": "niet beschikbaar"}, "not_current": {"en": "not current", "nl": "niet actueel"},
@@ -215,7 +215,7 @@ def page_summary(f, c, lang):
 <h1>{e(c["headline"])}</h1>
 <div class="kpis">{tiles}</div>
 <div class="chart-head"><span>{t("chart_title", lang)} {long_date(f["track_record_start"], lang)}</span>
-<span class="legend"><i style="background:{BLUE}"></i>{t("portfolio", lang)} <i style="background:{ORANGE}"></i>{t("bench_label", lang)}</span></div>
+<span class="legend"><i style="background:{BLUE}"></i>{t("portfolio", lang)} <i style="background:{ORANGE}"></i>{t("bench_label", lang, b=f["benchmark"]["label"])}</span></div>
 {chart_svg(f["chart"], lang)}
 <div class="story"><div class="narr">
 <h3>{t("h_happened", lang)}</h3><p>{e(c["what_happened"])}</p>
@@ -295,15 +295,15 @@ def page_method(f, lang):
     r = f["rules"]
     if lang == "nl":
         how = [
-            f"Kern: VWCE (aandelen) en EUNA (obligaties). Daaromheen {r['satellites']['risk_on']} satellieten van circa {num(r['satellite_weight_pct'], 'nl', 0)}% en een kleine kaspositie (doel {num(r['cash_target_pct'], 'nl', 0)}%).",
-            "Elke week worden alle fondsen gerangschikt op rendement over 3, 6 en 12 maanden; de sterkste met een opwaartse trend vullen de satellietplaatsen, één per thema of regio.",
-            f"Een satelliet blijft zolang hij in de top 15 staat en de trend op is; een nieuw fonds vervangt hem alleen bij minstens {r['replacement_margin_pts']} punten meer. Verkoop op trend volgt na twee weken onder het 200-daags gemiddelde.",
-            f"Defensief bij een dalende trend in wereldaandelen en zwakke breedte: {r['satellites']['risk_off']} satellieten, de rest in een geldmarktfonds (XEON). Bij inflatie boven 3% en stijgend houdt de kern kortlopende staatsobligaties (IBGS) aan.",
-            f"Maximaal {r['max_changes_per_week']} fondswissels per week. Doel: meedoen met de markt en grote verliezen beperken; de regels beloven geen beter rendement dan de benchmark.",
+            f"Kern: wereldwijde aandelen via VWCE (FTSE All-World). Daaromheen {r['satellites']['risk_on']} satellieten van circa {num(r['satellite_weight_pct'], 'nl', 0)}%: indexfondsen op landen, regio's en stijlen. Een kleine kaspositie (doel {num(r['cash_target_pct'], 'nl', 0)}%). Alleen aandelen; geen hefboom en geen short.",
+            "Elke week worden alle indices gerangschikt op rendement over 3, 6 en 12 maanden; de sterkste met een opwaartse trend vullen de satellietplaatsen, hooguit één per land, regio of stijl.",
+            f"Een satelliet blijft zolang hij in de top 15 staat en de trend op is; een nieuwe index vervangt hem alleen bij minstens {r['replacement_margin_pts']} punten meer. Verkoop op trend volgt na twee weken onder het 200-daags gemiddelde.",
+            f"Defensief bij een dalende trend in wereldaandelen en zwakke breedte: {r['satellites']['risk_off']} satellieten, de rest van het satellietbudget in een geldmarktfonds (XEON).",
+            f"Maximaal {r['max_changes_per_week']} fondswissels per week. Doel: meedoen met de wereldmarkt en grote verliezen beperken; de regels beloven geen beter rendement dan de benchmark.",
         ]
-        data = ("Benchmark: 70% wereldwijde aandelen (VWCE) en 30% wereldwijde obligaties (EUNA), wekelijks geherbalanceerd. "
+        data = ("Benchmark: 100% wereldwijde aandelen (VWCE). "
                 "Koersen: slotkoersen op Xetra en Euronext Amsterdam in euro (Yahoo Finance), posities gecontroleerd tegen een tweede bron (Alpha Vantage). "
-                "Rendementen zijn koersrendementen; bij uitkerende fondsen (Dist) zijn dividenden niet meegerekend. Transacties worden gemodelleerd tegen de slotkoers van woensdag "
+                "Rendementen zijn koersrendementen; bij uitkerende fondsen zijn dividenden niet meegerekend. Transacties worden gemodelleerd tegen de slotkoers van woensdag "
                 f"met hele stukken en {num(r['cost_bps'] / 100, 'nl')}% geschatte kosten per transactie. " +
                 "Macrodata: ECB Data Portal, Federal Reserve Bank of New York en Eurostat. Het commentaar is opgesteld met behulp van AI op basis van uitsluitend de cijfers in dit rapport; "
                 "elk getal in de tekst wordt automatisch gecontroleerd tegen die cijfers.")
@@ -312,15 +312,15 @@ def page_method(f, lang):
                 "(een deel van) uw inleg verliezen. In het verleden behaalde resultaten bieden geen garantie voor de toekomst. Lees voor u belegt de essentiële-informatiedocumenten (KID) van de fondsen.")
     else:
         how = [
-            f"Core: VWCE (equities) and EUNA (bonds). Around it {r['satellites']['risk_on']} satellites of about {num(r['satellite_weight_pct'], 'en', 0)}% and a small cash position (target {num(r['cash_target_pct'], 'en', 0)}%).",
-            "Every week all funds are ranked on 3-, 6- and 12-month returns; the strongest in an uptrend fill the satellite slots, one per theme or region.",
+            f"Core: world equity via VWCE (FTSE All-World). Around it {r['satellites']['risk_on']} satellites of about {num(r['satellite_weight_pct'], 'en', 0)}%: index funds on countries, regions and styles. A small cash position (target {num(r['cash_target_pct'], 'en', 0)}%). Equities only; no leverage and no short positions.",
+            "Every week all indices are ranked on 3-, 6- and 12-month returns; the strongest in an uptrend fill the satellite slots, at most one per country, region or style.",
             f"A satellite stays while it ranks in the top 15 and its trend is up; a newcomer replaces it only if it scores at least {r['replacement_margin_pts']} points higher. A trend sale follows two weeks below the 200-day average.",
-            f"Defensive when world equity is in a downtrend and breadth is weak: {r['satellites']['risk_off']} satellites, the rest in a money-market fund (XEON). With inflation above 3% and rising, the core holds short-dated government bonds (IBGS).",
-            f"At most {r['max_changes_per_week']} fund changes per week. Aim: keep up with the market and limit large losses; the rules do not promise to beat the benchmark.",
+            f"Defensive when world equity is in a downtrend and breadth is weak: {r['satellites']['risk_off']} satellites, the rest of the satellite budget in a money-market fund (XEON).",
+            f"At most {r['max_changes_per_week']} fund changes per week. Aim: keep up with the world market and limit large losses; the rules do not promise to beat the benchmark.",
         ]
-        data = ("Benchmark: 70% world equity (VWCE) and 30% global bonds (EUNA), rebalanced weekly. "
+        data = ("Benchmark: 100% world equity (VWCE). "
                 "Prices: closing prices on Xetra and Euronext Amsterdam in euro (Yahoo Finance), with holdings checked against a second source (Alpha Vantage). "
-                "Returns are price returns; for distributing funds (Dist) dividends are not included. Trades are modelled at the Wednesday close in whole shares "
+                "Returns are price returns; for distributing funds dividends are not included. Trades are modelled at the Wednesday close in whole shares "
                 f"with an estimated {num(r['cost_bps'] / 100, 'en')}% cost per trade. Macro data: ECB Data Portal, Federal Reserve Bank of New York and Eurostat. "
                 "The commentary is drafted with the help of AI from the figures in this report only; every number in the text is checked automatically against those figures.")
         disc = ("This report describes a hypothetical model portfolio managed by fixed rules. No money is actually invested. It is general information, not personal investment advice: "
@@ -417,7 +417,7 @@ def render(f: dict, c: dict, out_dir: Path) -> dict:
     result = {}
     for lang in ("nl", "en"):
         h = render_html(f, c[lang], lang)
-        stem = f"weekly_etf_review_{'nl_' if lang == 'nl' else ''}{f['report_date'].replace('-', '')}"
+        stem = f"weekly_index_review_{'nl_' if lang == 'nl' else ''}{f['report_date'].replace('-', '')}"
         (out_dir / f"{stem}.html").write_text(h, encoding="utf-8")
         doc = HTML(string=h, base_url=str(ROOT)).render()
         doc.write_pdf(out_dir / f"{stem}.pdf")

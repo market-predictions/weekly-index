@@ -21,7 +21,7 @@ BANNED = {
     "nl": ["u moet", "je moet", "wij raden", "we raden", "gegarandeerd", "zal stijgen", "zal dalen", "nu kopen", "nu verkopen"],
 }
 
-SYSTEM = """You write the commentary for a premium weekly model-portfolio report on European UCITS ETFs.
+SYSTEM = """You write the commentary for a premium weekly model-portfolio report on world equity indices, held through European UCITS index ETFs.
 
 Hard rules:
 1. Use ONLY the facts in the JSON you receive. Do not add any number, date, price, rate, event or name that is not in it.
@@ -39,7 +39,7 @@ Return a JSON object with exactly these keys, written in the requested language.
 - "why": 2-3 sentences. Explain the gap with the benchmark using "attribution.since_start" (and "attribution.week" if relevant): name the one or two items with the largest contribution in points ("pts"), with their own return ("own_return_pct") and weight at the start ("start_weight_pct"). Cash counts as an item: idle cash costs return when the benchmark rises. Contributions are in percentage points of the gap.
 - "what_we_do": 2-3 sentences. What the rules decided this week and why, in plain words (summarise the trades and deferred changes; details follow in a table).
 - "trades": a list with one object {"id": <ticker>, "text": <one sentence>} per trade, then one per deferred change (say it is planned for a later week and why).
-- "markets": 3-4 sentences on the market panel and the macro indicators.
+- "markets": 3-4 sentences on the index panel (world, US, Europe, Netherlands, Japan, emerging markets) and the macro indicators.
 - "watch": a list of 2-3 short sentences on what the rules are watching next (e.g. held funds whose rank or trend is close to a threshold, deferred changes).
 """
 
@@ -164,8 +164,9 @@ def reason_text(t: dict, lang: str) -> str:
         return (f"Defensieve stand: nog {p['slots']} satellieten; dit is de zwakste positie (plaats {p['rank']})." if nl
                 else f"Defensive mode allows {p['slots']} satellites; this is the weakest holding (rank {p['rank']}).")
     if w == "not_in_target":
-        return (f"Geen onderdeel van de doelportefeuille: de kern bestaat uit {p['core_equity']} en {p['core_bonds']}." if nl
-                else f"Not part of the target portfolio: the core is {p['core_equity']} plus {p['core_bonds']}.")
+        core = " en ".join(x for x in (p.get("core_equity"), p.get("core_bonds")) if x) if nl else " plus ".join(x for x in (p.get("core_equity"), p.get("core_bonds")) if x)
+        return (f"Geen onderdeel van de doelportefeuille: de kern bestaat uit {core}." if nl
+                else f"Not part of the target portfolio: the core is {core}.")
     if w == "selected":
         return (f"Nieuw: plaats {p['rank']} van {p['n']} in de scan, score {p['score']}, opwaartse trend." if nl
                 else f"New: rank {p['rank']} of {p['n']} in the scan, score {p['score']}, in an uptrend.")
@@ -208,13 +209,13 @@ def fallback(facts: dict, lang: str) -> dict:
     if _w and p["difference_vs_benchmark_pts"] < 0 and _w["pts"] < 0 and _w["id"] != "CASH":
         headline = (f"{_w['id']} is de belangrijkste reden voor de achterstand op de benchmark" if nl
                     else f"{_w['id']} is the main reason the portfolio trails its benchmark")
-    happened = (f"De modelportefeuille {up_dn(p['week_return_pct'])} deze week {_fmt(abs(p['week_return_pct']), lang)}%, tegen {_fmt(p['benchmark_week_return_pct'], lang)}% voor de benchmark (70% VWCE / 30% EUNA). "
+    happened = (f"De modelportefeuille {up_dn(p['week_return_pct'])} deze week {_fmt(abs(p['week_return_pct']), lang)}%, tegen {_fmt(p['benchmark_week_return_pct'], lang)}% voor de benchmark ({facts['benchmark']['label']}). "
                 f"Sinds {_long(facts['track_record_start'], lang)} is het rendement {_fmt(p['since_start_return_pct'], lang)}% tegen {_fmt(p['benchmark_since_start_return_pct'], lang)}%: een achterstand van {_fmt(abs(p['difference_vs_benchmark_pts']), lang)} procentpunt."
                 if nl and p['difference_vs_benchmark_pts'] < 0 else
-                f"De modelportefeuille {up_dn(p['week_return_pct'])} deze week {_fmt(abs(p['week_return_pct']), lang)}%, tegen {_fmt(p['benchmark_week_return_pct'], lang)}% voor de benchmark (70% VWCE / 30% EUNA). "
+                f"De modelportefeuille {up_dn(p['week_return_pct'])} deze week {_fmt(abs(p['week_return_pct']), lang)}%, tegen {_fmt(p['benchmark_week_return_pct'], lang)}% voor de benchmark ({facts['benchmark']['label']}). "
                 f"Sinds {_long(facts['track_record_start'], lang)} is het rendement {_fmt(p['since_start_return_pct'], lang)}% tegen {_fmt(p['benchmark_since_start_return_pct'], lang)}%."
                 if nl else
-                f"The model portfolio {up_dn(p['week_return_pct'])} {_fmt(abs(p['week_return_pct']), lang)}% this week, against {_fmt(p['benchmark_week_return_pct'], lang)}% for the benchmark (70% VWCE / 30% EUNA). "
+                f"The model portfolio {up_dn(p['week_return_pct'])} {_fmt(abs(p['week_return_pct']), lang)}% this week, against {_fmt(p['benchmark_week_return_pct'], lang)}% for the benchmark ({facts['benchmark']['label']}). "
                 f"Since {_long(facts['track_record_start'], lang)} it returned {_fmt(p['since_start_return_pct'], lang)}% against {_fmt(p['benchmark_since_start_return_pct'], lang)}%"
                 + (f", a shortfall of {_fmt(abs(p['difference_vs_benchmark_pts']), lang)} percentage points." if p['difference_vs_benchmark_pts'] < 0 else "."))
     att = (facts.get("attribution") or {}).get("since_start") or {"items": []}
@@ -237,8 +238,8 @@ def fallback(facts: dict, lang: str) -> dict:
     mk = facts["market"]
     best = max(mk, key=lambda m: m["week_pct"] or -99)
     worst = min(mk, key=lambda m: m["week_pct"] or 99)
-    markets = (f"Sterkste categorie deze week: {best['label_nl']} ({_fmt(best['week_pct'], lang)}%); zwakste: {worst['label_nl']} ({_fmt(worst['week_pct'], lang)}%)." if nl
-               else f"Strongest asset class this week: {best['label_en']} ({_fmt(best['week_pct'], lang)}%); weakest: {worst['label_en']} ({_fmt(worst['week_pct'], lang)}%).")
+    markets = (f"Sterkste index deze week: {best['label_nl']} ({_fmt(best['week_pct'], lang)}%); zwakste: {worst['label_nl']} ({_fmt(worst['week_pct'], lang)}%)." if nl
+               else f"Strongest index this week: {best['label_en']} ({_fmt(best['week_pct'], lang)}%); weakest: {worst['label_en']} ({_fmt(worst['week_pct'], lang)}%).")
     watch = [(f"Gepland: {('koop' if x['kind'] == 'entry' else 'verkoop')} {x['id']} ({short(x['name'])})." if nl
               else f"Planned: {('buy' if x['kind'] == 'entry' else 'sell')} {x['id']} ({short(x['name'])}).") for x in facts["deferred"][:3]] or [
         "Geen geplande wijzigingen." if nl else "No planned changes."]

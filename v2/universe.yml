@@ -6,7 +6,8 @@
 #
 # status:
 #   verified        = the EUR line returns daily closes in EUR and the fund name on
-#                     that line matches this entry (evidence: v2/evidence/probe_*.json)
+#                     that line matches this entry (evidence: v2/evidence/discover_20261214.json,
+#                     v2/evidence/probe_*.json)
 #   to_verify       = not yet confirmed; excluded from the scan
 #   line_not_found  = no EUR line with data found; excluded from the scan
 #
@@ -27,36 +28,36 @@ benchmark: VWCE
 instruments:
 
   # ── Core and defensive ───────────────────────────────────────────────────
-  - {id: VWCE, name: Vanguard FTSE All-World UCITS ETF Acc, isin: IE00BK5BQT80, exchange: Xetra, currency: EUR, asset_class: equity, region: global, sleeve: core, status: to_verify}
-  - {id: XEON, name: Xtrackers II EUR Overnight Rate Swap UCITS ETF, isin: LU0290358497, exchange: Xetra, currency: EUR, asset_class: cash_like, segment: money_market, sleeve: defensive, status: to_verify}
+  - {id: VWCE, name: Vanguard FTSE All-World UCITS ETF Acc, isin: IE00BK5BQT80, exchange: Xetra, currency: EUR, asset_class: equity, region: global, sleeve: core, status: verified}
+  - {id: XEON, name: Xtrackers II EUR Overnight Rate Swap UCITS ETF, isin: LU0290358497, exchange: Xetra, currency: EUR, asset_class: cash_like, segment: money_market, sleeve: defensive, status: verified}
 
   # ── United States (one at a time) ────────────────────────────────────────
-  - {id: SXR8, name: iShares Core S&P 500 UCITS ETF Acc, isin: IE00B5BMR087, exchange: Xetra, currency: EUR, asset_class: equity, index: S&P 500, region: us, sleeve: satellite, status: to_verify}
-  - {id: SXRV, name: iShares Nasdaq 100 UCITS ETF Acc, isin: IE00B53SZB19, exchange: Xetra, currency: EUR, asset_class: equity, index: Nasdaq-100, region: us, sleeve: satellite, status: to_verify}
-  - {id: ZPRR, name: SPDR Russell 2000 US Small Cap UCITS ETF, isin: IE00BJ38QD84, exchange: Xetra, currency: EUR, asset_class: equity, index: Russell 2000, region: us, sleeve: satellite, status: to_verify}
-  - {id: XDEW, name: Xtrackers S&P 500 Equal Weight UCITS ETF 1C, isin: IE00BLNMYC90, exchange: Xetra, currency: EUR, asset_class: equity, index: S&P 500 Equal Weight, region: us, sleeve: satellite, status: to_verify}
+  - {id: SXR8, name: iShares Core S&P 500 UCITS ETF Acc, isin: IE00B5BMR087, exchange: Xetra, currency: EUR, asset_class: equity, index: S&P 500, region: us, sleeve: satellite, status: verified}
+  - {id: SXRV, name: iShares Nasdaq 100 UCITS ETF Acc, isin: IE00B53SZB19, exchange: Xetra, currency: EUR, asset_class: equity, index: Nasdaq-100, region: us, sleeve: satellite, status: verified}
+  - {id: ZPRR, name: SPDR Russell 2000 US Small Cap UCITS ETF, isin: IE00BJ38QD84, exchange: Xetra, currency: EUR, asset_class: equity, index: Russell 2000, region: us, sleeve: satellite, status: verified}
+  - {id: XDEW, name: Xtrackers S&P 500 Equal Weight UCITS ETF 1C, isin: IE00BLNMYC90, exchange: Xetra, currency: EUR, asset_class: equity, index: S&P 500 Equal Weight, region: us, sleeve: satellite, status: verified}
 
   # ── Europe ───────────────────────────────────────────────────────────────
-  - {id: EUNK, name: iShares Core MSCI Europe UCITS ETF Acc, isin: IE00B4K48X80, exchange: Xetra, currency: EUR, asset_class: equity, index: MSCI Europe, region: europe, sleeve: satellite, status: to_verify}
-  - {id: SXRT, name: iShares Core EURO STOXX 50 UCITS ETF Acc, isin: IE00B53L3W79, exchange: Xetra, currency: EUR, asset_class: equity, index: EURO STOXX 50, region: europe, sleeve: satellite, status: to_verify}
-  - {id: EXS1, name: iShares Core DAX UCITS ETF (DE), isin: DE0005933931, exchange: Xetra, currency: EUR, asset_class: equity, index: DAX, region: germany, sleeve: satellite, status: to_verify}
-  - {id: IAEX, name: iShares AEX UCITS ETF, isin: IE00B0M62Y33, exchange: Euronext Amsterdam, currency: EUR, asset_class: equity, index: AEX, region: netherlands, sleeve: satellite, status: to_verify}
-  - {id: XSMI, name: Xtrackers Switzerland UCITS ETF 1D, isin: LU0274221281, exchange: Xetra, currency: EUR, asset_class: equity, index: SMI, region: switzerland, sleeve: satellite, status: to_verify}
-  - {id: XDUK, name: Xtrackers FTSE 100 UCITS ETF 1C, isin: LU0838780707, exchange: Xetra, currency: EUR, asset_class: equity, index: FTSE 100, region: uk, sleeve: satellite, status: to_verify}
+  - {id: EUNK, name: iShares Core MSCI Europe UCITS ETF Acc, isin: IE00B4K48X80, exchange: Xetra, currency: EUR, asset_class: equity, index: MSCI Europe, region: europe, sleeve: satellite, status: verified}
+  - {id: SXRT, name: iShares Core EURO STOXX 50 UCITS ETF Acc, isin: IE00B53L3W79, exchange: Xetra, currency: EUR, asset_class: equity, index: EURO STOXX 50, region: europe, sleeve: satellite, status: verified}
+  - {id: EXS1, name: iShares Core DAX UCITS ETF (DE), isin: DE0005933931, exchange: Xetra, currency: EUR, asset_class: equity, index: DAX, region: germany, sleeve: satellite, status: verified}
+  - {id: IAEX, name: iShares AEX UCITS ETF, isin: IE00B0M62Y33, exchange: Euronext Amsterdam, currency: EUR, asset_class: equity, index: AEX, region: netherlands, sleeve: satellite, status: verified}
+  - {id: XSMI, name: Xtrackers Switzerland UCITS ETF 1D, isin: LU0274221281, exchange: Xetra, currency: EUR, asset_class: equity, index: SMI, region: switzerland, sleeve: satellite, status: verified}
+  - {id: XDUK, name: Xtrackers FTSE 100 UCITS ETF 1C, isin: LU0838780707, exchange: Xetra, currency: EUR, asset_class: equity, index: FTSE 100, region: uk, sleeve: satellite, status: verified}
 
   # ── Asia-Pacific and emerging markets ────────────────────────────────────
-  - {id: IJPA, name: iShares Core MSCI Japan IMI UCITS ETF Acc, isin: IE00B4L5YX21, exchange: Euronext Amsterdam, currency: EUR, asset_class: equity, index: MSCI Japan IMI, region: japan, sleeve: satellite, status: to_verify}
-  - {id: SXR1, name: iShares Core MSCI Pacific ex Japan UCITS ETF, isin: IE00B52MJY50, exchange: Xetra, currency: EUR, asset_class: equity, index: MSCI Pacific ex Japan, region: pacific_ex_japan, sleeve: satellite, status: to_verify}
-  - {id: EMIM, name: iShares Core MSCI EM IMI UCITS ETF Acc, isin: IE00BKM4GZ66, exchange: Euronext Amsterdam, currency: EUR, asset_class: equity, index: MSCI EM IMI, region: emerging, sleeve: satellite, status: to_verify}
-  - {id: ICGA, name: iShares MSCI China UCITS ETF Acc, isin: IE00BJ5JPG56, exchange: Xetra, currency: EUR, asset_class: equity, index: MSCI China, region: china, sleeve: satellite, status: to_verify}
-  - {id: QDV5, name: iShares MSCI India UCITS ETF Acc, isin: IE00BZCQB185, exchange: Xetra, currency: EUR, asset_class: equity, index: MSCI India, region: india, sleeve: satellite, status: to_verify}
-  - {id: XMTW, name: Xtrackers MSCI Taiwan UCITS ETF 1C, isin: LU0292109187, exchange: Xetra, currency: EUR, asset_class: equity, index: MSCI Taiwan, region: taiwan, sleeve: satellite, status: to_verify}
-  - {id: XMKO, name: Xtrackers MSCI Korea UCITS ETF 1C, isin: LU0292100046, exchange: Xetra, currency: EUR, asset_class: equity, index: MSCI Korea, region: korea, sleeve: satellite, status: to_verify}
-  - {id: IQQB, name: iShares MSCI Brazil UCITS ETF (Dist), isin: IE00B0M63516, exchange: Xetra, currency: EUR, asset_class: equity, index: MSCI Brazil, region: brazil, sleeve: satellite, status: to_verify}
+  - {id: IJPA, name: iShares Core MSCI Japan IMI UCITS ETF Acc, isin: IE00B4L5YX21, exchange: Euronext Amsterdam, currency: EUR, asset_class: equity, index: MSCI Japan IMI, region: japan, sleeve: satellite, status: verified}
+  - {id: SXR1, name: iShares Core MSCI Pacific ex Japan UCITS ETF, isin: IE00B52MJY50, exchange: Xetra, currency: EUR, asset_class: equity, index: MSCI Pacific ex Japan, region: pacific_ex_japan, sleeve: satellite, status: verified}
+  - {id: EMIM, name: iShares Core MSCI EM IMI UCITS ETF Acc, isin: IE00BKM4GZ66, exchange: Euronext Amsterdam, currency: EUR, asset_class: equity, index: MSCI EM IMI, region: emerging, sleeve: satellite, status: verified}
+  - {id: ICGA, name: iShares MSCI China UCITS ETF Acc, isin: IE00BJ5JPG56, exchange: Xetra, currency: EUR, asset_class: equity, index: MSCI China, region: china, sleeve: satellite, status: verified}
+  - {id: QDV5, name: iShares MSCI India UCITS ETF Acc, isin: IE00BZCQB185, exchange: Xetra, currency: EUR, asset_class: equity, index: MSCI India, region: india, sleeve: satellite, status: verified}
+  - {id: DBX5, name: Xtrackers MSCI Taiwan UCITS ETF 1C, isin: LU0292109187, exchange: Xetra, currency: EUR, asset_class: equity, index: MSCI Taiwan, region: taiwan, sleeve: satellite, status: verified}
+  - {id: DBX8, name: Xtrackers MSCI Korea UCITS ETF 1C, isin: LU0292100046, exchange: Xetra, currency: EUR, asset_class: equity, index: MSCI Korea, region: korea, sleeve: satellite, status: verified}
+  - {id: IQQB, name: iShares MSCI Brazil UCITS ETF (Dist), isin: IE00B0M63516, exchange: Xetra, currency: EUR, asset_class: equity, index: MSCI Brazil, region: brazil, sleeve: satellite, status: verified}
 
   # ── World styles (one per style) ─────────────────────────────────────────
-  - {id: IS3Q, name: iShares Edge MSCI World Quality Factor UCITS ETF, isin: IE00BP3QZ601, exchange: Xetra, currency: EUR, asset_class: equity, index: MSCI World Quality, factor: quality, sleeve: satellite, status: to_verify}
-  - {id: IS3S, name: iShares Edge MSCI World Value Factor UCITS ETF, isin: IE00BP3QZB59, exchange: Xetra, currency: EUR, asset_class: equity, index: MSCI World Value, factor: value, sleeve: satellite, status: to_verify}
-  - {id: IS3R, name: iShares Edge MSCI World Momentum Factor UCITS ETF, isin: IE00BP3QZ825, exchange: Xetra, currency: EUR, asset_class: equity, index: MSCI World Momentum, factor: momentum, sleeve: satellite, status: to_verify}
-  - {id: IQQ0, name: iShares Edge MSCI World Minimum Volatility UCITS ETF, isin: IE00B8FHGS14, exchange: Xetra, currency: EUR, asset_class: equity, index: MSCI World Minimum Volatility, factor: min_vol, sleeve: satellite, status: to_verify}
-  - {id: IUSN, name: iShares MSCI World Small Cap UCITS ETF Acc, isin: IE00BF4RFH31, exchange: Xetra, currency: EUR, asset_class: equity, index: MSCI World Small Cap, segment: world_small_cap, sleeve: satellite, status: to_verify}
+  - {id: IS3Q, name: iShares Edge MSCI World Quality Factor UCITS ETF, isin: IE00BP3QZ601, exchange: Xetra, currency: EUR, asset_class: equity, index: MSCI World Quality, factor: quality, sleeve: satellite, status: verified}
+  - {id: IS3S, name: iShares Edge MSCI World Value Factor UCITS ETF, isin: IE00BP3QZB59, exchange: Xetra, currency: EUR, asset_class: equity, index: MSCI World Value, factor: value, sleeve: satellite, status: verified}
+  - {id: IS3R, name: iShares Edge MSCI World Momentum Factor UCITS ETF, isin: IE00BP3QZ825, exchange: Xetra, currency: EUR, asset_class: equity, index: MSCI World Momentum, factor: momentum, sleeve: satellite, status: verified}
+  - {id: IQQ0, name: iShares Edge MSCI World Minimum Volatility UCITS ETF, isin: IE00B8FHGS14, exchange: Xetra, currency: EUR, asset_class: equity, index: MSCI World Minimum Volatility, factor: min_vol, sleeve: satellite, status: verified}
+  - {id: IUSN, name: iShares MSCI World Small Cap UCITS ETF Acc, isin: IE00BF4RFH31, exchange: Xetra, currency: EUR, asset_class: equity, index: MSCI World Small Cap, segment: world_small_cap, sleeve: satellite, status: verified}

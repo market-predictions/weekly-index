@@ -59,17 +59,20 @@ def rules_hold() -> None:
     uni = [i for i in yaml.safe_load((ROOT / "universe.yml").read_text())["instruments"] if i.get("status") == "verified"]
     prices = Prices(list(csv.DictReader((ROOT / "state" / "prices.csv").open())))
     port = json.loads((ROOT / "state" / "portfolio.json").read_text())
-    hold = {"L0CK": 934, "DFEN": 207, "VWCE": 151, "EUNA": 1526, "SXR8": 10, "IQQQ": 149}
-    last = date.fromisoformat(port["as_of"])
+    first = date.fromisoformat(prices.dates[pol["trend_reference"]][0]) + timedelta(days=400)
+    weeks = sim.wednesdays(first, date.fromisoformat(port["as_of"]))
     with contextlib.redirect_stdout(io.StringIO()), tempfile.TemporaryDirectory() as tmp:
         sim.ROOT = Path(tmp)
-        s = sim.run("acceptance", hold, 28101.01, "2026-08-14", sim.wednesdays(date(2026, 8, 19), last), prices, uni, pol)
+        s = sim.run("acceptance", {}, float(pol["opening"]["start_cash_eur"]), weeks[0], weeks, prices, uni, pol)
         sim.ROOT = ROOT
     rc = s["rule_checks"]
-    check(rc["max_changes_in_a_week"] <= pol["turnover"]["max_instrument_changes_per_week"] + 1,
-          f"at most {pol['turnover']['max_instrument_changes_per_week']} fund changes a week (+1 for a bond-core switch): max {rc['max_changes_in_a_week']}")
+    check(rc["max_changes_in_a_week"] <= pol["turnover"]["max_instrument_changes_per_week"],
+          f"at most {pol['turnover']['max_instrument_changes_per_week']} fund changes a week after the opening week: max {rc['max_changes_in_a_week']}")
     check(rc["max_satellite_weight_pct"] <= pol["satellites"]["max_weight_each"] * 100 + 0.5, f"satellite weight ≤ {pol['satellites']['max_weight_each']:.0%}: max {rc['max_satellite_weight_pct']}%")
     check(rc["max_satellites_held"] <= pol["satellites"]["count"]["risk_on"] + 1, f"satellites held ≤ {pol['satellites']['count']['risk_on']} (+1 in transition): max {rc['max_satellites_held']}")
+    held = {p["id"] for p in port["positions"]}
+    allowed = {i["id"] for i in uni if i["sleeve"] in ("core", "satellite", "defensive")}
+    check(held <= allowed, f"only verified UCITS index trackers held{' — not allowed: ' + ', '.join(sorted(held - allowed)) if held - allowed else ''}")
 
 
 def fresh_state() -> None:

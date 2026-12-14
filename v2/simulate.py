@@ -1,12 +1,10 @@
 """Historical test of the v2 rules.
 
-A: from the real 14 Aug 2026 holdings, weekly decisions 19 Aug → last Wednesday.
-B: from €100,000 cash, weekly decisions over ~2 years (sanity run of behaviour).
+From €100,000 cash, weekly decisions over all available history (and each half,
+as a rough stability check). This is NOT the track record; it shows what the
+rules would have done.
 
-This does NOT rewrite the track record: the real holdings were unchanged since
-14 Aug (v2/state/history.csv). It shows what the rules would have done.
-
-Biases (disclosed): the universe was chosen in Nov 2026 (survivorship /
+Biases (disclosed): the universe was chosen in Dec 2026 (survivorship /
 hindsight in fund selection); one price source family; costs are an estimate.
 """
 from __future__ import annotations
@@ -40,8 +38,15 @@ def run(name: str, holdings: dict[str, int], cash: float, start: str, dates: lis
     bench0 = bidx[start]
     start_value = round(cash + sum(sh * prices.close(i, start) for i, sh in holdings.items()), 2)
     for d in dates:
-        sc = scan(prices, uni, pol, d)
-        dec = decide(d, holdings, cash, prices, uni, pol, sc)
+        p = pol
+        opening = not holdings and bool(pol.get("opening"))
+        if opening:  # opening week: invest all cash at once, as start.py does
+            import copy
+            p = copy.deepcopy(pol)
+            p["turnover"]["max_instrument_changes_per_week"] = 99
+            p["cash"]["max_net_deployment_per_week_pct_nav"] = 100
+        sc = scan(prices, uni, p, d)
+        dec = decide(d, holdings, cash, prices, uni, p, sc)
         holdings, cash = apply(holdings, cash, dec)
         if cash < -0.005:
             raise SystemExit(f"{name} {d}: negative cash {cash}")
@@ -49,10 +54,11 @@ def run(name: str, holdings: dict[str, int], cash: float, start: str, dates: lis
         nav = round(cash + sum(sh * px[i] for i, sh in holdings.items()), 2)
         w = {i: sh * px[i] / nav for i, sh in holdings.items()}
         sats = [i for i in holdings if next(u for u in uni if u["id"] == i)["sleeve"] == "satellite"]
-        core = w.get(pol["core"]["equity"], 0) + w.get(pol["core"]["bonds"], 0)
+        core = w.get(pol["core"]["equity"], 0) + w.get(pol["core"].get("bonds"), 0)
         n_changes = sum(1 for t in dec.trades if t["kind"] in ("entry", "exit") or (t["side"] == "sell" and t["id"] not in holdings))
         checks.append({
             "date": d,
+            "opening": opening,
             "changes": n_changes,
             "max_sat_weight": round(max([w[i] for i in sats], default=0), 4),
             "n_sats": len(sats),
@@ -76,6 +82,7 @@ def run(name: str, holdings: dict[str, int], cash: float, start: str, dates: lis
     rets = [navs[i] / navs[i - 1] - 1 for i in range(1, len(navs))]
     vol = (math.sqrt(sum((r - sum(rets) / len(rets)) ** 2 for r in rets) / (len(rets) - 1)) * math.sqrt(52)) if len(rets) > 2 else None
     traded = sum(t["amount"] for t in trades_log)
+    rc_weeks = [c for c in checks if not c["opening"]] or checks  # the opening week is exempt from the weekly limits
     years = max((date.fromisoformat(dates[-1]) - date.fromisoformat(dates[0])).days / 365.25, 1 / 52)
     summary = {
         "run": name, "from": dates[0], "to": dates[-1], "weeks": len(dates),
@@ -87,12 +94,12 @@ def run(name: str, holdings: dict[str, int], cash: float, start: str, dates: lis
         "costs_eur": round(sum(t["cost"] for t in trades_log), 2),
         "weeks_risk_off": sum(1 for w in weeks if w["regime"] == "risk_off"),
         "rule_checks": {
-            "max_changes_in_a_week": max(c["changes"] for c in checks),
-            "max_satellite_weight_pct": round(max(c["max_sat_weight"] for c in checks) * 100, 2),
-            "max_satellites_held": max(c["n_sats"] for c in checks),
-            "weeks_core_outside_40_60": sum(1 for c in checks if not 0.40 <= c["core_weight"] <= 0.60),
-            "weeks_cash_above_5pct": sum(1 for c in checks if c["cash_weight"] > 0.05),
-            "first_week_cash_at_or_below_5pct": next((c["date"] for c in checks if c["cash_weight"] <= 0.05), None),
+            "max_changes_in_a_week": max(c["changes"] for c in rc_weeks),
+            "max_satellite_weight_pct": round(max(c["max_sat_weight"] for c in rc_weeks) * 100, 2),
+            "max_satellites_held": max(c["n_sats"] for c in rc_weeks),
+            "weeks_core_outside_40_60": sum(1 for c in rc_weeks if not 0.40 <= c["core_weight"] <= 0.60),
+            "weeks_cash_above_5pct": sum(1 for c in rc_weeks if c["cash_weight"] > 0.05),
+            "first_week_cash_at_or_below_5pct": next((c["date"] for c in rc_weeks if c["cash_weight"] <= 0.05), None),
         },
         "final_holdings": holdings, "final_cash": cash,
     }
@@ -113,22 +120,27 @@ def run(name: str, holdings: dict[str, int], cash: float, start: str, dates: lis
 
 
 def main() -> None:
+    """Weekly Index: from €100,000 cash over all available history, and its two halves.
+
+    Prices: state/prices.csv, or a fresh longer download when V2_SIM_YEARS is set
+    (kept in memory; the saved state is not touched).
+    """
+    import os
+    from v2 import market
     uni = [i for i in yaml.safe_load((ROOT / "universe.yml").read_text())["instruments"] if i.get("status") == "verified"]
     pol = yaml.safe_load((ROOT / "policy.yml").read_text())
-    prices = Prices(list(csv.DictReader((ROOT / "state" / "prices.csv").open())))
+    years = int(os.environ.get("V2_SIM_YEARS") or 0)
+    rows = market.fetch_rows(years) if years else list(csv.DictReader((ROOT / "state" / "prices.csv").open()))
+    prices = Prices(rows)
     last = date.today()
-
-    # A: real holdings from 14 Aug.
-    port = json.loads((ROOT / "state" / "portfolio.json").read_text())
-    hold = {p["id"]: p["shares"] for p in port["positions"]}
-    run("A_from_14aug_holdings", hold, 28101.01, "2026-08-14", wednesdays(date(2026, 8, 19), last), prices, uni, pol)
-
-    # B: €100k cash, as far back as 12-month history allows for most of the universe.
-    first_dates = sorted(prices.dates[i["id"]][0] for i in uni if i["id"] in prices.dates)
-    median_first = date.fromisoformat(first_dates[len(first_dates) // 2])
-    start_b = max(median_first + timedelta(days=400), last - timedelta(days=730))
-    weeks_b = wednesdays(start_b, last)
-    run("B_from_cash_2y", {}, 100000.0, weeks_b[0], weeks_b[1:], prices, uni, pol)
+    # Start once the benchmark has 12 months of history (needed for its trend).
+    bench_first = date.fromisoformat(prices.dates[pol["trend_reference"]][0])
+    weeks = wednesdays(bench_first + timedelta(days=400), last)
+    half = len(weeks) // 2
+    out = {}
+    for name, span in (("full", weeks), ("first_half", weeks[:half + 1]), ("second_half", weeks[half:])):
+        out[name] = run(f"index_{name}", {}, 100000.0, span[0], span, prices, uni, pol)
+    print("SIM_SUMMARY " + json.dumps({k: {x: v[x] for x in ("from", "to", "return_pct", "benchmark_return_pct", "max_drawdown_pct", "ann_vol_pct", "turnover_per_year_pct", "costs_eur", "weeks_risk_off")} for k, v in out.items()}))
 
 
 if __name__ == "__main__":
