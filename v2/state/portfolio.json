@@ -1,0 +1,44 @@
+{
+ "as_of": "2026-12-09",
+ "cash_eur": 3266.29,
+ "nav_eur": 99903.37,
+ "track_record_start": "2026-12-09",
+ "positions": [
+  {
+   "id": "IQQ0",
+   "isin": "IE00B8FHGS14",
+   "exchange": "Xetra",
+   "shares": 108
+  },
+  {
+   "id": "QDV5",
+   "isin": "IE00BZCQB185",
+   "exchange": "Xetra",
+   "shares": 911
+  },
+  {
+   "id": "VWCE",
+   "isin": "IE00BK5BQT80",
+   "exchange": "Xetra",
+   "shares": 340
+  },
+  {
+   "id": "XDEW",
+   "isin": "IE00BLNMYC90",
+   "exchange": "Xetra",
+   "shares": 71
+  },
+  {
+   "id": "XDUK",
+   "isin": "LU0838780707",
+   "exchange": "Xetra",
+   "shares": 374
+  },
+  {
+   "id": "XSMI",
+   "isin": "LU0274221281",
+   "exchange": "Xetra",
+   "shares": 47
+  }
+ ]
+}

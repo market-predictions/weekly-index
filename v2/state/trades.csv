@@ -1,0 +1,8 @@
+date,type,id,isin,shares,price_eur,amount_eur,reason
+2026-12-09,opening_cash,CASH,,,,100000.0,starting capital
+2026-12-09,buy,IQQ0,IE00B8FHGS14,108,73.89,7980.12,"opening: selected: rank 3 of 23, score 83, uptrend"
+2026-12-09,buy,QDV5,IE00BZCQB185,911,8.77,7989.47,"opening: selected: rank 5 of 23, score 70, uptrend"
+2026-12-09,buy,VWCE,IE00BK5BQT80,340,167.18,56841.2,opening: core_or_defensive: core/defensive allocation
+2026-12-09,buy,XDEW,IE00BLNMYC90,71,112.0,7952.0,"opening: selected: rank 1 of 23, score 88, uptrend"
+2026-12-09,buy,XDUK,LU0838780707,374,21.365,7990.51,"opening: selected: rank 2 of 23, score 83, uptrend"
+2026-12-09,buy,XSMI,LU0274221281,47,167.74,7883.78,"opening: selected: rank 4 of 23, score 79, uptrend"

@@ -1,0 +1,143 @@
+date,id,side,shares,price,amount,cost,kind,why,detail
+2023-10-25,IS3Q,buy,161,49.42,7956.62,7.96,entry,selected,"rank 2 of 23, score 80, uptrend"
+2023-10-25,QDV5,buy,1130,7.069,7987.97,7.99,entry,selected,"rank 6 of 23, score 71, uptrend"
+2023-10-25,SXRV,buy,10,781.3,7813.0,7.81,entry,selected,"rank 1 of 23, score 94, uptrend"
+2023-10-25,VWCE,buy,610,98.22,59914.2,59.91,entry,core_or_defensive,core/defensive allocation
+2023-10-25,XEON,buy,93,138.59,12888.87,12.89,entry,core_or_defensive,core/defensive allocation
+2023-11-01,VWCE,sell,31,98.74,3060.94,3.06,resize,resize,weight 60.1% vs target 57.0% (band 2%)
+2023-11-01,XEON,sell,93,138.69,12898.17,12.9,exit,not_in_target,not part of the target portfolio (core is VWCE)
+2023-11-01,IJPA,buy,181,44.235,8006.53,8.01,entry,selected,"rank 2 of 23, score 83, uptrend"
+2023-11-08,DBX5,buy,151,45.215,6827.47,6.83,entry,selected,"rank 4 of 23, score 76, uptrend"
+2023-11-08,IJPA,buy,5,43.53,217.65,0.22,resize,deploy_cash,cash 11.1% above 5% ceiling; topping up toward target 8.0%
+2023-11-08,QDV5,buy,3,7.183,21.55,0.02,resize,deploy_cash,cash 11.1% above 5% ceiling; topping up toward target 8.0%
+2023-11-15,IJPA,sell,186,44.14,8210.04,8.21,exit,replaced,IQQB scores 89 vs 58 (margin ≥ 25)
+2023-11-15,IQQB,buy,341,24.265,8274.36,8.27,entry,selected,"rank 2 of 23, score 89, uptrend"
+2023-12-13,IQQB,sell,341,24.15,8235.15,8.24,exit,replaced,SXRT scores 86 vs 42 (margin ≥ 25)
+2023-12-13,SXRT,buy,52,162.98,8474.96,8.47,entry,selected,"rank 2 of 23, score 86, uptrend"
+2024-01-10,DBX5,sell,151,47.745,7209.49,7.21,exit,replaced,IS3R scores 79 vs 47 (margin ≥ 25)
+2024-01-10,IS3R,buy,137,56.78,7778.86,7.78,entry,selected,"rank 3 of 23, score 79, uptrend"
+2024-03-13,QDV5,sell,1133,8.103,9180.7,9.18,exit,replaced,DBX5 scores 88 vs 58 (margin ≥ 25)
+2024-03-13,DBX5,buy,164,54.43,8926.52,8.93,entry,selected,"rank 2 of 23, score 88, uptrend"
+2024-04-24,SXRV,sell,10,935.2,9352.0,9.35,exit,replaced,QDV5 scores 86 vs 59 (margin ≥ 25)
+2024-04-24,QDV5,buy,1085,8.586,9315.81,9.32,entry,selected,"rank 2 of 23, score 86, uptrend"
+2024-06-12,SXRT,sell,52,185.36,9638.72,9.64,exit,replaced,SXRV scores 88 vs 58 (margin ≥ 25)
+2024-06-12,SXRV,buy,9,1026.4,9237.6,9.24,entry,selected,"rank 3 of 23, score 88, uptrend"
+2024-09-04,SXRV,sell,9,978.1,8802.9,8.8,exit,replaced,IQQ0 scores 82 vs 44 (margin ≥ 25)
+2024-09-04,IQQ0,buy,145,62.03,8994.35,8.99,entry,selected,"rank 2 of 23, score 82, uptrend"
+2024-09-11,IS3R,sell,137,67.0,9179.0,9.18,exit,replaced,SXR1 scores 74 vs 44 (margin ≥ 25)
+2024-09-11,SXR1,buy,55,165.52,9103.6,9.1,entry,selected,"rank 3 of 23, score 74, uptrend"
+2024-10-02,IS3Q,sell,161,64.02,10307.22,10.31,exit,replaced,ICGA scores 89 vs 56 (margin ≥ 25)
+2024-10-02,ICGA,buy,2076,4.8585,10086.25,10.09,entry,selected,"rank 1 of 23, score 89, uptrend"
+2024-10-16,QDV5,sell,1085,9.396,10194.66,10.19,exit,replaced,SXR8 scores 80 vs 44 (margin ≥ 25)
+2024-10-16,SXR8,buy,17,566.82,9635.94,9.64,entry,selected,"rank 1 of 23, score 80, uptrend"
+2024-10-23,IQQ0,sell,145,63.27,9174.15,9.17,exit,replaced,IS3R scores 88 vs 52 (margin ≥ 25)
+2024-10-23,IS3R,buy,131,74.62,9775.22,9.78,entry,selected,"rank 2 of 23, score 88, uptrend"
+2024-11-27,VWCE,sell,21,133.48,2803.08,2.8,resize,resize,weight 59.1% vs target 57.0% (band 2%)
+2024-12-04,ICGA,buy,344,4.3685,1502.76,1.5,resize,deploy_cash,cash 5.0% above 5% ceiling; topping up toward target 8.0%
+2024-12-04,IS3R,buy,4,78.72,314.88,0.31,resize,deploy_cash,cash 5.0% above 5% ceiling; topping up toward target 8.0%
+2024-12-04,SXR1,buy,3,182.86,548.58,0.55,resize,deploy_cash,cash 5.0% above 5% ceiling; topping up toward target 8.0%
+2025-01-15,SXR1,sell,58,178.2,10335.6,10.34,exit,replaced,EXS1 scores 80 vs 52 (margin ≥ 25)
+2025-01-15,EXS1,buy,61,171.36,10452.96,10.45,entry,selected,"rank 4 of 23, score 80, uptrend"
+2025-02-12,DBX5,sell,164,65.75,10783.0,10.78,exit,replaced,SXRT scores 74 vs 42 (margin ≥ 25)
+2025-02-12,SXRT,buy,53,200.55,10629.15,10.63,entry,selected,"rank 5 of 23, score 74, uptrend"
+2025-03-05,SXR8,sell,17,567.38,9645.46,9.65,exit,replaced,XDUK scores 82 vs 52 (margin ≥ 25)
+2025-03-05,XDUK,buy,619,16.112,9973.33,9.97,entry,selected,"rank 4 of 23, score 82, uptrend"
+2025-03-12,IS3R,sell,135,72.96,9849.6,9.85,exit,slots_reduced,risk_off allows 3 satellites; rank 8 is the weakest held
+2025-03-12,XDUK,sell,619,15.7,9718.3,9.72,exit,slots_reduced,risk_off allows 3 satellites; rank 4 is the weakest held
+2025-03-12,VWCE,buy,51,126.4,6446.4,6.45,resize,resize,weight 54.9% vs target 60.0% (band 2%)
+2025-03-19,VWCE,sell,28,128.46,3596.88,3.6,resize,resize,weight 59.8% vs target 57.0% (band 2%)
+2025-03-19,XDUK,buy,396,16.054,6357.38,6.36,entry,selected,"rank 4 of 23, score 82, uptrend"
+2025-03-19,XSMI,buy,45,138.98,6254.1,6.25,entry,selected,"rank 6 of 23, score 77, uptrend"
+2025-03-26,XDUK,buy,125,16.07,2008.75,2.01,resize,resize,weight 4.9% vs target 8.0% (band 2%)
+2025-03-26,XSMI,buy,14,138.76,1942.64,1.94,resize,resize,weight 4.8% vs target 8.0% (band 2%)
+2025-04-02,XDUK,sell,521,15.914,8291.19,8.29,exit,slots_reduced,risk_off allows 3 satellites; rank 4 is the weakest held
+2025-04-02,XSMI,sell,59,134.84,7955.56,7.96,exit,slots_reduced,risk_off allows 3 satellites; rank 6 is the weakest held
+2025-04-02,VWCE,buy,22,127.3,2800.6,2.8,resize,resize,weight 57.7% vs target 60.0% (band 2%)
+2025-04-09,XEON,buy,49,145.922,7150.18,7.15,entry,core_or_defensive,core/defensive allocation
+2025-04-09,VWCE,buy,6,110.5,663.0,0.66,resize,deploy_cash,cash 15.4% above 5% ceiling; topping up toward target 60.0%
+2025-04-16,ICGA,sell,2420,4.365,10563.3,10.56,exit,trend_down,close 4.37 below 200-day average 4.39 for 2 consecutive weeks
+2025-04-16,SXRT,sell,53,185.2,9815.6,9.82,exit,trend_down,close 185.20 below 200-day average 185.63 for 2 consecutive weeks
+2025-04-16,VWCE,buy,2,116.9,233.8,0.23,resize,deploy_cash,cash 8.1% above 5% ceiling; topping up toward target 60.0%
+2025-04-16,XEON,buy,178,145.998,25987.64,25.99,resize,resize,weight 6.0% vs target 29.0% (band 2%)
+2025-04-23,XEON,sell,120,146.012,17521.44,17.52,resize,resize,weight 27.5% vs target 13.0% (band 2%)
+2025-04-23,ICGA,buy,1936,4.56,8828.16,8.83,entry,selected,"rank 2 of 23, score 95, uptrend"
+2025-04-23,XDUK,buy,578,15.26,8820.28,8.82,entry,selected,"rank 3 of 23, score 86, uptrend"
+2025-05-07,VWCE,sell,36,123.14,4433.04,4.43,resize,resize,weight 60.6% vs target 57.0% (band 2%)
+2025-05-07,XEON,sell,107,146.14,15636.98,15.64,exit,not_in_target,not part of the target portfolio (core is VWCE)
+2025-05-07,SXRT,buy,50,196.84,9842.0,9.84,entry,selected,"rank 2 of 23, score 88, uptrend"
+2025-05-14,IAEX,buy,80,93.2,7456.0,7.46,entry,selected,"rank 6 of 23, score 61, uptrend"
+2025-05-14,ICGA,buy,109,4.951,539.66,0.54,resize,deploy_cash,cash 10.7% above 5% ceiling; topping up toward target 8.0%
+2025-05-14,XDUK,buy,54,15.836,855.14,0.86,resize,deploy_cash,cash 10.7% above 5% ceiling; topping up toward target 8.0%
+2025-05-21,IAEX,buy,11,93.94,1033.34,1.03,resize,resize,weight 5.8% vs target 8.0% (band 2%)
+2025-06-25,IAEX,sell,91,91.6,8335.6,8.34,exit,replaced,SXR1 scores 76 vs 50 (margin ≥ 25)
+2025-06-25,SXR1,buy,47,177.72,8352.84,8.35,entry,selected,"rank 2 of 23, score 76, uptrend"
+2025-08-06,SXRT,sell,50,200.15,10007.5,10.01,exit,replaced,DBX5 scores 82 vs 55 (margin ≥ 25)
+2025-08-06,DBX5,buy,148,66.62,9859.76,9.86,entry,selected,"rank 2 of 23, score 82, uptrend"
+2025-09-03,EXS1,sell,61,195.38,11918.18,11.92,exit,replaced,SXRV scores 82 vs 45 (margin ≥ 25)
+2025-09-03,SXRV,buy,9,1147.2,10324.8,10.32,entry,selected,"rank 2 of 23, score 82, uptrend"
+2025-09-10,XDUK,sell,632,16.748,10584.74,10.58,exit,replaced,DBX8 scores 92 vs 42 (margin ≥ 25)
+2025-09-10,DBX8,buy,136,79.87,10862.32,10.86,entry,selected,"rank 2 of 23, score 92, uptrend"
+2025-09-24,SXR1,sell,47,184.08,8651.76,8.65,exit,replaced,EMIM scores 73 vs 39 (margin ≥ 25)
+2025-09-24,EMIM,buy,265,36.85,9765.25,9.77,entry,selected,"rank 5 of 23, score 73, uptrend"
+2025-12-03,ICGA,sell,2045,5.343,10926.43,10.93,exit,replaced,IQQB scores 95 vs 56 (margin ≥ 25)
+2025-12-03,IQQB,buy,462,23.24,10736.88,10.74,entry,selected,"rank 2 of 23, score 95, uptrend"
+2025-12-10,EMIM,sell,265,38.06,10085.9,10.09,exit,replaced,IS3S scores 92 vs 67 (margin ≥ 25)
+2025-12-10,IS3S,buy,198,50.61,10020.78,10.02,entry,selected,"rank 2 of 23, score 92, uptrend"
+2025-12-17,SXRV,sell,9,1209.0,10881.0,10.88,exit,replaced,XDUK scores 73 vs 44 (margin ≥ 25)
+2025-12-17,XDUK,buy,626,17.576,11002.58,11.0,entry,selected,"rank 3 of 23, score 73, uptrend"
+2026-01-07,DBX8,sell,34,117.7,4001.8,4.0,resize,resize,weight 10.7% vs target 8.0% (band 2%)
+2026-01-14,IQQB,buy,58,23.07,1338.06,1.34,resize,deploy_cash,cash 5.5% above 5% ceiling; topping up toward target 8.0%
+2026-01-14,IS3S,buy,26,53.34,1386.84,1.39,resize,deploy_cash,cash 5.5% above 5% ceiling; topping up toward target 8.0%
+2026-01-14,VWCE,buy,3,148.4,445.2,0.45,resize,deploy_cash,cash 5.5% above 5% ceiling; topping up toward target 57.0%
+2026-01-14,XDUK,buy,22,18.568,408.5,0.41,resize,deploy_cash,cash 5.5% above 5% ceiling; topping up toward target 8.0%
+2026-02-25,DBX8,sell,22,161.78,3559.16,3.56,resize,resize,weight 10.2% vs target 8.0% (band 2%)
+2026-02-25,VWCE,buy,22,150.86,3318.92,3.32,resize,resize,weight 53.8% vs target 57.0% (band 2%)
+2026-04-29,XDUK,sell,648,18.792,12177.22,12.18,exit,replaced,EMIM scores 85 vs 48 (margin ≥ 25)
+2026-04-29,EMIM,buy,274,44.018,12060.93,12.06,entry,selected,"rank 4 of 23, score 85, uptrend"
+2026-05-20,IQQB,sell,520,25.335,13174.2,13.17,exit,replaced,SXRV scores 85 vs 48 (margin ≥ 25)
+2026-05-20,SXRV,buy,8,1442.8,11542.4,11.54,entry,selected,"rank 4 of 23, score 85, uptrend"
+2026-05-27,DBX5,sell,35,127.9,4476.5,4.48,resize,resize,weight 10.5% vs target 8.0% (band 2%)
+2026-05-27,VWCE,buy,32,162.2,5190.4,5.19,resize,resize,weight 54.0% vs target 57.0% (band 2%)
+2026-06-03,DBX8,sell,17,233.4,3967.8,3.97,resize,resize,weight 10.1% vs target 8.0% (band 2%)
+2026-06-10,DBX8,buy,5,199.56,997.8,1.0,resize,deploy_cash,cash 5.6% above 5% ceiling; topping up toward target 8.0%
+2026-06-10,EMIM,buy,25,45.97,1149.25,1.15,resize,deploy_cash,cash 5.6% above 5% ceiling; topping up toward target 8.0%
+2026-06-10,SXRV,buy,1,1427.6,1427.6,1.43,resize,deploy_cash,cash 5.6% above 5% ceiling; topping up toward target 8.0%
+2026-07-29,EMIM,sell,299,44.025,13163.48,13.16,exit,rank_dropped,rank 19 of 23 (keep while ≤ 15)
+2026-07-29,SXRV,sell,9,1384.8,12463.2,12.46,exit,rank_dropped,rank 18 of 23 (keep while ≤ 15)
+2026-07-29,VWCE,sell,23,162.4,3735.2,3.74,resize,resize,weight 59.1% vs target 57.0% (band 2%)
+2026-08-05,SXRT,buy,23,252.4,5805.2,5.81,entry,selected,"rank 4 of 23, score 65, uptrend"
+2026-08-05,ZPRR,buy,76,76.6,5821.6,5.82,entry,selected,"rank 3 of 23, score 79, uptrend"
+2026-08-05,DBX8,buy,3,188.2,564.6,0.56,resize,deploy_cash,cash 19.7% above 5% ceiling; topping up toward target 8.0%
+2026-08-05,VWCE,buy,1,168.04,168.04,0.17,resize,deploy_cash,cash 19.7% above 5% ceiling; topping up toward target 57.0%
+2026-08-12,DBX8,buy,2,194.6,389.2,0.39,resize,deploy_cash,cash 12.7% above 5% ceiling; topping up toward target 8.0%
+2026-08-12,SXRT,buy,22,254.95,5608.9,5.61,resize,resize,weight 3.2% vs target 8.0% (band 2%)
+2026-08-12,VWCE,buy,3,168.8,506.4,0.51,resize,deploy_cash,cash 12.7% above 5% ceiling; topping up toward target 57.0%
+2026-08-12,ZPRR,buy,75,76.92,5769.0,5.77,resize,resize,weight 3.2% vs target 8.0% (band 2%)
+2026-08-19,DBX8,buy,1,191.4,191.4,0.19,resize,deploy_cash,cash 6.1% above 5% ceiling; topping up toward target 8.0%
+2026-08-19,SXRT,buy,9,251.4,2262.6,2.26,resize,deploy_cash,cash 6.1% above 5% ceiling; topping up toward target 8.0%
+2026-08-19,VWCE,buy,1,166.5,166.5,0.17,resize,deploy_cash,cash 6.1% above 5% ceiling; topping up toward target 57.0%
+2026-08-19,ZPRR,buy,30,76.35,2290.5,2.29,resize,deploy_cash,cash 6.1% above 5% ceiling; topping up toward target 8.0%
+2026-09-16,SXRT,sell,54,244.3,13192.2,13.19,exit,replaced,IJPA scores 79 vs 48 (margin ≥ 25)
+2026-09-16,IJPA,buy,187,73.38,13722.06,13.72,entry,selected,"rank 1 of 23, score 79, uptrend"
+2026-09-23,ZPRR,sell,181,73.3,13267.3,13.27,exit,replaced,SXRV scores 74 vs 41 (margin ≥ 25)
+2026-09-23,SXRV,buy,8,1537.4,12299.2,12.3,entry,selected,"rank 3 of 23, score 74, uptrend"
+2026-10-21,DBX8,sell,74,179.02,13247.48,13.25,exit,replaced,IQQB scores 80 vs 39 (margin ≥ 25)
+2026-10-21,IQQB,buy,466,30.35,14143.1,14.14,entry,selected,"rank 4 of 23, score 80, uptrend"
+2026-10-28,IQQB,sell,466,24.03,11197.98,11.2,exit,rank_dropped,rank 21 of 23 (keep while ≤ 15)
+2026-10-28,IS3Q,buy,139,80.78,11228.42,11.23,entry,selected,"rank 5 of 23, score 73, uptrend"
+2026-11-04,SXRV,sell,8,1456.8,11654.4,11.65,exit,rank_dropped,rank 19 of 23 (keep while ≤ 15)
+2026-11-04,VWCE,sell,25,169.86,4246.5,4.25,resize,resize,weight 59.4% vs target 57.0% (band 2%)
+2026-11-04,XDEW,buy,126,110.66,13943.16,13.94,entry,selected,"rank 1 of 23, score 91, uptrend"
+2026-11-11,IJPA,sell,187,71.61,13391.07,13.39,exit,replaced,XSMI scores 71 vs 42 (margin ≥ 25)
+2026-11-11,XSMI,buy,84,168.22,14130.48,14.13,entry,selected,"rank 4 of 23, score 71, uptrend"
+2026-11-18,DBX5,sell,113,113.86,12866.18,12.87,exit,rank_dropped,rank 17 of 23 (keep while ≤ 15)
+2026-11-18,IQQ0,buy,189,72.14,13634.46,13.63,entry,selected,"rank 4 of 23, score 74, uptrend"
+2026-11-25,IS3Q,sell,139,77.29,10743.31,10.74,exit,slots_reduced,risk_off allows 3 satellites; rank 5 is the weakest held
+2026-11-25,IS3S,sell,224,64.62,14474.88,14.47,exit,rank_dropped,rank 11 of 23 (keep while ≤ 9)
+2026-11-25,VWCE,buy,37,158.72,5872.64,5.87,resize,resize,weight 56.4% vs target 60.0% (band 2%)
+2026-12-02,VWCE,sell,42,170.04,7141.68,7.14,resize,resize,weight 61.2% vs target 57.0% (band 2%)
+2026-12-02,IS3Q,buy,118,81.26,9588.68,9.59,entry,selected,"rank 5 of 23, score 73, uptrend"
+2026-12-02,XDUK,buy,452,21.32,9636.64,9.64,entry,selected,"rank 2 of 23, score 80, uptrend"
+2026-12-09,IS3Q,buy,48,79.95,3837.6,3.84,resize,resize,weight 5.5% vs target 8.0% (band 2%)
+2026-12-09,VWCE,buy,1,167.18,167.18,0.17,resize,deploy_cash,cash 7.6% above 5% ceiling; topping up toward target 57.0%
+2026-12-09,XDUK,buy,171,21.365,3653.41,3.65,resize,resize,weight 5.6% vs target 8.0% (band 2%)

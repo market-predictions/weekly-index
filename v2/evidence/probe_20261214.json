@@ -1,0 +1,1132 @@
+{
+ "probe_date": "2026-12-14",
+ "rows": [
+  {
+   "id": "IQQ0",
+   "isin": "IE00B8FHGS14",
+   "exchange": "Xetra",
+   "draft_status": "verified",
+   "sources": {
+    "yahoo": {
+     "symbol": "IQQ0.DE",
+     "ok": true,
+     "last_date": "2026-12-14",
+     "last_close": 73.30000305175781,
+     "currency": "EUR",
+     "error": null
+    },
+    "stooq": {
+     "symbol": "iqq0.de",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_data"
+    },
+    "twelve_data": {
+     "symbol": "IQQ0:XETR",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    },
+    "alpha_vantage": {
+     "symbol": "IQQ0.DEX",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_data"
+    },
+    "eodhd": {
+     "symbol": "IQQ0.XETRA",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    }
+   },
+   "yahoo_isin_symbols": [
+    "MINV.L"
+   ],
+   "isin_maps_to_expected_line": false,
+   "yahoo_name": "iShares Edge MSCI World Minimum Volatility UCITS ETF USD (Acc)",
+   "yahoo_currency": "EUR",
+   "identity": "verified"
+  },
+  {
+   "id": "QDV5",
+   "isin": "IE00BZCQB185",
+   "exchange": "Xetra",
+   "draft_status": "verified",
+   "sources": {
+    "yahoo": {
+     "symbol": "QDV5.DE",
+     "ok": true,
+     "last_date": "2026-12-14",
+     "last_close": 8.878000259399414,
+     "currency": "EUR",
+     "error": null
+    },
+    "stooq": {
+     "symbol": "qdv5.de",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_data"
+    },
+    "twelve_data": {
+     "symbol": "QDV5:XETR",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    },
+    "alpha_vantage": {
+     "symbol": "QDV5.DEX",
+     "ok": true,
+     "last_date": "2026-12-11",
+     "last_close": 8.869,
+     "currency": "EUR",
+     "error": null
+    },
+    "eodhd": {
+     "symbol": "QDV5.XETRA",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    }
+   },
+   "yahoo_isin_symbols": [
+    "NDIA.L"
+   ],
+   "isin_maps_to_expected_line": false,
+   "yahoo_name": "iShares MSCI India UCITS ETF USD Acc",
+   "yahoo_currency": "EUR",
+   "agreement": {
+    "date": "2026-12-11",
+    "n": 2,
+    "spread_pct": 0.0
+   },
+   "identity": "verified"
+  },
+  {
+   "id": "VWCE",
+   "isin": "IE00BK5BQT80",
+   "exchange": "Xetra",
+   "draft_status": "verified",
+   "sources": {
+    "yahoo": {
+     "symbol": "VWCE.DE",
+     "ok": true,
+     "last_date": "2026-12-14",
+     "last_close": 165.36000061035156,
+     "currency": "EUR",
+     "error": null
+    },
+    "stooq": {
+     "symbol": "vwce.de",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_data"
+    },
+    "twelve_data": {
+     "symbol": "VWCE:XETR",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    },
+    "alpha_vantage": {
+     "symbol": "VWCE.DEX",
+     "ok": true,
+     "last_date": "2026-12-11",
+     "last_close": 165.0,
+     "currency": "EUR",
+     "error": null
+    },
+    "eodhd": {
+     "symbol": "VWCE.XETRA",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    }
+   },
+   "yahoo_isin_symbols": [
+    "VWRA.L",
+    "IE00BK5BQT80.SG"
+   ],
+   "isin_maps_to_expected_line": false,
+   "yahoo_name": "Vanguard FTSE All-World UCITS ETF USD Accumulation",
+   "yahoo_currency": "EUR",
+   "agreement": {
+    "date": "2026-12-11",
+    "n": 2,
+    "spread_pct": 0.0
+   },
+   "identity": "verified"
+  },
+  {
+   "id": "XDEW",
+   "isin": "IE00BLNMYC90",
+   "exchange": "Xetra",
+   "draft_status": "verified",
+   "sources": {
+    "yahoo": {
+     "symbol": "XDEW.DE",
+     "ok": true,
+     "last_date": "2026-12-14",
+     "last_close": 110.91999816894531,
+     "currency": "EUR",
+     "error": null
+    },
+    "stooq": {
+     "symbol": "xdew.de",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_data"
+    },
+    "twelve_data": {
+     "symbol": "XDEW:XETR",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    },
+    "eodhd": {
+     "symbol": "XDEW.XETRA",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    }
+   },
+   "yahoo_isin_symbols": [
+    "XDEW.L"
+   ],
+   "isin_maps_to_expected_line": false,
+   "yahoo_name": "Xtrackers S&P 500 Equal Weight UCITS ETF 1C",
+   "yahoo_currency": "EUR",
+   "identity": "verified"
+  },
+  {
+   "id": "XDUK",
+   "isin": "LU0838780707",
+   "exchange": "Xetra",
+   "draft_status": "verified",
+   "sources": {
+    "yahoo": {
+     "symbol": "XDUK.DE",
+     "ok": true,
+     "last_date": "2026-12-14",
+     "last_close": 20.975000381469727,
+     "currency": "EUR",
+     "error": null
+    },
+    "stooq": {
+     "symbol": "xduk.de",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_data"
+    },
+    "twelve_data": {
+     "symbol": "XDUK:XETR",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    },
+    "eodhd": {
+     "symbol": "XDUK.XETRA",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    }
+   },
+   "yahoo_isin_symbols": [
+    "XDUK.L"
+   ],
+   "isin_maps_to_expected_line": false,
+   "yahoo_name": "Xtrackers FTSE 100 UCITS ETF 1C",
+   "yahoo_currency": "EUR",
+   "identity": "verified"
+  },
+  {
+   "id": "XSMI",
+   "isin": "LU0274221281",
+   "exchange": "Xetra",
+   "draft_status": "verified",
+   "sources": {
+    "yahoo": {
+     "symbol": "XSMI.DE",
+     "ok": true,
+     "last_date": "2026-12-14",
+     "last_close": 164.97999572753906,
+     "currency": "EUR",
+     "error": null
+    },
+    "stooq": {
+     "symbol": "xsmi.de",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_data"
+    },
+    "twelve_data": {
+     "symbol": "XSMI:XETR",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    },
+    "eodhd": {
+     "symbol": "XSMI.XETRA",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    }
+   },
+   "yahoo_isin_symbols": [
+    "XSMI.DE"
+   ],
+   "isin_maps_to_expected_line": true,
+   "yahoo_name": "Xtrackers Switzerland UCITS ETF 1D",
+   "yahoo_currency": "EUR",
+   "identity": "verified"
+  },
+  {
+   "id": "DBX5",
+   "isin": "LU0292109187",
+   "exchange": "Xetra",
+   "draft_status": "verified",
+   "sources": {
+    "yahoo": {
+     "symbol": "DBX5.DE",
+     "ok": true,
+     "last_date": "2026-12-14",
+     "last_close": 108.9000015258789,
+     "currency": "EUR",
+     "error": null
+    },
+    "stooq": {
+     "symbol": "dbx5.de",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_data"
+    },
+    "twelve_data": {
+     "symbol": "DBX5:XETR",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    },
+    "eodhd": {
+     "symbol": "DBX5.XETRA",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    }
+   },
+   "yahoo_isin_symbols": [
+    "XMTD.L"
+   ],
+   "isin_maps_to_expected_line": false,
+   "yahoo_name": "Xtrackers MSCI Taiwan UCITS ETF 1C",
+   "yahoo_currency": "EUR",
+   "identity": "verified"
+  },
+  {
+   "id": "DBX8",
+   "isin": "LU0292100046",
+   "exchange": "Xetra",
+   "draft_status": "verified",
+   "sources": {
+    "yahoo": {
+     "symbol": "DBX8.DE",
+     "ok": true,
+     "last_date": "2026-12-14",
+     "last_close": 166.86000061035156,
+     "currency": "EUR",
+     "error": null
+    },
+    "stooq": {
+     "symbol": "dbx8.de",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_data"
+    },
+    "twelve_data": {
+     "symbol": "DBX8:XETR",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    },
+    "eodhd": {
+     "symbol": "DBX8.XETRA",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    }
+   },
+   "yahoo_isin_symbols": [
+    "XKS2.L"
+   ],
+   "isin_maps_to_expected_line": false,
+   "yahoo_name": "Xtrackers MSCI Korea UCITS ETF 1C",
+   "yahoo_currency": "EUR",
+   "identity": "verified"
+  },
+  {
+   "id": "EMIM",
+   "isin": "IE00BKM4GZ66",
+   "exchange": "Euronext Amsterdam",
+   "draft_status": "verified",
+   "sources": {
+    "yahoo": {
+     "symbol": "EMIM.AS",
+     "ok": true,
+     "last_date": "2026-12-14",
+     "last_close": 43.8650016784668,
+     "currency": "EUR",
+     "error": null
+    },
+    "stooq": {
+     "symbol": "emim.nl",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_data"
+    },
+    "twelve_data": {
+     "symbol": "EMIM:Euronext",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    },
+    "eodhd": {
+     "symbol": "EMIM.AS",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    }
+   },
+   "yahoo_isin_symbols": [
+    "EIMI.L"
+   ],
+   "isin_maps_to_expected_line": false,
+   "yahoo_name": "iShares Core MSCI EM IMI UCITS ETF USD (Acc)",
+   "yahoo_currency": "EUR",
+   "identity": "verified"
+  },
+  {
+   "id": "EUNK",
+   "isin": "IE00B4K48X80",
+   "exchange": "Xetra",
+   "draft_status": "verified",
+   "sources": {
+    "yahoo": {
+     "symbol": "EUNK.DE",
+     "ok": true,
+     "last_date": "2026-12-14",
+     "last_close": 105.30000305175781,
+     "currency": "EUR",
+     "error": null
+    },
+    "stooq": {
+     "symbol": "eunk.de",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_data"
+    },
+    "twelve_data": {
+     "symbol": "EUNK:XETR",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    },
+    "eodhd": {
+     "symbol": "EUNK.XETRA",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    }
+   },
+   "yahoo_isin_symbols": [
+    "IMEA.SW"
+   ],
+   "isin_maps_to_expected_line": false,
+   "yahoo_name": "iShares Core MSCI Europe UCITS ETF EUR (Acc)",
+   "yahoo_currency": "EUR",
+   "identity": "verified"
+  },
+  {
+   "id": "EXS1",
+   "isin": "DE0005933931",
+   "exchange": "Xetra",
+   "draft_status": "verified",
+   "sources": {
+    "yahoo": {
+     "symbol": "EXS1.DE",
+     "ok": true,
+     "last_date": "2026-12-14",
+     "last_close": 209.0,
+     "currency": "EUR",
+     "error": null
+    },
+    "stooq": {
+     "symbol": "exs1.de",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_data"
+    },
+    "twelve_data": {
+     "symbol": "EXS1:XETR",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    },
+    "eodhd": {
+     "symbol": "EXS1.XETRA",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    }
+   },
+   "yahoo_isin_symbols": [],
+   "isin_maps_to_expected_line": false,
+   "yahoo_name": "iShares Core DAX UCITS ETF (DE) EUR (Acc)",
+   "yahoo_currency": "EUR",
+   "identity": "verified"
+  },
+  {
+   "id": "IAEX",
+   "isin": "IE00B0M62Y33",
+   "exchange": "Euronext Amsterdam",
+   "draft_status": "verified",
+   "sources": {
+    "yahoo": {
+     "symbol": "IAEX.AS",
+     "ok": true,
+     "last_date": "2026-12-14",
+     "last_close": 110.69999694824219,
+     "currency": "EUR",
+     "error": null
+    },
+    "stooq": {
+     "symbol": "iaex.nl",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_data"
+    },
+    "twelve_data": {
+     "symbol": "IAEX:Euronext",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    },
+    "eodhd": {
+     "symbol": "IAEX.AS",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    }
+   },
+   "yahoo_isin_symbols": [
+    "IAEX.AS",
+    "IE00B0M62Y33.SG"
+   ],
+   "isin_maps_to_expected_line": true,
+   "yahoo_name": "iShares AEX UCITS ETF EUR (Dist)",
+   "yahoo_currency": "EUR",
+   "identity": "verified"
+  },
+  {
+   "id": "ICGA",
+   "isin": "IE00BJ5JPG56",
+   "exchange": "Xetra",
+   "draft_status": "verified",
+   "sources": {
+    "yahoo": {
+     "symbol": "ICGA.DE",
+     "ok": true,
+     "last_date": "2026-12-14",
+     "last_close": 4.5279998779296875,
+     "currency": "EUR",
+     "error": null
+    },
+    "stooq": {
+     "symbol": "icga.de",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_data"
+    },
+    "twelve_data": {
+     "symbol": "ICGA:XETR",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    },
+    "eodhd": {
+     "symbol": "ICGA.XETRA",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    }
+   },
+   "yahoo_isin_symbols": [
+    "IE00BJ5JPG56.SG"
+   ],
+   "isin_maps_to_expected_line": false,
+   "yahoo_name": "iShares MSCI China UCITS ETF USD Acc",
+   "yahoo_currency": "EUR",
+   "identity": "verified"
+  },
+  {
+   "id": "IJPA",
+   "isin": "IE00B4L5YX21",
+   "exchange": "Euronext Amsterdam",
+   "draft_status": "verified",
+   "sources": {
+    "yahoo": {
+     "symbol": "IJPA.AS",
+     "ok": true,
+     "last_date": "2026-12-14",
+     "last_close": 70.55000305175781,
+     "currency": "EUR",
+     "error": null
+    },
+    "stooq": {
+     "symbol": "ijpa.nl",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_data"
+    },
+    "twelve_data": {
+     "symbol": "IJPA:Euronext",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    },
+    "eodhd": {
+     "symbol": "IJPA.AS",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    }
+   },
+   "yahoo_isin_symbols": [
+    "IJPA.L"
+   ],
+   "isin_maps_to_expected_line": false,
+   "yahoo_name": "iShares Core MSCI Japan IMI UCITS ETF USD (Acc)",
+   "yahoo_currency": "EUR",
+   "identity": "verified"
+  },
+  {
+   "id": "IQQB",
+   "isin": "IE00B0M63516",
+   "exchange": "Xetra",
+   "draft_status": "verified",
+   "sources": {
+    "yahoo": {
+     "symbol": "IQQB.DE",
+     "ok": true,
+     "last_date": "2026-12-14",
+     "last_close": 22.674999237060547,
+     "currency": "EUR",
+     "error": null
+    },
+    "stooq": {
+     "symbol": "iqqb.de",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_data"
+    },
+    "twelve_data": {
+     "symbol": "IQQB:XETR",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    },
+    "eodhd": {
+     "symbol": "IQQB.XETRA",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    }
+   },
+   "yahoo_isin_symbols": [
+    "IBZL.L"
+   ],
+   "isin_maps_to_expected_line": false,
+   "yahoo_name": "iShares MSCI Brazil UCITS ETF USD (Dist)",
+   "yahoo_currency": "EUR",
+   "identity": "verified"
+  },
+  {
+   "id": "IS3Q",
+   "isin": "IE00BP3QZ601",
+   "exchange": "Xetra",
+   "draft_status": "verified",
+   "sources": {
+    "yahoo": {
+     "symbol": "IS3Q.DE",
+     "ok": true,
+     "last_date": "2026-12-14",
+     "last_close": 78.97000122070312,
+     "currency": "EUR",
+     "error": null
+    },
+    "stooq": {
+     "symbol": "is3q.de",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_data"
+    },
+    "twelve_data": {
+     "symbol": "IS3Q:XETR",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    }
+   },
+   "yahoo_isin_symbols": [
+    "IWFQ.L"
+   ],
+   "isin_maps_to_expected_line": false,
+   "yahoo_name": "iShares Edge MSCI World Quality Factor UCITS ETF USD (Acc)",
+   "yahoo_currency": "EUR",
+   "identity": "verified"
+  },
+  {
+   "id": "IS3R",
+   "isin": "IE00BP3QZ825",
+   "exchange": "Xetra",
+   "draft_status": "verified",
+   "sources": {
+    "yahoo": {
+     "symbol": "IS3R.DE",
+     "ok": true,
+     "last_date": "2026-12-14",
+     "last_close": 91.0,
+     "currency": "EUR",
+     "error": null
+    },
+    "stooq": {
+     "symbol": "is3r.de",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_data"
+    },
+    "twelve_data": {
+     "symbol": "IS3R:XETR",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    }
+   },
+   "yahoo_isin_symbols": [
+    "IWFM.L"
+   ],
+   "isin_maps_to_expected_line": false,
+   "yahoo_name": "iShares Edge MSCI World Momentum Factor UCITS ETF USD (Acc)",
+   "yahoo_currency": "EUR",
+   "identity": "verified"
+  },
+  {
+   "id": "IS3S",
+   "isin": "IE00BP3QZB59",
+   "exchange": "Xetra",
+   "draft_status": "verified",
+   "sources": {
+    "yahoo": {
+     "symbol": "IS3S.DE",
+     "ok": true,
+     "last_date": "2026-12-14",
+     "last_close": 68.80000305175781,
+     "currency": "EUR",
+     "error": null
+    },
+    "stooq": {
+     "symbol": "is3s.de",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_data"
+    },
+    "twelve_data": {
+     "symbol": "IS3S:XETR",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    }
+   },
+   "yahoo_isin_symbols": [
+    "IWFV.L"
+   ],
+   "isin_maps_to_expected_line": false,
+   "yahoo_name": "iShares Edge MSCI World Value Factor UCITS ETF USD (Acc)",
+   "yahoo_currency": "EUR",
+   "identity": "verified"
+  },
+  {
+   "id": "IUSN",
+   "isin": "IE00BF4RFH31",
+   "exchange": "Xetra",
+   "draft_status": "verified",
+   "sources": {
+    "yahoo": {
+     "symbol": "IUSN.DE",
+     "ok": true,
+     "last_date": "2026-12-14",
+     "last_close": 9.131999969482422,
+     "currency": "EUR",
+     "error": null
+    },
+    "stooq": {
+     "symbol": "iusn.de",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_data"
+    },
+    "twelve_data": {
+     "symbol": "IUSN:XETR",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    }
+   },
+   "yahoo_isin_symbols": [
+    "WSML.L"
+   ],
+   "isin_maps_to_expected_line": false,
+   "yahoo_name": "iShares MSCI World Small Cap UCITS ETF USD (Acc)",
+   "yahoo_currency": "EUR",
+   "identity": "verified"
+  },
+  {
+   "id": "SXR1",
+   "isin": "IE00B52MJY50",
+   "exchange": "Xetra",
+   "draft_status": "verified",
+   "sources": {
+    "yahoo": {
+     "symbol": "SXR1.DE",
+     "ok": true,
+     "last_date": "2026-12-14",
+     "last_close": 211.8000030517578,
+     "currency": "EUR",
+     "error": null
+    },
+    "stooq": {
+     "symbol": "sxr1.de",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_data"
+    },
+    "twelve_data": {
+     "symbol": "SXR1:XETR",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    }
+   },
+   "yahoo_isin_symbols": [
+    "CSPXJ.SW"
+   ],
+   "isin_maps_to_expected_line": false,
+   "yahoo_name": "iShares VII PLC - iShares Core MSCI Pac ex-Jpn ETF USD Acc",
+   "yahoo_currency": "EUR",
+   "identity": "verified"
+  },
+  {
+   "id": "SXR8",
+   "isin": "IE00B5BMR087",
+   "exchange": "Xetra",
+   "draft_status": "verified",
+   "sources": {
+    "yahoo": {
+     "symbol": "SXR8.DE",
+     "ok": true,
+     "last_date": "2026-12-14",
+     "last_close": 714.8800048828125,
+     "currency": "EUR",
+     "error": null
+    },
+    "stooq": {
+     "symbol": "sxr8.de",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_data"
+    },
+    "twelve_data": {
+     "symbol": "SXR8:XETR",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    }
+   },
+   "yahoo_isin_symbols": [
+    "CSSPX.MI"
+   ],
+   "isin_maps_to_expected_line": false,
+   "yahoo_name": "iShares Core S&P 500 UCITS ETF USD (Acc)",
+   "yahoo_currency": "EUR",
+   "identity": "verified"
+  },
+  {
+   "id": "SXRT",
+   "isin": "IE00B53L3W79",
+   "exchange": "Xetra",
+   "draft_status": "verified",
+   "sources": {
+    "yahoo": {
+     "symbol": "SXRT.DE",
+     "ok": true,
+     "last_date": "2026-12-14",
+     "last_close": 238.6999969482422,
+     "currency": "EUR",
+     "error": null
+    },
+    "stooq": {
+     "symbol": "sxrt.de",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_data"
+    },
+    "twelve_data": {
+     "symbol": "SXRT:XETR",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    }
+   },
+   "yahoo_isin_symbols": [],
+   "isin_maps_to_expected_line": false,
+   "yahoo_name": "iShares VII PLC - iShares Core EURO STOXX 50 ETF EUR Acc",
+   "yahoo_currency": "EUR",
+   "identity": "verified"
+  },
+  {
+   "id": "SXRV",
+   "isin": "IE00B53SZB19",
+   "exchange": "Xetra",
+   "draft_status": "verified",
+   "sources": {
+    "yahoo": {
+     "symbol": "SXRV.DE",
+     "ok": true,
+     "last_date": "2026-12-14",
+     "last_close": 1414.800048828125,
+     "currency": "EUR",
+     "error": null
+    },
+    "stooq": {
+     "symbol": "sxrv.de",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_data"
+    },
+    "twelve_data": {
+     "symbol": "SXRV:XETR",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    }
+   },
+   "yahoo_isin_symbols": [
+    "CSNDX.SW"
+   ],
+   "isin_maps_to_expected_line": false,
+   "yahoo_name": "iShares NASDAQ 100 UCITS ETF USD (Acc)",
+   "yahoo_currency": "EUR",
+   "identity": "verified"
+  },
+  {
+   "id": "XEON",
+   "isin": "LU0290358497",
+   "exchange": "Xetra",
+   "draft_status": "verified",
+   "sources": {
+    "yahoo": {
+     "symbol": "XEON.DE",
+     "ok": true,
+     "last_date": "2026-12-14",
+     "last_close": 151.1179962158203,
+     "currency": "EUR",
+     "error": null
+    },
+    "stooq": {
+     "symbol": "xeon.de",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_data"
+    },
+    "twelve_data": {
+     "symbol": "XEON:XETR",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    }
+   },
+   "yahoo_isin_symbols": [
+    "XEON.DE"
+   ],
+   "isin_maps_to_expected_line": true,
+   "yahoo_name": "Xtrackers II EUR Overnight Rate Swap UCITS ETF 1C",
+   "yahoo_currency": "EUR",
+   "identity": "verified"
+  },
+  {
+   "id": "ZPRR",
+   "isin": "IE00BJ38QD84",
+   "exchange": "Xetra",
+   "draft_status": "verified",
+   "sources": {
+    "yahoo": {
+     "symbol": "ZPRR.DE",
+     "ok": true,
+     "last_date": "2026-12-14",
+     "last_close": 72.41999816894531,
+     "currency": "EUR",
+     "error": null
+    },
+    "stooq": {
+     "symbol": "zprr.de",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_data"
+    },
+    "twelve_data": {
+     "symbol": "ZPRR:XETR",
+     "ok": false,
+     "last_date": null,
+     "last_close": null,
+     "currency": null,
+     "error": "no_key"
+    }
+   },
+   "yahoo_isin_symbols": [
+    "R2US.L"
+   ],
+   "isin_maps_to_expected_line": false,
+   "yahoo_name": "State Street SPDR Russell 2000 US Small Cap UCITS ETF",
+   "yahoo_currency": "EUR",
+   "identity": "verified"
+  }
+ ]
+}
