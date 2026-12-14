@@ -44,6 +44,11 @@ VARIANTS = {
     "V3_active_12_1":   {"satellites": {"weight_each": 0.13, "max_weight_each": 0.15, "replacement_margin_pts": 15}, "scoring": {"skip_days": 21}},
     "V4_conc_12_1":     {"satellites": {"count": {"risk_on": 4, "risk_off": 2}, "weight_each": 0.19, "max_weight_each": 0.22, "replacement_margin_pts": 15},
                          "scoring": {"skip_days": 21}},
+    # Added AFTER seeing the results above (post hoc, so weaker evidence): every variant trailed,
+    # plausibly because "one satellite per region" forces money away from the US in a decade of US
+    # leadership. Same as V2 but without the one-per-region limit (styles stay one each).
+    "P1_conc_no_region_limit_posthoc": {"satellites": {"count": {"risk_on": 4, "risk_off": 2}, "weight_each": 0.19, "max_weight_each": 0.22},
+                                        "_no_region_limit": True},
 }
 
 
@@ -109,16 +114,17 @@ def main() -> None:
     test = [d for d in weeks if d > TRAIN_END]
     out = {"design": __doc__, "variants": VARIANTS, "train": {}, "test": {}, "full": {}}
     for name, patch in VARIANTS.items():
-        pol = merged(base, patch)
+        pol = merged(base, {k: v for k, v in patch.items() if not k.startswith("_")})
+        u = [{k: v for k, v in i.items() if k != "region"} for i in uni] if patch.get("_no_region_limit") else uni
         for period, span in (("train", train), ("test", test), ("full", weeks)):
             with contextlib.redirect_stdout(io.StringIO()), tempfile.TemporaryDirectory() as tmp:
                 sim.ROOT = Path(tmp)
-                s = sim.run(name, {}, 100000.0, span[0], span, prices, uni, pol)
+                s = sim.run(name, {}, 100000.0, span[0], span, prices, u, pol)
                 w = json.loads((Path(tmp) / "evidence" / f"simulation_{name}.json").read_text())["weeks"]
                 sim.ROOT = ROOT
             out[period][name] = stats(s, w)
             print(f"RESULT {period:5} {name:16} " + json.dumps({k: out[period][name][k] for k in ("cagr_pct", "bench_cagr_pct", "excess_pct_per_year", "t_stat", "max_drawdown_pct", "bench_max_drawdown_pct", "ann_vol_pct", "turnover_per_year_pct", "years_beating_benchmark")}), flush=True)
-    ok = {n: r for n, r in out["train"].items() if r["max_drawdown_pct"] >= r["bench_max_drawdown_pct"] - DD_TOLERANCE_PTS}
+    ok = {n: r for n, r in out["train"].items() if not n.endswith("posthoc") and r["max_drawdown_pct"] >= r["bench_max_drawdown_pct"] - DD_TOLERANCE_PTS}
     chosen = max(ok, key=lambda n: ok[n]["excess_pct_per_year"]) if ok else None
     out["chosen_on_train"] = chosen
     print(f"CHOSEN_ON_TRAIN {chosen}")
