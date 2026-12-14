@@ -1,11 +1,13 @@
-name: Weekly ETF Review (v2)
+name: Weekly Index Review
 
-# Every Thursday 05:00 UTC on Wednesday's closing prices. GitHub may start
-# scheduled jobs late; the run date is derived from the latest completed
-# Wednesday, so a late start produces the same report.
+# Every Thursday on Wednesday's closing prices, aiming for delivery before 08:00 NL time.
+# GitHub may start scheduled jobs late or drop them; the run date is derived from the
+# latest completed Wednesday, so a late start produces the same report. Two schedules:
+# the second is a backup and does nothing when the first already saved the week.
 on:
   schedule:
-    - cron: "23 4 * * 4"   # off the top of the hour: GitHub delays or drops busy :00 schedules (missed on 2026-11-19)
+    - cron: "17 1 * * 4"   # 02:17 NL winter time; off the top of the hour (busy :00 slots are delayed or dropped)
+    - cron: "47 4 * * 4"   # backup: 05:47 NL winter time
   workflow_dispatch:
     inputs:
       rehearsal:
@@ -17,7 +19,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: v2-weekly
+  group: index-weekly
   cancel-in-progress: false
 
 jobs:
@@ -38,6 +40,8 @@ jobs:
       V2_REHEARSAL: ${{ github.event_name == 'workflow_dispatch' && inputs.rehearsal && '1' || '0' }}
     steps:
       - uses: actions/checkout@v4
+      - name: Use the latest saved state (a queued backup run must see the first run's commit)
+        run: git pull --ff-only origin ${{ github.ref_name }}
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -51,11 +55,11 @@ jobs:
         if: success() && env.V2_REHEARSAL != '1'
         run: |
           set -euo pipefail
-          git config user.name "weekly-etf-review-bot"
-          git config user.email "weekly-etf-review-bot@users.noreply.github.com"
+          git config user.name "weekly-index-review-bot"
+          git config user.email "weekly-index-review-bot@users.noreply.github.com"
           git add -f v2/state v2/evidence
           if git diff --cached --quiet; then echo "nothing to save"; exit 0; fi
-          git commit -m "Weekly ETF Review: state and report $(date -u +%Y-%m-%d)"
+          git commit -m "Weekly Index Review: state and report $(date -u +%Y-%m-%d)"
           git push origin HEAD:${{ github.ref_name }}
       - name: Alert owner on failure
         if: failure()

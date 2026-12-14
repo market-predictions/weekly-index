@@ -1,17 +1,20 @@
-# Weekly ETF Review — v2
+# Weekly Index Review — v2
 
-A weekly, rules-based model portfolio of European UCITS ETFs, published as a
-4-page report in Dutch and English. Goal and definition of done: `../OUTCOME.md`;
-working rules for AI assistants: `../AGENTS.md`. The previous setup is archived in branch
-`archive/v1-pre-outcome-model-2026-11-15`.
+A weekly, rules-based model portfolio on world equity indices, held through European
+UCITS index ETFs in euro, published as a 4-page report in Dutch and English. Goal and
+definition of done: `../OUTCOME.md`; working rules for AI assistants: `../AGENTS.md`.
+
+The code is a copy of `market-predictions/weekly-etf-eu` v2. Differences: an
+equity-only core (the engine's bond core is optional), no inflation rule, an index
+universe, an opening script instead of a backfill, and report texts.
 
 **Design rule:** code computes and decides; the AI only writes commentary, and
 every number in that commentary must already exist in the computed facts.
 
 ## The weekly cycle
 
-`.github/workflows/v2-weekly.yml` runs every **Thursday 05:00 UTC** on
-**Wednesday's** closing prices (`python -m v2.run_weekly`):
+`.github/workflows/index-weekly.yml` runs every **Thursday 01:17 UTC** (backup 04:47 UTC)
+on **Wednesday's** closing prices (`python -m v2.run_weekly`):
 
 1. **Prices** – daily EUR closes for the universe (Yahoo) → `state/prices.csv`.
 2. **Cross-check** – every held position against Alpha Vantage. Missing price or
@@ -21,38 +24,33 @@ every number in that commentary must already exist in the computed facts.
 5. **Report** – facts → commentary (AI or fixed fallback) → PDF ×2 → checks.
 6. **Deliver** – per `delivery.yml` (`off` / `trial` / `live`).
 7. **Commit** – state and report are committed **only if every step succeeded**.
-   A failed run leaves the saved state untouched, alerts the owner, and can
-   simply be rerun. A second run for the same week does nothing.
+   A failed run leaves the saved state untouched, alerts the owner, and can simply
+   be rerun. A second run for the same week does nothing (so the backup schedule is safe).
 
-Rehearsal (Actions → *Weekly ETF Review (v2)* → *Run workflow*, rehearsal on):
-replays the latest saved week on a scratch copy, sends the email to the owner
-only, and never touches the saved state.
+Rehearsal (Actions → *Weekly Index Review* → *Run workflow*, rehearsal on): replays
+the latest saved week on a scratch copy, sends the email to the owner only, and never
+touches the saved state. It needs a saved week without trades.
 
-## Portfolio design
+## Portfolio design (decided 2026-12-14)
 
-- **Core (fixed):** VWCE (world equity) + EUNA (global bonds, EUR-hedged), 57% in normal markets, max 60%.
-  Kept on purpose: an 11-year test (2016–2026) showed that dropping the core adds volatility
-  without adding return (see the decision of 2026-11-15).
-- **Satellites:** 5 slots of ~8% (3 when defensive), chosen weekly from the scan.
-- **Inflation rule:** when euro-area inflation (latest published HICP y/y) is ≥ 3% and not
-  lower than 3 months earlier, the bond core is held in IBGS (short euro government bonds)
-  instead of EUNA. The switch is one change (sell + buy together). Missing or stale
-  inflation data never triggers a switch. Adopted 2026-11-15 after `research.py`
-  (train 2016–21 / test 2022–26): the only one of four candidate improvements that
-  held up out of sample — on a single inflation episode, so treat it as a risk rule.
-- **Positioning:** the aim is to keep up with the benchmark while limiting large losses.
-  Research found no statistically demonstrable alpha (standard error ≈ 2–3 pts/yr);
-  the report must not claim or imply outperformance.
-- **Reference funds** (`sleeve: reference`, e.g. IWDA, SXR8): shown for context, never bought.
-- **Benchmark:** 70% VWCE / 30% EUNA, rebalanced weekly — the same risk balance as the core.
-  The defensive switch uses VWCE's own trend (`trend_reference`).
+- **Instruments:** UCITS index ETFs with a EUR line on Xetra or Euronext Amsterdam, so a
+  Dutch private investor can buy them. No futures, CFDs, leverage, short or inverse products.
+- **Core:** VWCE (FTSE All-World), 40–60% (57% in normal markets).
+- **Satellites:** 5 slots of ~8% (3 when defensive), chosen weekly from the scan of
+  country, region and style indices; at most one per country, region or style (tags in `universe.yml`).
+- **Defensive switch:** when world equity is below its 200-day average and fewer than 40% of the
+  indices are in an uptrend, 3 satellites; the unfilled budget goes to XEON (money market).
+- **Benchmark:** 100% VWCE. The aim is to keep up with the world market while limiting large
+  losses; the report must not claim or imply outperformance.
+- **Start:** €100,000 invested at the close of Wednesday 9 December 2026 (`start.py`), with the
+  normal rules except that the opening week may invest all cash at once.
 
 ## Files
 
 | File | Role |
 |---|---|
-| `universe.yml` | Every instrument the scan may rank (ISIN, EUR line, role, tags, verification status) |
-| `policy.yml` | The investment rules (core, satellites, defensive switch, cash, turnover, costs) and the benchmark |
+| `universe.yml` | Every index fund the scan may rank (ISIN, EUR line, tags, verification status) |
+| `policy.yml` | The investment rules and the benchmark |
 | `delivery.yml` | `off` / `trial` (owner only) / `live` (readers) |
 | `sources.py` | Price sources (Yahoo primary, Alpha Vantage cross-check) |
 | `market.py` | Refresh `state/prices.csv` |
@@ -64,7 +62,7 @@ only, and never touches the saved state.
 | `mailer.py` | Email (addresses only from secrets; repo and logs are public) |
 | `run_weekly.py` | The weekly cycle above |
 | `acceptance.py` | Checks against `OUTCOME.md` (run on every PR: `python -m v2.acceptance`) |
-| `simulate.py`, `probe.py`, `backfill.py` | Historical test, source probe, one-off backfill from 14 Aug 2026 |
+| `start.py`, `simulate.py`, `probe.py` | One-off opening, historical test from cash, source probe |
 
 ## Secrets
 
@@ -78,20 +76,18 @@ only, and never touches the saved state.
 
 ## Operating
 
-- **Go live:** set `mode: live` in `delivery.yml` (one commit).
-- **Change a rule:** edit `policy.yml`, then run `python -m v2.simulate` and compare
-  `evidence/simulation_*` before committing.
-- **Add a fund:** add it to `universe.yml` with `status: to_verify`, run the probe
-  (`python -m v2.probe`), then set `status: verified` if the EUR line and name match.
-- **A run failed:** read the alert's log link. `RUN_BLOCKED` lines say why
-  (missing/disagreeing price, market closed, report check). Fix, then rerun the
-  workflow manually with rehearsal off.
+- **Go live:** set `mode: live` in `delivery.yml` (one commit, owner only).
+- **Change a rule:** edit `policy.yml`, run `python -m v2.simulate` (set `V2_SIM_YEARS=11` for the
+  longest history) and compare `evidence/simulation_*` before committing.
+- **Add a fund:** add it to `universe.yml` with `status: to_verify`, run `python -m v2.probe`, then set
+  `status: verified` if the EUR line and name match.
+- **A run failed:** read the alert's log link. `RUN_BLOCKED` lines say why. Fix, then rerun manually with rehearsal off.
 
 ## Known limits
 
-- Price returns only: distributions of `Dist` funds are not added back.
+- Price returns only: distributions of distributing funds (IAEX, XSMI, IQQB) are not added back.
 - Yahoo is an unofficial source and Alpha Vantage likely shares its exchange feed;
   the cross-check catches wrong symbols and dates, not a shared bad print.
-- The number check proves every number exists in the facts, not that it is
-  attached to the right item.
-- The historical test uses a universe chosen in Nov 2026 (hindsight bias).
+- The number check proves every number exists in the facts, not that it is attached to the right item.
+- The historical test starts mid-2020 (VWCE needs 12 months of history) and uses a universe
+  chosen in December 2026 (hindsight bias). It is not a track record.
