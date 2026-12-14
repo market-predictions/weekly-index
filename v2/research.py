@@ -34,6 +34,7 @@ from v2.engine import Prices
 
 ROOT = Path(__file__).resolve().parent
 TRAIN_END = "2021-12-31"
+BROKEN_BEFORE = {k: "2017-06-05" for k in ("IS3Q", "IS3S", "IS3R", "IQQ0")}
 DD_TOLERANCE_PTS = 5.0
 
 VARIANTS = {
@@ -94,10 +95,14 @@ def main() -> None:
     uni_all = yaml.safe_load((ROOT / "universe.yml").read_text())["instruments"]
     uni = [i for i in uni_all if i.get("status") == "verified"]
     base = yaml.safe_load((ROOT / "policy.yml").read_text())
-    base = merged(base, {"benchmark": {"label": "IWDA (research proxy)", "weights": {"IWDA": 1.0}}, "trend_reference": "IWDA",
-                         "core": {"equity": "IWDA"}})
+    base = merged(base, {"trend_reference": "IWDA", "core": {"equity": "IWDA"}})
+    base["benchmark"] = {"label": "IWDA (research proxy)", "weights": {"IWDA": 1.0}}  # replace, never merge, the weights
     uni = [dict(i, sleeve="core") if i["id"] == "IWDA" else i for i in uni if i["id"] != "VWCE"]
-    prices = Prices(market.fetch_rows(int(os.environ.get("V2_SIM_YEARS") or 11)))
+    rows = market.fetch_rows(int(os.environ.get("V2_SIM_YEARS") or 11))
+    # Data repair (documented): the four MSCI World factor lines jump ~12.7% on 2017-06-05 and stay there
+    # (a level break in Yahoo's history, not a market move). Their earlier closes are dropped.
+    rows = [r for r in rows if not (r["id"] in BROKEN_BEFORE and r["date"] < BROKEN_BEFORE[r["id"]])]
+    prices = Prices(rows)
     first = date.fromisoformat(prices.dates["IWDA"][0]) + timedelta(days=400)
     weeks = sim.wednesdays(first, date.today())
     train = [d for d in weeks if d <= TRAIN_END]
