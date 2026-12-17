@@ -89,7 +89,7 @@ def deliver(facts: dict, commentary: dict, pdfs: dict[str, Path], dry_run: bool 
             msg = EmailMessage()
             msg["Subject"] = subj[lang]
             msg.set_content(commentary[lang]["headline"])
-            msg.add_alternative(_body(commentary[lang], facts, lang)  # readers never see internal layout warnings, subtype="html")
+            msg.add_alternative(_body(commentary[lang], facts, lang), subtype="html")  # readers never see internal layout warnings
             _attach(msg, pdfs[lang])
             plan.append((f"live_{lang}", msg, to))
     result = {"mode": m, "dry_run": dry_run, "messages": []}
