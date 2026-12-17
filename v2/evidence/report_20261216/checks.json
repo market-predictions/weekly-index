@@ -1,0 +1,58 @@
+{
+ "report_date": "2026-12-16",
+ "commentary_source": {
+  "en": "ai:claude-sonnet:attempt1",
+  "nl": "ai:claude-sonnet:attempt1"
+ },
+ "commentary_problems": {
+  "en": [],
+  "nl": []
+ },
+ "render": {
+  "nl": {
+   "pages": 4,
+   "problems": [],
+   "warnings": []
+  },
+  "en": {
+   "pages": 4,
+   "problems": [],
+   "warnings": []
+  }
+ },
+ "price_checks": {
+  "IQQ0": "verified",
+  "QDV5": "verified",
+  "VWCE": "verified",
+  "XDEW": "verified",
+  "XDUK": "verified",
+  "XSMI": "verified"
+ },
+ "macro": {
+  "ecb_deposit_rate": {
+   "available": true,
+   "date": "2026-12-16",
+   "stale": false
+  },
+  "fed_funds_effective": {
+   "available": true,
+   "date": "2026-12-16",
+   "stale": false
+  },
+  "euro_10y_yield": {
+   "available": true,
+   "date": "2026-12-16",
+   "stale": false
+  },
+  "eurusd": {
+   "available": true,
+   "date": "2026-12-16",
+   "stale": false
+  },
+  "euro_inflation": {
+   "available": true,
+   "date": "2026-11-01",
+   "stale": false
+  }
+ }
+}

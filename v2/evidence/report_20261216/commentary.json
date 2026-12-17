@@ -1,0 +1,36 @@
+{
+ "source": {
+  "en": "ai:claude-sonnet:attempt1",
+  "nl": "ai:claude-sonnet:attempt1"
+ },
+ "problems": {
+  "en": [],
+  "nl": []
+ },
+ "en": {
+  "headline": "The portfolio fell 2.86% in its first week, losing less than the benchmark's 3.29%.",
+  "what_happened": "The portfolio fell 2.86% this week, which is also its result since the start on 2026-12-09. The benchmark, 100% Vanguard FTSE All-World, fell 3.29%. The portfolio finished 0.43 points ahead.",
+  "why": "The India fund, iShares MSCI India (QDV5), added 0.33 points: it returned 0.81% on an 8.0% starting weight while the market fell. Cash added 0.11 points at 0.0% return on a 3.3% weight. The UK fund, Xtrackers FTSE 100 (XDUK), cost 0.09 points, returning -4.47%.",
+  "what_we_do": "The rules made no changes this week. No trades were made and nothing is deferred. All five satellite funds remain in an uptrend and in the top five of the ranking, and the market regime stays risk-on with breadth at 52.4%, above the 40% threshold.",
+  "trades": [],
+  "markets": "World equities fell 3.29% this week, with Europe weakest at -4.07% and the Nasdaq-100 mildest at -1.71%. The S&P 500 fell 3.07%, the AEX 3.37%, Japan 3.23% and emerging markets 2.99%. The US federal funds rate is 4.14%, up from 3.88% a month ago. Euro area inflation was 3.7% in November. The ECB deposit rate is unchanged at 2.5%.",
+  "watch": [
+   "The world equity trend is down, while breadth is 52.4% against a 40% threshold for the risk-on state.",
+   "Switzerland (XSMI) ranks fifth with score 70, the lowest of the held satellites.",
+   "iShares World Quality Factor (IS3Q) ranks sixth at 68; a switch needs a 25-point score margin."
+  ]
+ },
+ "nl": {
+  "headline": "De portefeuille daalde minder dan de benchmark in een zwakke week voor aandelen wereldwijd.",
+  "what_happened": "De portefeuille daalde deze week en sinds de start met 2,86%, tegen 3,29% voor de benchmark (100% VWCE). Het verschil is 0,43 procentpunt in het voordeel van de portefeuille.",
+  "why": "Het grootste voordeel kwam van iShares MSCI India (QDV5), dat 0,81% steeg bij een startgewicht van 8,0%: 0,33 pts. Cash droeg 0,11 pts bij (startgewicht 3,3%). Xtrackers FTSE 100 (XDUK) kostte 0,09 pts (-4,47%, 8,0%).",
+  "what_we_do": "De regels namen deze week geen besluiten tot aan- of verkopen. Er zijn geen uitgestelde wijzigingen. De markt staat in een gunstige stand: 52,4% van de fondsen zit in een stijgende trend, boven de drempel van 40%, dus blijven vijf satellieten aangehouden.",
+  "trades": [],
+  "markets": "Alle indices daalden: wereld -3,29%, VS (S&P 500) -3,07%, Europa -4,07%, AEX -3,37%, Japan -3,23% en opkomende markten -2,99%. De ECB-depositorente blijft 2,5%, de Amerikaanse federal funds-rente is 4,14%. Inflatie in de eurozone is 3,7% (november).",
+  "watch": [
+   "Xtrackers Switzerland (XSMI) staat op rang 5, de laatste plek binnen de vijf satellieten.",
+   "iShares World Quality Factor (IS3Q) staat op rang 6 met score 68, net buiten de portefeuille.",
+   "De breedte van 52,4% ligt boven de drempel van 40%; de wereldtrend staat op dalend."
+  ]
+ }
+}

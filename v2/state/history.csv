@@ -1,2 +1,3 @@
 date,nav_eur,cash_eur,invested_eur,benchmark_close,source,cum_return_pct,week_return_pct,benchmark_cum_return_pct,benchmark_index
 2026-12-09,99903.37,3266.29,96637.08,167.18,opening,0.0,0.0,0.0,100.0
+2026-12-16,97045.8,3266.29,93779.51,161.68,weekly_run,-2.8603,-2.8603,-3.2899,96.710133
