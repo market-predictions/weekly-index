@@ -1,0 +1,136 @@
+# Kansenradar for Weekly Index (information only). Code: v2/thesis.py (the same file as in weekly-etf and weekly-fx).
+# Nothing here ever changes a decision of the rules in policy.yml.
+#
+# Pre-registered on 2026-12-17, before any live result. Owner 2026-12-17: "Bouw hem alvast. Ik wil hem eigenlijk in alle 4
+# zien ... gedifferentieerde kansenradars". Design in 10 iterations per report: project file
+# kansenradar-uitrol/ontwerp-kansenradar-per-rapport.md. Lessons from the ETF EU pilot and its review (2026-12-14):
+# no anchors in the prompts, the red team is not told the analyst's probability, no fallback model, a probability for
+# every instrument each week (the cross-section) so the value can be measured much sooner, judged against momentum.
+# A change to a number below after the start is a new pilot: log it with date and reason in OUTCOME.md.
+
+narrative:
+  report: Weekly Index
+  role: >-
+    The portfolio holds world equity (VWCE) as its core and rotates 3-5 satellites between UCITS index trackers on
+    countries, regions and world styles, in euro, for a Dutch private investor. It is 100% equity.
+  story: >-
+    Where in the world, and in which style, will equities do better or worse than the world index in the coming months?
+    Countries and regions move against each other through DIFFERENCES: whose central bank eases or tightens sooner,
+    who stimulates (fiscal packages, China), where political and geopolitical risk rises or fades (tariffs, Taiwan,
+    elections, sanctions), which commodity cycle lifts or hurts an economy (Brazil, Pacific), and what the earnings
+    cycle and the AI investment wave mean per market (Taiwan, Korea, US). Styles move with rates and the cycle (value vs
+    growth with bond yields, small caps with funding costs, minimum volatility in slowdowns).
+  hunt: >-
+    Relative change, not absolute stories: a region or style where the drivers are turning and the market has not yet
+    priced it. For a euro investor the CURRENCY is often half of the difference: a weaker dollar, yen or emerging
+    currency against the euro cuts the return of that market in euro. Always weigh the currency leg (data "... vs euro").
+  event: >-
+    the instrument's return in euro beats VWCE (FTSE All-World, the report's benchmark) over the period.
+  extra_rules: >-
+    4. Valuations, earnings estimates and futures are not in the inputs: reason about them only in words, without numbers.
+  redteam_focus: >-
+    Test the currency leg for a euro investor, whether the move is already priced (the tracker's recent run), and the
+    overlap with the world index (a tracker that is a large part of VWCE has little room to differ).
+
+parameters:
+  model: opus                # Claude via the owner's subscription (CLAUDE_CODE_OAUTH_TOKEN); no API key, no fallback model
+  directions: [up]           # long only: a thesis says a tracker will beat VWCE
+  exclude_held: true         # new theses only on trackers the portfolio does not hold
+  min_probability: 0.52      # final = mean(analyst, red team) must reach this, and the red team itself >= 0.5
+  max_open: 4                # open theses (idea + active); also the rows in the report
+  max_new_per_week: 2
+  horizons_weeks: {1m: 4, 3m: 13, 6m: 26}
+  score_horizon_weeks: 4     # the cross-section: every tracker, every week, over 4 weeks
+  confirm_within_pct: 2.0    # "active" = trend up, or at most 2% below the 200-day average
+  max_news_items: 72
+  max_news_per_feed: 4
+  max_news_age_days: 10
+  primary_ref: VWCE          # shadow baskets use trackers measured against this yardstick
+  top_n: 5                   # Claude's top 5 and momentum's top 5 as equal-weight shadow baskets (the portfolio holds 5 satellites)
+  show_top: 3                # highest and lowest chances shown in the report
+
+evaluation:
+  start: 2026-12-23
+  process_check_after_weeks: 26
+  verdict_after_weeks: 52
+  primary: >-
+    Cross-section: each week the rank correlation (IC) of Claude's chances with each tracker's 4-week return minus VWCE,
+    next to the IC of 12-month momentum, and the Claude coefficient in a regression on both (Newey-West t, lag 3).
+  success_if: >-
+    At the verdict: Claude coefficient > 0 with t >= 2 (Claude adds information beyond momentum), AND the theses' Brier
+    score below that of the trend alone (55% if the trend agrees, else 45%).
+  also_measured: "Claude top 5 vs momentum top 5 vs VWCE (shadow baskets); hits and Brier of rejected theses; per driver type"
+  then: "owner decides whether the radar may influence the satellites; otherwise it stays information only"
+
+# Regime map (deterministic starting point, not the verdict): global risk appetite x the dollar cycle.
+# risk on = VWCE above its 200-day average and at least half of the trackers in an uptrend.
+# strong dollar = US dollar vs euro above its 200-day average (ECB reference rates).
+regimes:
+  risk_on_dollar_weak:
+    label_en: Risk on, weak dollar
+    label_nl: Risicobereid, zwakke dollar
+    favoured: [emerging, china, india, korea, taiwan, brazil, pacific_ex_japan, europe, value, world_small_cap]
+  risk_on_dollar_strong:
+    label_en: Risk on, strong dollar
+    label_nl: Risicobereid, sterke dollar
+    favoured: [us, momentum, quality, japan, india]
+  risk_off_dollar_weak:
+    label_en: Risk off, weak dollar
+    label_nl: Risicomijdend, zwakke dollar
+    favoured: [switzerland, min_vol, quality, europe, japan]
+  risk_off_dollar_strong:
+    label_en: Risk off, strong dollar
+    label_nl: Risicomijdend, sterke dollar
+    favoured: [us, min_vol, quality, switzerland]
+
+market_data:
+  yahoo:
+    - {id: VIX, symbol: "^VIX", label: "VIX (expected US equity volatility)", kind: level}
+    - {id: US10Y, symbol: "^TNX", label: "US 10-year Treasury yield (%)", kind: level}
+    - {id: BRENT, symbol: "BZ=F", label: "Brent crude oil (USD)", kind: price}
+    - {id: COPPER, symbol: "HG=F", label: "Copper (USD)", kind: price}
+    - {id: GOLD, symbol: "GC=F", label: "Gold (USD)", kind: price}
+  ecb_fx:
+    - {ccy: USD, label: US dollar}
+    - {ccy: JPY, label: Japanese yen}
+    - {ccy: GBP, label: British pound}
+    - {ccy: CHF, label: Swiss franc}
+    - {ccy: CNY, label: Chinese renminbi}
+    - {ccy: INR, label: Indian rupee}
+    - {ccy: KRW, label: Korean won}
+    - {ccy: BRL, label: Brazilian real}
+    - {ccy: AUD, label: Australian dollar}
+  bis_rates:
+    - {area: US, label: Federal Reserve}
+    - {area: XM, label: ECB}
+    - {area: GB, label: Bank of England}
+    - {area: JP, label: Bank of Japan}
+    - {area: CH, label: Swiss National Bank}
+    - {area: CN, label: People's Bank of China}
+    - {area: IN, label: Reserve Bank of India}
+    - {area: KR, label: Bank of Korea}
+    - {area: BR, label: Central Bank of Brazil}
+    - {area: AU, label: Reserve Bank of Australia}
+    - {area: TW, label: Central Bank of Taiwan}
+
+# Public news, numbered N01.. by code; a thesis must cite them. One query per region so every market gets equal room,
+# then the global drivers. Google News RSS (no key).
+feeds:
+  - {name: Federal Reserve, url: "https://www.federalreserve.gov/feeds/press_monetary.xml"}
+  - {name: ECB press, url: "https://www.ecb.europa.eu/rss/press.html"}
+  - {name: News - United States, query: "US economy stocks outlook"}
+  - {name: News - euro area and Germany, query: "euro zone Germany economy stocks"}
+  - {name: News - United Kingdom, query: "UK economy FTSE Bank of England"}
+  - {name: News - Switzerland, query: "Swiss economy SNB franc"}
+  - {name: News - Japan, query: "Japan economy Bank of Japan yen Nikkei"}
+  - {name: News - China, query: "China economy stimulus stocks"}
+  - {name: News - India, query: "India economy stocks RBI"}
+  - {name: News - Taiwan and Korea, query: "Taiwan Korea exports chips stocks"}
+  - {name: News - Brazil and Latin America, query: "Brazil economy stocks real"}
+  - {name: News - Australia and Asia Pacific, query: "Australia economy iron ore RBA"}
+  - {name: News - emerging markets, query: "emerging markets stocks dollar"}
+  - {name: News - trade and tariffs, query: "tariffs trade war exports"}
+  - {name: News - geopolitics, query: "geopolitics sanctions conflict markets"}
+  - {name: News - elections and politics, query: "election government budget markets"}
+  - {name: News - global rates and bonds, query: "bond yields central banks global"}
+  - {name: News - style rotation, query: "value growth small caps rotation stocks"}

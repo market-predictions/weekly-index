@@ -11,6 +11,13 @@ universe, an opening script instead of a backfill, and report texts.
 **Design rule:** code computes and decides; the AI only writes commentary, and
 every number in that commentary must already exist in the computed facts.
 
+**Kansenradar** (`thesis.py` + `thesis.yml`, information only, never changes a decision): Claude (Opus, owner's
+subscription, 2 calls a week, no fallback model) writes a world view, gives every tracker a chance to beat VWCE over
+4 weeks, and proposes at most 2 theses; a red team that is not told the analyst's chance argues against each.
+Everything is logged in `state/theses.json`, `thesis_scores.csv`, `thesis_log.csv`, `thesis_shadow.csv` and scored
+against momentum (pre-registered in `thesis.yml`). `thesis.py` is the same file in weekly-etf and weekly-fx; what
+differs per report is in `thesis.yml`. Full reasoning: English PDF attached to the mail.
+
 ## The weekly cycle
 
 `.github/workflows/index-weekly.yml` runs every **Thursday 01:17 UTC** (backup 04:47 UTC)
@@ -21,7 +28,7 @@ on **Wednesday's** closing prices (`python -m v2.run_weekly`):
    >1% disagreement **blocks** the run. Verifier missing → flagged, run continues.
 3. **Decide** – rank the universe, apply `policy.yml`, produce trades with reasons.
 4. **Save state** – `state/portfolio.json`, `trades.csv`, `valuations.csv`, `history.csv`.
-5. **Report** – facts → commentary (AI or fixed fallback) → PDF ×2 → checks.
+5. **Report** – facts → Kansenradar (`thesis.py`, information only) → commentary (AI or fixed fallback) → PDF ×2 → checks.
 6. **Deliver** – per `delivery.yml` (`off` / `trial` / `live`).
 7. **Commit** – state and report are committed **only if every step succeeded**.
    A failed run leaves the saved state untouched, alerts the owner, and can simply

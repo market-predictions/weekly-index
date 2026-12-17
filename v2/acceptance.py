@@ -42,7 +42,7 @@ def report_renders() -> None:
     from v2 import render as R
     from v2.facts import build
     d = json.loads((ROOT / "state" / "portfolio.json").read_text())["as_of"]
-    facts = full_macro(build(d, with_macro=False))
+    facts = full_theses(full_macro(build(d, with_macro=False)))
     commentary = N.narrate(facts)  # fallback text without a key; raises if it fails the number check
     check(commentary["source"]["nl"] in ("fallback",) or commentary["source"]["nl"].startswith("ai:"), "commentary produced (NL)")
     over = [p for lang in ("nl", "en") for p in N.length_problems(commentary[lang])]
@@ -95,6 +95,27 @@ def full_macro(facts: dict) -> dict:
     return facts
 
 
+def full_theses(facts: dict) -> dict:
+    """The Kansenradar at its fullest is a normal week once it runs: every row, the longest titles, a full world view."""
+    from v2 import thesis as TH
+    ids = [r["id"] for r in facts["scan_top10"]] or ["SXR8", "EUNK", "IJPA"]
+    facts["theses"] = TH.fullest(TH.config(), ids, facts["report_date"])
+    return facts
+
+
+def radar() -> None:
+    """Prevents: an ungrounded or anchored thesis, a broken score, or a reasoning attachment that does not render."""
+    from v2 import render as R
+    from v2 import thesis as TH
+    uni = [i for i in yaml.safe_load((ROOT / "universe.yml").read_text())["instruments"] if i.get("sleeve") == "satellite" and i.get("status") == "verified"]
+    for ok, what in TH.acceptance_checks(TH.config(), [i["id"] for i in uni], held=uni[0]["id"]):
+        check(ok, what)
+    f = full_theses({"report_date": "2026-12-16", "scan_top10": [{"id": i["id"]} for i in uni[:10]]})
+    with tempfile.TemporaryDirectory() as tmp:
+        res = R.render_cards(f, Path(tmp))
+        check(bool(res) and res["en"].exists() and res["en"].stat().st_size > 5000, "radar: the English reasoning attachment renders")
+
+
 def rules_hold() -> None:
     """Prevents: a rule change that silently breaks the agreed limits."""
     from v2 import simulate as sim
@@ -135,7 +156,7 @@ def size_budget() -> None:
 
 
 def main() -> None:
-    for step in (history_reconciles, fresh_state, rules_hold, report_renders, size_budget):
+    for step in (history_reconciles, fresh_state, rules_hold, radar, report_renders, size_budget):
         try:
             step()
         except Exception as exc:  # a crashing check is a failing check

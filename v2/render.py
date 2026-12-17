@@ -11,6 +11,8 @@ import re
 from datetime import date
 from pathlib import Path
 
+from v2 import thesis as TH
+
 ROOT = Path(__file__).resolve().parent
 FONTS = ROOT / "assets" / "fonts"
 BLUE, ORANGE = "#2a78d6", "#eb6834"  # validated categorical slots 1–2 (dataviz validator, light)
@@ -288,6 +290,7 @@ def page_scan(f, c, lang, method=""):
 <p>{e(c["markets"])}</p>
 <table><thead><tr><th>{t("asset", lang)}</th><th class="num">{t("w1", lang)}</th><th class="num">{t("m3", lang)}</th><th class="num">{t("m12", lang)}</th></tr></thead><tbody>{mk}</tbody></table>
 <table class="gap"><thead><tr><th>{t("indicator", lang)}</th><th class="num">{t("latest", lang)}</th><th class="num">{t("m1ago", lang)}</th><th class="num">{t("y1ago", lang)}</th><th class="num">{t("asof", lang)}</th></tr></thead><tbody>{"".join(mac)}</tbody></table>
+{TH.section_html(f.get("theses"), lang)}
 {method}'''
 
 
@@ -417,6 +420,12 @@ def layout_problems(html_text: str, pdf_pages: int) -> list[str]:
 def layout_warnings(pdf_pages: int) -> list[str]:
     """Soft problems: the report is still correct, so it is sent, with a warning to the owner."""
     return [f"page count {pdf_pages} outside 3–5"] if not 3 <= pdf_pages <= 5 else []
+
+
+def render_cards(f: dict, out_dir: Path) -> dict:
+    """The Kansenradar reasoning as a separate English PDF (attachment). {} when there is nothing to show."""
+    return TH.render_cards(f.get("theses"), CSS.replace("var(--footer)", '"Weekly Index Review · opportunity radar · information only"'), out_dir,
+                           f"kansenradar_en_{f['report_date'].replace('-', '')}", "Weekly Index Review")
 
 
 def render(f: dict, c: dict, out_dir: Path) -> dict:
