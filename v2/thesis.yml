@@ -107,11 +107,8 @@ market_data:
     - {area: JP, label: Bank of Japan}
     - {area: CH, label: Swiss National Bank}
     - {area: CN, label: People's Bank of China}
-    - {area: IN, label: Reserve Bank of India}
-    - {area: KR, label: Bank of Korea}
     - {area: BR, label: Central Bank of Brazil}
     - {area: AU, label: Reserve Bank of Australia}
-    - {area: TW, label: Central Bank of Taiwan}
 
 # Public news, numbered N01.. by code; a thesis must cite them. One query per region so every market gets equal room,
 # then the global drivers. Google News RSS (no key).
