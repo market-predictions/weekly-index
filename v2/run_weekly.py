@@ -114,6 +114,36 @@ def _rehearsal_state() -> str:
     return last
 
 
+def radar_context(d: str, facts: dict, prices: Prices, sc: dict, uni_by: dict, held: set[str]) -> dict:
+    """What the Kansenradar (v2/thesis.py) needs from this report: the trackers, how to measure them, the regime."""
+    def ret(iid: str, a: str, b: str) -> float | None:
+        pa, pb = prices.close(iid, a, max_stale_days=5), prices.close(iid, b, max_stale_days=5)
+        return (pb / pa - 1) if pa and pb else None
+
+    inst = []
+    for r in sc["rows"]:
+        if r["sleeve"] != "satellite" or r.get("r252") is None or not r.get("sma200"):
+            continue
+        u = uni_by[r["id"]]
+        inst.append({"id": r["id"], "name": u["name"], "index": u.get("index"), "tag": ", ".join(t.split(":", 1)[1] for t in r["tags"]), "ref": "VWCE",
+                     "held": r["id"] in held, "rank": r.get("rank"), "return_3m_pct": round(r["r63"] * 100, 1), "return_12m_pct": round(r["r252"] * 100, 1),
+                     "trend_up": bool(r["trend_up"]), "vs_200d_pct": round((r["close"] / r["sma200"] - 1) * 100, 1)})
+    data = [{"what": f"{m['label_en']} ({m['id']})", "week_pct": m["week_pct"], "return_3m_pct": m["return_3m_pct"], "return_12m_pct": m["return_12m_pct"]} for m in facts["market"]]
+    data += [{"what": m["label_en"], "date": m["date"], "value": m["value"], "value_1m_ago": m.get("value_1m_ago"), "value_1y_ago": m.get("value_1y_ago")}
+             for m in (facts.get("macro") or {}).values() if m.get("available") and not m.get("stale")]
+    data.append({"what": "Share of trackers in an uptrend (breadth, %)", "value": sc["breadth_pct"]})
+
+    def regime(series: dict) -> tuple[str, dict]:
+        risk_on = bool(sc["benchmark_trend_up"]) and sc["breadth_pct"] >= 50
+        usd = [v for k, v in sorted((series.get("USD_vs_EUR") or {}).items()) if k <= d][-200:]
+        strong = len(usd) >= 150 and usd[-1] > sum(usd) / len(usd)
+        return (f"risk_{'on' if risk_on else 'off'}_dollar_{'strong' if strong else 'weak'}",
+                {"world_equity_trend": "up" if sc["benchmark_trend_up"] else "down", "breadth_pct": sc["breadth_pct"], "dollar_known": len(usd) >= 150})
+
+    return {"instruments": inst, "ret": ret, "benchmark": lambda a, b: ret("VWCE", a, b), "cash_ret": lambda a, b: ret("XEON", a, b),
+            "data": data, "regime": regime}
+
+
 def main() -> None:
     rehearsal = os.environ.get("V2_REHEARSAL") == "1"
     d = _rehearsal_state() if rehearsal else report_date()
@@ -192,6 +222,12 @@ def main() -> None:
     out.mkdir(parents=True, exist_ok=True)
     facts = build(d, applied={"hold_before": hold, "cash_before": cash, "decision": dec, "hold_after": hold_after, "cash_after": cash_after})
     facts["price_checks"] = status
+    try:  # Kansenradar (information only): a failure here never blocks the report
+        from v2 import thesis as TH
+        facts["theses"] = TH.run(d, radar_context(d, facts, prices, sc, uni_by, set(hold_after)), STATE, out_dir=out)
+    except Exception as exc:
+        facts["theses"] = {"available": False, "error": f"{type(exc).__name__}: {str(exc)[:200]}"}
+    print("THESES " + json.dumps({k: facts["theses"].get(k) for k in ("source", "new_this_week", "problems", "error")}, ensure_ascii=False))
     (out / "facts.json").write_text(json.dumps(facts, indent=1, ensure_ascii=False))
     commentary = N.narrate(facts)
     (out / "commentary.json").write_text(json.dumps(commentary, indent=1, ensure_ascii=False))
@@ -210,7 +246,13 @@ def main() -> None:
         raise SystemExit("RUN_BLOCKED: report checks failed: " + "; ".join(problems))
 
     # 6. Deliver
-    delivery = mailer.deliver(facts, commentary, {k: Path(v["pdf"]) for k, v in rendered.items()}, dry_run=dry, label="REHEARSAL" if rehearsal else "TRIAL", warnings=warnings)
+    try:  # the radar reasoning as a separate attachment; never blocks the weekly report
+        cards = R.render_cards(facts, out)
+    except Exception as exc:
+        cards = {}
+        print(f"THESIS_CARDS_FAILED {type(exc).__name__}: {exc}")
+    delivery = mailer.deliver(facts, commentary, {k: Path(v["pdf"]) for k, v in rendered.items()}, dry_run=dry, label="REHEARSAL" if rehearsal else "TRIAL",
+                              warnings=warnings, extras=cards)
     (out / "delivery.json").write_text(json.dumps(delivery, indent=1))
     print(f"RUN_OK {d}")
 

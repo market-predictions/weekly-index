@@ -16,6 +16,7 @@ beleggingsregels of benchmark wijzigen (`v2/policy.yml`) · fondsen toevoegen aa
 **Status:** zie de laatste run van *Weekly Index Review* (`index-weekly.yml`).
 
 ## Besluiten
+- 2026-12-17 — Kansenradar ingebouwd (alleen informatie; eigenaar: "Bouw hem alvast ... in alle 4"). Eigen verhaal voor Index: relatieve macro tussen regio's en stijlen, valuta tegen de euro, regime = risicobereidheid × dollarcyclus. Elke week een kans per tracker (4 weken, tegen VWCE) en max. 2 theses; vooraf vastgelegd in `v2/thesis.yml`, eerste oordeel na 52 weken.
 - 2026-12-14 — Herbouw op v2 van `weekly-etf-eu`. Index "kopen" = UCITS-indexfonds in EUR (Xetra/Euronext Amsterdam); geen futures/CFD's, geen hefboom, geen short.
 - 2026-12-14 — Onderscheid met ETF EU: 100% aandelen; kern VWCE, satellieten roteren over landen, regio's en stijlen (max. één per land/regio/stijl); geen thema's of obligaties. Defensief: geldmarktfonds (XEON).
 - 2026-12-14 — Benchmark 100% VWCE (FTSE All-World). Positionering: meedoen met de wereldmarkt, grote verliezen beperken; geen alfa-belofte.
