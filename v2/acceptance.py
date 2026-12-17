@@ -42,13 +42,57 @@ def report_renders() -> None:
     from v2 import render as R
     from v2.facts import build
     d = json.loads((ROOT / "state" / "portfolio.json").read_text())["as_of"]
-    facts = build(d, with_macro=False)
+    facts = full_macro(build(d, with_macro=False))
     commentary = N.narrate(facts)  # fallback text without a key; raises if it fails the number check
     check(commentary["source"]["nl"] in ("fallback",) or commentary["source"]["nl"].startswith("ai:"), "commentary produced (NL)")
+    over = [p for lang in ("nl", "en") for p in N.length_problems(commentary[lang])]
+    check(not over, f"commentary within the length budget the page test assumes{' — ' + '; '.join(over) if over else ''}")
     with tempfile.TemporaryDirectory() as tmp:
         res = R.render(facts, commentary, Path(tmp))
     for lang, r in res.items():
         check(r["pages"] <= 4 and not r["problems"], f"report {lang.upper()} ≤ 4 pages, no layout problems ({r['pages']} pages{'; ' + '; '.join(r['problems']) if r['problems'] else ''})")
+    wf, wc = worst_week(facts, commentary)
+    with tempfile.TemporaryDirectory() as tmp:
+        res = R.render(wf, wc, Path(tmp))
+    for lang, r in res.items():
+        check(r["pages"] <= 5 and not r["problems"], f"busiest plausible week, report {lang.upper()} ≤ 5 pages ({r['pages']} pages{'; ' + '; '.join(r['problems']) if r['problems'] else ''})")
+
+
+def worst_week(facts: dict, commentary: dict) -> tuple[dict, dict]:
+    """The busiest week the rules allow, on top of the current state.
+
+    Prevents: a report that only fits in a quiet week (ETF US failed this way on 26-11 and Index on 17-12:
+    the plain render sees only the current week). Sizes: 12 trades (2 fund changes plus a resize of every
+    other holding), 5 deferred changes, and commentary at the longest length narrate accepts (narrate.LIMITS).
+    """
+    import copy
+    f, c = copy.deepcopy(facts), copy.deepcopy(commentary)
+    pos = f["positions"] or [{"id": "VWCE", "name": "Vanguard FTSE All-World UCITS ETF"}]
+    long_why = "Weight 21.0% against target 8.0%, resized because the difference is larger than the band of 2 percentage points."
+    f["trades"] = [{"side": "sell" if k % 2 else "buy", "id": pos[k % len(pos)]["id"], "name": pos[k % len(pos)]["name"], "amount_eur": 12345,
+                    "kind": "resize", "why": "resize", "detail": long_why} for k in range(12)]
+    f["deferred"] = [{"id": pos[k % len(pos)]["id"], "name": pos[k % len(pos)]["name"], "kind": "exit" if k % 2 else "entry"} for k in range(5)]
+    from v2.narrate import LIMITS
+    filler = ("De portefeuille daalde deze week licht terwijl de benchmark steeg, vooral door de zwakke satellieten in "
+              "Japan en opkomende markten; de kern van wereldwijde aandelen hield goed stand.").split()
+    words = lambda n: " ".join((filler * 5)[:n])
+    for lang in ("en", "nl"):
+        s = c[lang]
+        s["headline"] = words(LIMITS["headline"])
+        for k in ("what_happened", "why", "what_we_do", "markets"):
+            s[k] = words(LIMITS[k])
+        s["watch"] = [words(LIMITS["watch_item"])] * LIMITS["watch_items"]
+        s["trades"] = [{"id": tr["id"], "text": words(LIMITS["trade"])} for tr in f["trades"]]
+    return f, c
+
+
+def full_macro(facts: dict) -> dict:
+    """The offline check has no macro data; the live report has a row per series. Fill them so the page count is honest."""
+    from v2 import macro as M
+    facts["macro"] = {sid: {"label_en": en, "label_nl": nl, "unit": unit, "source": src, "series": key, "available": True, "stale": False,
+                            "date": facts["report_date"], "value": 3.1234, "value_1m_ago": 3.0123, "value_1y_ago": 2.9012, "value_3m_ago": 3.0}
+                      for sid, (src, key, en, nl, unit, _age) in M.SERIES.items()}
+    return facts
 
 
 def rules_hold() -> None:
