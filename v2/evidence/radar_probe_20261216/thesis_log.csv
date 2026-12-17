@@ -1,0 +1,4 @@
+date,event,id,instrument,direction,horizon,probability,detail
+2026-12-16,new,T001,IS3Q,up,3m,0.55,World quality stocks beat the world index during central bank tightening.
+2026-12-16,rejected,T002,SXR8,up,1m,0.515,"red team: The S&P 500 is the largest part of VWCE, so the dollar leg helps both almost equally. The currency edge only comes from the non-US slice, and that slice is not weak against the euro. The yen rose 1.4%"
+2026-12-16,active,T001,IS3Q,up,3m,0.55,

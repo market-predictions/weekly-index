@@ -1,0 +1,257 @@
+{
+ "analyst": {
+  "worldview": [
+   {
+    "type": "monetary",
+    "title_en": "Fed hikes while the ECB and SNB stand still",
+    "title_nl": "De Fed verhoogt de rente, ECB en SNB wachten af",
+    "now": "The Fed raised its policy rate to 4.125 from 3.88 a month ago and 3.62 three months ago (D28, N01, N19). The ECB holds at 2.5 (D29), the SNB stays at zero despite rising inflation (D32, N41, N58), the BoJ is expected to hike again (N25), and the BoE weighs another hike (N23). MarketWatch describes a rare wave of synchronized hikes (N35). The Fed-ECB gap is widening, and the dollar is the main beneficiary.",
+    "priced": "The dollar is already 2.9% stronger against the euro over one month and 7.8% over three months, and 6.7% above its 200-day average (D19). EUR/USD fell to 1.0704 from 1.1014 (D11). The US 10-year yield has eased to 4.895 from 5.12 (D15, N17), so part of the hawkishness is being questioned.",
+    "breaks_if": "Softer US inflation data make the Fed pause while the ECB turns hawkish on euro inflation of 3.7 (D12). The dollar would then reverse and US trackers would lose their currency tailwind.",
+    "evidence": [
+     "D28",
+     "D29",
+     "D32",
+     "D19",
+     "D11",
+     "D15",
+     "N01",
+     "N19",
+     "N35",
+     "N25",
+     "N23",
+     "N41",
+     "N17"
+    ]
+   },
+   {
+    "type": "technology",
+    "title_en": "The AI trade is unwinding, hardest in Asian chip markets",
+    "title_nl": "De AI-handel wordt afgebouwd, het hardst in Aziatische chipmarkten",
+    "now": "Taiwan and Korea led a tech rout in Asia (N45, N62). Doubt is spreading about the AI trade (N28), and Hong Kong is near a three-week low on AI angst (N08). Korea and Taiwan trade as proxies for US chip stocks (N10), and the Swiss franc rose as the AI trade capitulated (N24). Momentum fell 10.8% over three months, and the Nasdaq-100 tracker fell 5.6%.",
+    "priced": "Emerging markets are down 8.6% over three months (D07) and the Nasdaq-100 is down 4.2% (D03). A large part of the derating has happened, but the VIX of 23.77 is still well above its 12-month median of 17.48 (D14).",
+    "breaks_if": "Strong AI capex signals or earnings beats, such as Oracle's beat (N60) or US chip-plant financing (N59), restart the tech rally that briefly lifted emerging markets (N13).",
+    "evidence": [
+     "N45",
+     "N62",
+     "N28",
+     "N08",
+     "N10",
+     "N24",
+     "N13",
+     "N59",
+     "N60",
+     "D03",
+     "D07",
+     "D14"
+    ]
+   },
+   {
+    "type": "commodities",
+    "title_en": "Falling metals and oil hurt commodity exporters",
+    "title_nl": "Dalende metaal- en olieprijzen raken grondstofexporteurs",
+    "now": "Copper fell 12.9% in a month and 20.7% over three months (D17), Brent fell 6.8% in a month (D16) and gold fell 5.6% (D18). The Australian dollar lost 2.5% against the euro in a month (D27). Brazil's activity disappointed (N46, N63), and Vinland expects further small-cap losses (N11).",
+    "priced": "Brazil fell 15.0% over three months and sits 13.1% below its 200-day average. Pacific ex Japan sits 3.0% below its 200-day average. Much of the bad news is in prices.",
+    "breaks_if": "Chinese fiscal stimulus (N60) or easier Chinese policy (N52) lifts metal demand, or easing US-Iran tensions (N15) stops being priced through oil.",
+    "evidence": [
+     "D17",
+     "D16",
+     "D18",
+     "D27",
+     "D26",
+     "N46",
+     "N63",
+     "N11",
+     "N60",
+     "N52",
+     "N15"
+    ]
+   },
+   {
+    "type": "economy",
+    "title_en": "Eurozone growth slows while inflation stays high",
+    "title_nl": "De groei in de eurozone vertraagt terwijl de inflatie hoog blijft",
+    "now": "The euro zone PMI fell to a six-month low (N04), and European shares slid to a three-week low on growth fears (N22, N56, N39). Inflation is 3.7 (D12) with the deposit rate at 2.5 (D08). The French government survived no-confidence votes (N34). Some new orders and confidence improved (N04).",
+    "priced": "MSCI Europe fell 4.07% this week against 3.29% for the world (D04, D01). The euro 10-year yield fell to 3.1524 from 3.4224 (D10).",
+    "breaks_if": "PMI new orders turn into a real recovery while the euro stabilizes. Domestic cyclicals and banks would then catch up.",
+    "evidence": [
+     "N04",
+     "N22",
+     "N56",
+     "N39",
+     "N34",
+     "D12",
+     "D08",
+     "D04",
+     "D01",
+     "D10"
+    ]
+   },
+   {
+    "type": "style",
+    "title_en": "Defensive styles lead in a risk-off market",
+    "title_nl": "Defensieve stijlen leiden in een risicomijdende markt",
+    "now": "World equity is in a downtrend and breadth is 52.4% (D13). The VIX rose to 23.77 from 17.71 three months ago (D14). Minimum volatility gained 8.0% over three months, while momentum lost 10.8%. Commentators are looking for antidotes to an AI sell-off (N53) and asking whether large-cap growth is going out of style (N18).",
+    "priced": "Minimum volatility is already 8.0% above its 200-day average. The defensive lead is well known, so extra outperformance must come from further stress.",
+    "breaks_if": "Volatility falls back towards its median (D14) and yields drop further (D15). A rebound in cyclicals and growth would then hurt defensives relative to the world.",
+    "evidence": [
+     "D13",
+     "D14",
+     "D15",
+     "N53",
+     "N18"
+    ]
+   }
+  ],
+  "scores": {
+   "SXR8": 0.55,
+   "SXRV": 0.47,
+   "ZPRR": 0.45,
+   "XDEW": 0.55,
+   "EUNK": 0.45,
+   "SXRT": 0.43,
+   "EXS1": 0.44,
+   "IAEX": 0.46,
+   "XSMI": 0.56,
+   "XDUK": 0.52,
+   "IJPA": 0.48,
+   "SXR1": 0.43,
+   "EMIM": 0.43,
+   "ICGA": 0.45,
+   "QDV5": 0.54,
+   "IQQB": 0.38,
+   "IS3Q": 0.55,
+   "IS3S": 0.5,
+   "IS3R": 0.42,
+   "IQQ0": 0.58,
+   "IUSN": 0.46
+  },
+  "theses": [
+   {
+    "title": "The S&P tracker gains from a firmer dollar against the euro",
+    "instrument": "SXR8",
+    "direction": "up",
+    "horizon": "1m",
+    "probability": 0.55,
+    "driver_type": "currency",
+    "trigger": "The Fed raised rates again (N01, D28) while the ECB holds (D29) and euro zone PMI weakens (N04).",
+    "evidence": [
+     "N01",
+     "D28",
+     "D29",
+     "N04",
+     "D19",
+     "D11",
+     "D02",
+     "D14"
+    ],
+    "chain": [
+     {
+      "step": "The Fed-ECB policy gap widens",
+      "mechanism": "Higher US short rates attract capital into dollar assets.",
+      "precedent": "In 2022 Fed hikes ahead of the ECB drove a strong dollar."
+     },
+     {
+      "step": "The dollar strengthens against the euro",
+      "mechanism": "Weak euro growth (N04) caps ECB hawkishness and adds to euro weakness.",
+      "precedent": "Euro weakness during the 2022 energy shock."
+     },
+     {
+      "step": "The S&P 500 beats the world index in euro",
+      "mechanism": "The S&P 500 is fully dollar-based and the US is the favoured market in a risk-off regime, while other regions carry weaker currencies or cyclical risk.",
+      "precedent": "US equities in euro outperformed during the risk-off phases of 2022."
+     }
+    ],
+    "priced_in": "The dollar is already 7.8% higher against the euro over three months and 6.7% above its 200-day average (D19). The US share of the world index means the edge is moderate.",
+    "falsified_if": [
+     "EUR/USD rises back above 1.1014 (D11)",
+     "US data force the Fed to signal a pause while the ECB turns hawkish"
+    ],
+    "counter": "The US 10-year yield is already falling (D15). The trend in the dollar could exhaust, and US mega-cap tech remains exposed to the AI unwind (N24)."
+   },
+   {
+    "title": "Quality stocks hold up better while rates rise and volatility persists",
+    "instrument": "IS3Q",
+    "direction": "up",
+    "horizon": "3m",
+    "probability": 0.55,
+    "driver_type": "style",
+    "trigger": "Synchronized central-bank hikes (N35) and a VIX of 23.77 against a median of 17.48 (D14).",
+    "evidence": [
+     "N35",
+     "D14",
+     "D13",
+     "N53",
+     "N18",
+     "D28"
+    ],
+    "chain": [
+     {
+      "step": "Funding costs rise across central banks",
+      "mechanism": "Highly leveraged and unprofitable firms suffer most when rates rise.",
+      "precedent": "Quality held up relatively well in the 2022 tightening cycle."
+     },
+     {
+      "step": "Investors move toward strong balance sheets",
+      "mechanism": "In a downtrend with weak breadth (D13), investors pay for stable earnings over cyclical upside.",
+      "precedent": "Late-cycle slowdowns in 2018 favoured quality factors."
+     },
+     {
+      "step": "World Quality beats the world index",
+      "mechanism": "The factor tilts away from commodity exporters and leveraged small caps, which are under pressure.",
+      "precedent": "Quality outperformed during the 2018 sell-off."
+     }
+    ],
+    "priced_in": "Quality is roughly flat over three months and only 1.4% above its 200-day average, so the defensive rotation has not yet reached this factor the way it reached minimum volatility.",
+    "falsified_if": [
+     "The VIX falls back toward its median of 17.48 and cyclicals lead",
+     "Deeper falls in large tech holdings drag quality below the world index"
+    ],
+    "counter": "MSCI World Quality holds large US tech names, so a further AI unwind could hit it as hard as the world index."
+   }
+  ]
+ },
+ "reviews": {
+  "new:SXR8": {
+   "key": "new:SXR8",
+   "verdict": "drop",
+   "probability": 0.48,
+   "counter": "The S&P 500 is the largest part of VWCE, so the dollar leg helps both almost equally. The currency edge only comes from the non-US slice, and that slice is not weak against the euro. The yen rose 1.4% (D20), the renminbi 2.2% (D23) and the rupee 4.9% (D24) against the euro over one month, against 2.9% for the dollar (D19). The dollar move also looks stretched: it is up 7.8% over three months and 6.7% above its 200-day average (D19). The US 10-year yield has already fallen from 5.12 to 4.895 (D15), which weakens the rate-gap argument. The recent edge is thin: SXR8 returned -2.5% over three months against -2.8% for VWCE (D01), and -3.07% against -3.29% this week (D02). With the VIX at 23.77 (D14) and the AI trade capitulating (N24, N45), US mega-cap concentration is a risk rather than a refuge. Equal weight (XDEW, already held) captured the US defensive tilt; the cap-weighted index did not. Over one month this is close to a coin flip.",
+   "evidence": [
+    "D19",
+    "D20",
+    "D23",
+    "D24",
+    "D15",
+    "D01",
+    "D02",
+    "D14",
+    "N24",
+    "N45"
+   ],
+   "title_en": "The S&P 500 beats the world index thanks to a stronger dollar.",
+   "title_nl": "De S&P 500 verslaat de wereldindex dankzij een sterkere dollar."
+  },
+  "new:IS3Q": {
+   "key": "new:IS3Q",
+   "verdict": "keep",
+   "probability": 0.55,
+   "counter": "Part of the defensive rotation is already in the price. Quality returned 0.1% over three months against -2.8% for VWCE (D01), a gap of about three points. MSCI World Quality is heavily US-tilted and holds large tech names. Momentum's fall of -10.8% over three months shows the AI unwind is still running and could hit those holdings. If the Fed tightening is reversed, the factor's relative edge may fade quickly: yields are already falling (D15) and Fitch points to easing tensions (N15). Min vol, already held at 8.0% over three months, overlaps heavily with this thesis and adds little diversification. Still, the conditions argue for a modest edge over three months. Copper fell 20.7% (D17) and Brent 17.8% (D16) over three months, which hurts commodity exporters that quality underweights. Rate hikes are synchronised (N35) and the VIX of 23.77 sits above its median of 17.48 (D14).",
+   "evidence": [
+    "D01",
+    "D14",
+    "D15",
+    "D16",
+    "D17",
+    "N15",
+    "N35",
+    "N24"
+   ],
+   "title_en": "World quality stocks beat the world index during central bank tightening.",
+   "title_nl": "Wereldwijde kwaliteitsaandelen doen het beter dan de wereldindex bij renteverhogingen."
+  }
+ },
+ "rejected": [
+  "market data missing: rate_IN, rate_KR, rate_TW"
+ ]
+}
