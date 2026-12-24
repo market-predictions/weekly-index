@@ -1,0 +1,1106 @@
+{
+ "date": "2026-12-23",
+ "regime": {
+  "key": "risk_on_dollar_strong",
+  "label_en": "Risk on, strong dollar",
+  "label_nl": "Risicobereid, sterke dollar",
+  "favoured": [
+   "us",
+   "momentum",
+   "quality",
+   "japan",
+   "india"
+  ],
+  "inputs": {
+   "world_equity_trend": "up",
+   "breadth_pct": 73.9,
+   "dollar_known": true
+  }
+ },
+ "news": [
+  {
+   "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+   "summary": "",
+   "source": "ECB press",
+   "date": "2026-12-21",
+   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+   "feed": "ECB press",
+   "nid": "N01"
+  },
+  {
+   "title": "US growth outlook brightens but risks are mounting - Deloitte",
+   "summary": "US growth outlook brightens but risks are mounting    Deloitte",
+   "source": "Deloitte",
+   "date": "2026-12-18",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPenRYbVVidzhLTkVVbXN2VHd4VjY3ZGlZWjBFa0NCQ2xPcEhneHlWZVhud3p2cUVMcWNsdkEzLTlpcmVxREZBbDBkOGFEa0wySEx4YkdoMkdzT3N6NXRnQ19waFNqM3BCdkE1bmczY1pHNVNxQkxoRnpkMk15cERnSklGLTc0ZlZvMzFxeEEtalR1UWF3R0VWNjZCWXFqMUk0VERZWHdpaHplWTdFdmlldQ?oc=5",
+   "feed": "News - United States",
+   "nid": "N02"
+  },
+  {
+   "title": "European stocks close higher as eurozone consumer confidence improves - US Muslims",
+   "summary": "",
+   "source": "US Muslims",
+   "date": "2026-12-21",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQclpESHVaa2FCLUc2b28yLTRYVnRkYl8tWmlwTVE1T3lBZ3hKMWZxdXJ5M0FfNDBreHppZWktbTlHNG9aMDZxNUF4aDRtWWIwV29YOUJvYWZJdFRlbGd1TWM4azBScVUyUHU4TUdRVXhkOXdFSlFXUG1wR1JXRVgtVnRCR0ZyWkNJM0szVjBOM3Jac2JCN0EybWhyOHBqRkVXVlRnRFBfTWJZb2_SAbsBQVVfeXFMTkE0cjZFMGNGSk9",
+   "feed": "News - euro area and Germany",
+   "nid": "N03"
+  },
+  {
+   "title": "UK Gilts in Focus Ahead of Bank of England Rate Decision - Bloomberg.com",
+   "summary": "UK Gilts in Focus Ahead of Bank of England Rate Decision    Bloomberg.com",
+   "source": "Bloomberg.com",
+   "date": "2026-12-17",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVWtKS0xDcEtaVmtmOFhwTGNXNTRYV1ViSm13cGNYYXI2Qmtsank3dU5lY25rc1NOdEFVWVZYSEJNR2VTSnFMNXpoZXBwUURHa2FoRy0tUHgyRFNzVUdfQVlJWXJUOHRxSXY3cnQ5WEJyelp1NlJxVzkwckNpb0UyQVUxbC1UYVpRRTRBcElrTVFmM2R2ck1idHk1UEVkNUZQaFJVZHp6bWpqeFJuUk44?oc=5",
+   "feed": "News - United Kingdom",
+   "nid": "N04"
+  },
+  {
+   "title": "With Swiss rates still at zero, the Franc is close to a 20-month low - FXStreet",
+   "summary": "",
+   "source": "FXStreet",
+   "date": "2026-12-18",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRFJvNXd3TTB4cWE3OEhlQXYyTTJieVVHYW5YbzZNUjFoLS01ZGFLazBnbVY0cy1zWUVLVVhjdTdscjFvRXFvdmpFWDhSUWdPZXhfXzFpODZrY1FSZXlOVDVnNlg3bWdRTWktSGNWU1Z6SDdabzAxbmRDcVl0SjhIYTFDbXhWR2V5REZRdW5PTm91MmF4R0NNTFFYbEV0NGMtUVpvbmo3aldaYVMzMFZv?oc=5",
+   "feed": "News - Switzerland",
+   "nid": "N05"
+  },
+  {
+   "title": "Japan yields retreat from highs, yen pares gains on BOJ's measured tone - Reuters",
+   "summary": "",
+   "source": "Reuters",
+   "date": "2026-12-18",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQU9BLWg5akctcnM2SmwwVURGTkZpWGNVZkJWOUVPZ2JxSmtGY0tyOGVvNFc5WDRKS2hvR0U1T3V5WHh6aElFUzJ0NGJZVDRhNHd5X2dMQUZoT2p0YmZzRU1Za3Y4NmNfdkZDUGFsV2hMSXE2Y212SmxQaU50OXZiTnpGM1FmT0cxT2RWeHJnM0VzdVJBOUIwcVJPMlFwOWJzQWJSQUxLaTZia3o5eVVta0ttZFJHNk5kNEd0blAxcjU",
+   "feed": "News - Japan",
+   "nid": "N06"
+  },
+  {
+   "title": "Unrivaled Supply Chain and Accelerated Franchising Drive Market Share Gains for Yum China - Morningstar",
+   "summary": "",
+   "source": "Morningstar",
+   "date": "2026-12-21",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOejExRHFqQmpzekl5U0c1SXRmRF95eW1vMlNrelJQUGhPRXdWdU9lRmdOdWdVZWc0WFhPX0N6STdILWExa082WWZfSVh3U3dhS19CaG1TSmowM3loTXNBbndpYTJ1dFdsNE03X3N0T1ZMRHE4MDVIaTBqNVpXdUpOWjE0amMxcW1aODRyM1ZpcTg0Y2tGSDI2ZVZlZkpEMkpOQnJXMThaVWdWYXhjcVAwWF9HRTc2OG8tVkEtQW5GdVF",
+   "feed": "News - China",
+   "nid": "N07"
+  },
+  {
+   "title": "India Faces Worst Bank Cash Shortage Since 2010 - Briefs Finance",
+   "summary": "India Faces Worst Bank Cash Shortage Since 2010    Briefs Finance",
+   "source": "Briefs Finance",
+   "date": "2026-12-22",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdHRPckJ2MXctTzAweFM4Y3hNTC15OGk2YlFrdlVVNXR4aHl3TmJweC1HTWFOTVZWbzJCSmJ5ckYxdWVGNDZTU1paSHJwRnYzZ0d6d3dCSk0zZ0VJNUNIT0dPaVNWSVNIUF9jTmo0bVNaSDlEWlo4S3QydTRmcXFlN08zR2pfUTRRSXpz?oc=5",
+   "feed": "News - India",
+   "nid": "N08"
+  },
+  {
+   "title": "Asian shares mostly fall after US approves chip exports controls on China - Bozeman Daily Chronicle",
+   "summary": "",
+   "source": "Bozeman Daily Chronicle",
+   "date": "2026-12-22",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNbGRXNzAyNXl4S01KdktCazBYcVJlY21zRHJ5T1hOeVVoOGdEbzhUWWNfa3hQQTd5SWpOLTBEY0tYcTh2ZS1pNGFZQWpjbUVvWC0tcWtKNlp2a2JTa3hza2poYTlVMFFOX3hsTWw5blVBZGpscmpScTVOM0lQQ2dHNFJ1NDhpZVczUXpKcVp1ZTV3ODMyTlkxVUxHVm5WR0JyNXhpd3M4R2NDZnNYeWdlV0ZLTHYzMHRNb3ZEWV95VTk",
+   "feed": "News - Taiwan and Korea",
+   "nid": "N09"
+  },
+  {
+   "title": "Brazil sees first quarterly GDP decline since 2021 - AFP.com",
+   "summary": "Brazil sees first quarterly GDP decline since 2021    AFP.com",
+   "source": "AFP.com",
+   "date": "2026-12-19",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wWVJuTWlHTTNBZFFRNHUxdjlmYjhqM0dyZjNvUFA2LW5HSENiZW0yYTdJR1FmS3QtaW5nbDdER1V4T1FwYk93Wi0zRQ?oc=5",
+   "feed": "News - Brazil and Latin America",
+   "nid": "N10"
+  },
+  {
+   "title": "Australia Was a Housing Bubble Sitting on an Iron Ore Mine. Now Both Are Cracking. - The Dark Side Of The Boom",
+   "summary": "",
+   "source": "The Dark Side Of The Boom",
+   "date": "2026-12-21",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQLVJrYVJDSTh1YUxZUUhxcU1NTmRqMmhlZDJPWEpkLW9LbWh0Q1VGeGc2RF9tcWd1VE83dUhvUlh1a1RDakl5UUU5QlVkNkhpdE9VUW1hbGx6MXhZd2dpQmRDUXRSTmNpdjhvaC1FTnp3UmtENWhIaFc2V3Ztb3VqSlJoSU1HOUVxa2c?oc=5",
+   "feed": "News - Australia and Asia Pacific",
+   "nid": "N11"
+  },
+  {
+   "title": "Emerging Market Stocks Rise, Boosting Hopes for Year-End Rally - Bloomberg.com",
+   "summary": "",
+   "source": "Bloomberg.com",
+   "date": "2026-12-18",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYmNCZ2RQU3V6UnNzbGVreWFtb0luWXJCNVVDS2RyQlVhRWk4eFN2eGUyeFVtMGZLUTFvbFRDekp1eHJUZUtzUUJGSmVkbFk2VXRHZy1LcHZ1akowNjc5Z1pONmpHQmFneUpYbnd6Zmh1RmIzVlhyZkw4NlNheUt2Qm1HbFJ6cThUZG95bmpsQjN3OVN4ck1hVGQ4VXNqWVFvS1ZPbWR4aE85ZHJqZWtvMTN3?oc=5",
+   "feed": "News - emerging markets",
+   "nid": "N12"
+  },
+  {
+   "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down - WSJ",
+   "summary": "",
+   "source": "WSJ",
+   "date": "2026-12-23",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5",
+   "feed": "News - trade and tariffs",
+   "nid": "N13"
+  },
+  {
+   "title": "France adopts pre-election budget, warding off market backlash - Financial Times",
+   "summary": "",
+   "source": "Financial Times",
+   "date": "2026-12-18",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOHBrVENHNnpVOG1LMVlyQXk1bVF3MjFSZHJYNHdMQ184bjNfMjhCVGhhcFpxTGM3NzhRaHNTc01rMVRlTnNjZXY3d09EQi1ZTURNeGVPeVhvQUQtY2JpdjVqcmJ5Y2RhajFjb1FPMTN6UVg1eUtIbFVvekh6X05KUURjMG0?oc=5",
+   "feed": "News - elections and politics",
+   "nid": "N14"
+  },
+  {
+   "title": "Interest rates and monetary policy: Economic indicators - The House of Commons Library",
+   "summary": "Interest rates and monetary policy: Economic indicators    The House of Commons Library",
+   "source": "The House of Commons Library",
+   "date": "2026-12-17",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE92Wm8yQUtBUUMySFA5VHVva05qYlNhMkNTTHY5RThzOVE0VUdsZnRJOUFtYlcyODk3Y0RBWERCV2pSWXlST0xWWUpRX3B4V3JDX3k3am8wenJLcVdzTDh4MDhfM3VpUnllTW5QU19Nc3dCQQ?oc=5",
+   "feed": "News - global rates and bonds",
+   "nid": "N15"
+  },
+  {
+   "title": "Monthly Performance Review QQQ - Invesco",
+   "summary": "Monthly Performance Review QQQ    Invesco",
+   "source": "Invesco",
+   "date": "2026-12-17",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UNnZVQ0VDU19qVEtmUkVGdnVRbVhLYlRGOGVPYm13d01fbE41WUltVDk1WTc3TW5DT1o5U2FkTUVXOG9oRzNYeS1CRFNacVNUVmpQQjNsNXNoeFhTSldNUC04cXBVZVBsZkktM2YwNA?oc=5",
+   "feed": "News - style rotation",
+   "nid": "N16"
+  },
+  {
+   "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+   "summary": "",
+   "source": "ECB press",
+   "date": "2026-12-21",
+   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+   "feed": "ECB press",
+   "nid": "N17"
+  },
+  {
+   "title": "Wall Street’s Biggest Warning About the Economy Isn’t Coming From Stocks - Barron's",
+   "summary": "",
+   "source": "Barron's",
+   "date": "2026-12-17",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeG9Vd2JMX0xhRWlzRm9SMUpFMDhGa2EtSS1LME5LNzhOczF2b0dTOEF1MlUyb2ZDMm9ka0FFcEgwamdjNndacXBWcVVUQmRSMUhiMGVXdVQ0UEhncUxXSWtkT2dfTVBoZUZPNVA4QkRJa0NLa1hNVlJqZWpOR2xmdTllNGhlOXYySTZZVk5uSnU?oc=5",
+   "feed": "News - United States",
+   "nid": "N18"
+  },
+  {
+   "title": "3 Eurozone Bank Stocks Facing A New ECB Rate Test - Yahoo Finance",
+   "summary": "3 Eurozone Bank Stocks Facing A New ECB Rate Test    Yahoo Finance",
+   "source": "Yahoo Finance",
+   "date": "2026-12-17",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLTBJb2FoOGtDbjlMR2x5Y3lsYlMtNVNNeDhBa1V2WWZicmtjYWJZU2hsTmh5bUxHYlJBWkc3UkRuRFlVQ05DaHgwNzRDSFFiOVA3aTBSZVZJWXA3czBpdlpEWjMtNGpac1BraWRSOHB2QjliaEMyME5JZkg1d3Jqa2ViTTB5Q0ExVUdwRVFVSXZaQ0dHdy1ZamF3?oc=5",
+   "feed": "News - euro area and Germany",
+   "nid": "N19"
+  },
+  {
+   "title": "FTSE 100 Rises From Three-Week Lows Ahead of Bank of England Interest Rate Decision - Yahoo Finance UK",
+   "summary": "",
+   "source": "Yahoo Finance UK",
+   "date": "2026-12-17",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12SWlRZ3BhaFdfd09XSFJpWW1iMnRkSVZHZHBzQV91ZGs4RDVuSjRoMlVmVFdxVmltRUZzQlcwaks3MHgyOHpvRjlmSVFTTzZ5Rjl1Q2NlYnJuMXNWUW5SQ2lEWWxFWG1Gak01MWpIbThraGdRbUZ5YWRsUUY0OTg?oc=5",
+   "feed": "News - United Kingdom",
+   "nid": "N20"
+  },
+  {
+   "title": "Swiss Franc gains as safe-haven demand emerges on AI uncertainty, Middle East tensions - FXStreet",
+   "summary": "",
+   "source": "FXStreet",
+   "date": "2026-12-22",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWF9uSEV5N3ZXZUE2QWh0VTYwdGZHQjRGTHR1ZldKYU5OVHBLTlFRZEdwNE1TTzJ6Zlo4cjJ6MTl4WjFPd3l4RDR4WGFoNkRFV285ZEpxSVlKLUFFNktxcTJLc3JRY0dZaHoyazJ0TWlqZXBLcTFqYTB5QWpXa3Bic1BEV1luYkdCSDJxb0dyQmJuelFISzVESUlfYnJtbHBFeUxBT1lmTC15ZjVFTWJMNjJQdHYwdkxvX3V1UmRNeFd",
+   "feed": "News - Switzerland",
+   "nid": "N21"
+  },
+  {
+   "title": "BOJ chief Ueda puts wage talks, consumption tax cut in focus for 2027 - Nikkei Asia",
+   "summary": "",
+   "source": "Nikkei Asia",
+   "date": "2026-12-18",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcjdEVkVSTU1HUE5SOUtzLVo2TmlDYi1UeWN4ZUEzNjYtX1pPSmlUVmNReFZzZy1qYjYzbGRKSHF5cFRONy1UQU13RFNRUWxNaFFmRUcwZHRHaTBEVnFNeFptcEhCQ1hTY2JwQW11YVRwSzJPbWZkaUM2MW0xVnhpb3BGQk93XzUyaHJ3TkVVVEFiWGhlVkMwMzZENjBZcTNMc3Y5SVpXZ3ZJUXlaeHZod2ZxRGQ?oc=5",
+   "feed": "News - Japan",
+   "nid": "N22"
+  },
+  {
+   "title": "Wall Street’s China Stock Bets Go Awry After 20% Market Rout - Bloomberg.com",
+   "summary": "",
+   "source": "Bloomberg.com",
+   "date": "2026-12-20",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaERFY0hHeTdpVWUxczRBYW9CUklnTVJGOF9jYV9qYVE5T0xSZVVmemV1emRQb1pFbUc4RlRlRWEwRmc2ZFc1ZURjeXVwZURCU1ZiZjU5Rl92MHk4ZE9GazN5YWczSzZCeFU5MHdNazdibUdCcHEyaXdkUTFkMzJhUG1PZkNycExXLVR4cXByaktGSmR0N21kdHNvdzY2LXowbUZlUkxsWThGMkhsYUdJ?oc=5",
+   "feed": "News - China",
+   "nid": "N23"
+  },
+  {
+   "title": "Top Stories | RBI sounds cyber alarm, Brent tops $90, Govt pushes nuclear sector reforms - LinkedIn",
+   "summary": "",
+   "source": "LinkedIn",
+   "date": "2026-12-23",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcEVsWk5iSjFzclR4Z09zbHFucWxnVG14aDBiUGs1X0k2LXoxVUVGLTFxNGtCTEh2Ql9zS1BNRlhHeDRGRzgxUGVUOXNyODFFSm9TNFliNmZRSzl4UkdDbzFmbEVsODc5UEZVRHUzUXNFTHU0YVJvTTh3cHk3UV9BNUxNdkljUkdLVEdXSlVjS1lFbjFvNTlMdUdydVNzZw?oc=5",
+   "feed": "News - India",
+   "nid": "N24"
+  },
+  {
+   "title": "Asia semiconductor stocks slide on fresh U.S. curbs targeting chip exports - Yahoo Finance",
+   "summary": "",
+   "source": "Yahoo Finance",
+   "date": "2026-12-22",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTlVzbDlIekdhVm91V1hTaWJabmUxRFFEREEySFhoNE1HNU5DcHpJeWhhTjhMbHU5OFA0UlhWY3ZIc09kODhocVcyU0JMQ3kySlVVa092RExJNXd2VG9sZDlMU2V2ajJ0blVUdFVVaHByanBoRDVwTDBjQm4xU1JmcHMxVjJKWG9iZlpwai1lUVI0UEdwdjRwVERqaGhOREk?oc=5",
+   "feed": "News - Taiwan and Korea",
+   "nid": "N25"
+  },
+  {
+   "title": "Brazilian Real - CME Group",
+   "summary": "Brazilian Real    CME Group",
+   "source": "CME Group",
+   "date": "2026-12-20",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOVI3ZVBaSHRJc2VLWldjVU5pbUtHZ014MEJQYkFQdWFHN29oLUg1Y3ozanYxaUViRGs5YWNYOHJEelJESzhXRE9DTFBUVzFjMEtOT3FrbnRxTlhDWV9FSWZXUkthNk1IZ0FHaTlNNmRqTk1BSGhmYXBxX0N4NElJTw?oc=5",
+   "feed": "News - Brazil and Latin America",
+   "nid": "N26"
+  },
+  {
+   "title": "Australian Dollar: What RBA cuts and Fed hikes in 2027 could mean for the Aussie - FXStreet",
+   "summary": "",
+   "source": "FXStreet",
+   "date": "2026-12-17",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSVBCZlBFYy14Z0FaZE1JM0U1cl9leDNWS1lacmZUOE10X1ZrNWg4NGR5dkR2cDJZSHYtUkZxTmF2WHFzM2VsVzkzcWg4TmUyejg2aUlyUjB5blF4RDdONm94UHpMaENCRWY5Y1lLVFBoSmwyUnBoSDEyNTQ0dnBCQnhabmdpaVMzUTExMkd4NlVnR216Yllxd2xtNWloeDJsMzZjM3dNRlQzSkdEUjRibVhMSXpfZjhHb0xRd0x4c3Z",
+   "feed": "News - Australia and Asia Pacific",
+   "nid": "N27"
+  },
+  {
+   "title": "Emerging markets lose their shine as Fed tests two-year rally - Yahoo Finance",
+   "summary": "",
+   "source": "Yahoo Finance",
+   "date": "2026-12-17",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTVFvNUhJMU9qOVhtcHNiMDFuZGVZcEtzUnN6T1NwZ25seVFBeVZTd0RQVzJzWUprblE1YlpNWnVJanZySGotZjlraV9PdnZWeE9NUGNEWi12aXhSSjdlZklkVDk1aFkzZkdqY0l4OFNaUnRTN080NG92REU4ZzVsdjJMbDBVU2ZzUU8xUWhRRlVFclB5Q1ZxMDdkOFc0TTB2a0NzeWNB?oc=5",
+   "feed": "News - emerging markets",
+   "nid": "N28"
+  },
+  {
+   "title": "PIIE's most read pieces of 2026 - Peterson Institute for International Economics",
+   "summary": "PIIE's most read pieces of 2026    Peterson Institute for International Economics",
+   "source": "Peterson Institute for International Economics",
+   "date": "2026-12-23",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORzlXVEE3MjZZaExWR0JJUW9aSW0tN1ZmeHRWQkk2djdneGhySU5xSjdKTTJBNWc5UzJISzY0WnhJUkRrdDkzbV9hbmRGOThHZS1Ldnk5Y2lTZ3lYRVF0Y3BSNXMwMmRDUXo2MVlfTm1LZE1rWWhsWmNlY1JjbTlkUG5Dd1g?oc=5",
+   "feed": "News - trade and tariffs",
+   "nid": "N29"
+  },
+  {
+   "title": "If markets turn on France: Hard choices for the eurozone - Peterson Institute for International Economics",
+   "summary": "If markets turn on France: Hard choices for the eurozone    Peterson Institute for International Economics",
+   "source": "Peterson Institute for International Economics",
+   "date": "2026-12-22",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVVowYUxVR2xWaEZiNVZkLUdKVmhPRnc1bFhWcVkxbUg0Y2ZYRzZzaXpWRVVVUzE4M2owSG1VZXBBdjhoODRid2M4M3hIVktIdGJFdEJ0bXFnNXJvcXBkaVRjSXdObzBuRllhejhudlQtZmRubVNsMndBQmpzdGRYQVdtQnYtcTFRQmNjRWxva0RpLU9tTnRvd2Jacw?oc=5",
+   "feed": "News - elections and politics",
+   "nid": "N30"
+  },
+  {
+   "title": "Q&A: Three Big Questions Shaping Global Markets in 2027 - CME Group",
+   "summary": "Q&A: Three Big Questions Shaping Global Markets in 2027    CME Group",
+   "source": "CME Group",
+   "date": "2026-12-18",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeC11R0J0bzFGSXdNZHoxckpBUlNoSjI1WmNrR1JiT0k1NTN6WmpRS2hINjFlSWVQWnR3T0l0SEVING9PSnJxWWNTOFpQelVFX0MySXN0MC01RzBKOUt3NF9BQWczVWl4bWNaOThscDNDNkNsQlItRDgzTm9uMElvZzdBVXVPSTI5bHZMWDhSQmkzNDM4bW5nS3E2TXlmdDQ5dk9VSExDV1hlUjI2X1JF?oc=5",
+   "feed": "News - global rates and bonds",
+   "nid": "N31"
+  },
+  {
+   "title": "Large Value Is Back On Top: 3 Breakout Candidates to Watch Now - Investor's Business Daily",
+   "summary": "",
+   "source": "Investor's Business Daily",
+   "date": "2026-12-23",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZjJmVnhjazJxUnpZbTQwMjlZbzh0Mm5SVTdYUWxiaDE1X190ZVZWSGY3TGp0U1BQMmEtT05fZk5yRTMzVnF2bFN1N1ZNMHZjN0xLd0JoZmVkcU5jRS1JRTJrUUtzN1FSZ3dFT1JyZktKWm5JRG5ZS3NacVZCaXptZV9IMkdFckdJaTVDNWVwSGJ3SE0?oc=5",
+   "feed": "News - style rotation",
+   "nid": "N32"
+  },
+  {
+   "title": "Philip R. Lane: The December 2026 monetary policy decision",
+   "summary": "",
+   "source": "ECB press",
+   "date": "2026-12-21",
+   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+   "feed": "ECB press",
+   "nid": "N33"
+  },
+  {
+   "title": "Weekly market wrap - Edward Jones",
+   "summary": "Weekly market wrap    Edward Jones",
+   "source": "Edward Jones",
+   "date": "2026-12-18",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeVcxcmtaeVJRVm9kQ2VyWmVQNG9GNDZzWkJpT01xTUFJbVhYdGF6dG1qZndCb2hFaHhCM0I5NFk2RGxhY1drcWRHVnhyNzc0RWJvTU50S0dnWENrRk1UYVQ4S25xVHBtYzJsU1dabkhWeVBCckxzTHRpS3M2dklsOF84LTJRV1RJLVFRVUdGbHh2SE5CbFVPQVpROGtRa2M?oc=5",
+   "feed": "News - United States",
+   "nid": "N34"
+  },
+  {
+   "title": "Europe's market rally faces a 2027 stress test - Reuters",
+   "summary": "Europe's market rally faces a 2027 stress test    Reuters",
+   "source": "Reuters",
+   "date": "2026-12-22",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSWVSekt2V1FqaDNBVlpSaWh4b08zbThDblpvNEpLQ1UzTl91OEw0SWE5cjhZMjg1cTNyU3dUeDQ1ZTZkcmVwcGtLTThMS1RyUW9kbTNlNTRPaXRJS3I5UEZfdlgtYTA0ZWZyMUl6azN0UHZjbjA5c1dhVERjdFhSblNzZnlRdHAwM1k3b1FGNFVmU2tNV1VFbDdmLVY?oc=5",
+   "feed": "News - euro area and Germany",
+   "nid": "N35"
+  },
+  {
+   "title": "Bank of England leaves interest rates on hold at 4% - The Guardian",
+   "summary": "Bank of England leaves interest rates on hold at 4%    The Guardian",
+   "source": "The Guardian",
+   "date": "2026-12-17",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX2o1VFRqZFdnTzBITjNLY3l0RW9ZTVpZS01DWkNDeEUzQy0yZi13ZDhGd0JKYkNHS095bFFhb25jMnVfSWh1Y29TVFFmWnNMTjBQTXJLUVhRMnZYZlJVSExZSVJaYmZnaURDbERUMWhHTExvaVJ6UW03c3FjbU9ibVVBN2Jhc1V0Q1UwZkJEWGJPOGxWR2YzaDV4cw?oc=5",
+   "feed": "News - United Kingdom",
+   "nid": "N36"
+  },
+  {
+   "title": "As the digital euro takes shape, two MPs want to revive the debate on a digital franc - Le Temps",
+   "summary": "",
+   "source": "Le Temps",
+   "date": "2026-12-18",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaFlSTzNEM3E0N3FVWXpZRDl1czZsU0hiRmViX3dyM2RuQ0IwZjNsb3ZwcGRyUDZDX2RqWE5KOEVMVzB0UWZVTnY5V2MxTXJKMk1PY2tFcEhNbUhwcEpCZWFHa0x3UDhKcm5nU2JmRE1fVU9Bc0ExMHJVTncwT0dwTW5fbUE1ZXhIbkZKMFlnNHVoT0FSb2lYb0lkTkNQZGdqVWRiTWgzOGpsRTNlZ1lmSENSWlBVUHBMZ3k5M0hMQk9",
+   "feed": "News - Switzerland",
+   "nid": "N37"
+  },
+  {
+   "title": "Asia markets diverge: Nikkei falls on BOJ rate-hike signals; Hang Seng jumps on Intel AI chip news - Seeking Alpha",
+   "summary": "",
+   "source": "Seeking Alpha",
+   "date": "2026-12-23",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUThEVGx6amVhWjUtYVNFN0RzQ2J2ejlIaUx6eWNWZnZpSjVzWmMxa2VUdjJkblhWREJDc1pNZjRVQUJiZHFFTzNTclY0SUtmTlFGNVl3Wl9MS1BXb3JmQ3pwUFZtVDNDaEs4MzJqcHNkdHVieUtWR3VEQnFqYjhJX09ET2FxWlhVemJBekdDQkJTZkVsSWpuMnd1MFNVbnVQazFpY2YyVm1BSkN2bm1NUl92NnUzeVMweTNHMEZiOGh",
+   "feed": "News - Japan",
+   "nid": "N38"
+  },
+  {
+   "title": "World Bank raises China’s 2026 GDP growth forecast to 4.5%, keeps 2027–2028 unchanged - Seeking Alpha",
+   "summary": "",
+   "source": "Seeking Alpha",
+   "date": "2026-12-22",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUEpydm8xVk5XWGFsN1p0eno4YklvTE9UQko0Vm1Xb3Y3YnVnU2FieHJ5cmhaYmRIalhVQzhUUXg4aThYaF9iTV9LUUs0WVFZMERybmpwSnQwMFlyWlBCQTVCd2N1Vm55clRvNXVnbDBMNjJaZnM2amtCandnZmNpRXRpQXFLQWUtVzVCaGR2dkZWR2g5WlllN3VFZm5uYkRUYXFOamdmcS1Lakx6SzRHSG4xNkpxSGhIdHc?oc=5",
+   "feed": "News - China",
+   "nid": "N39"
+  },
+  {
+   "title": "RBI bars lenders from linking key officers’ pay to profitability - The Economic Times",
+   "summary": "",
+   "source": "The Economic Times",
+   "date": "2026-12-23",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMXJGcGFyRS1Mc3llSHFaV3RDVlN2LTZjR3I1YWpybmxPWDRfOUdxNzdZTjZybXdpaldjZEVzNlZVSXd4aDVXTkVUMVAzSm1TUl8tZEtEeG81cXpmUmk2T2NCZ1pETmE2dXVCRDlVZEpwRXdYalBOeUJjNmxhNkpMODN5cVpTOEdrOE5ZczR6SXVERzJFcnlRcHBPVEFteXZzTjRYMkxyb21hVGtOU0NoQUYzbm1RUENubTVLUC1vcW1",
+   "feed": "News - India",
+   "nid": "N40"
+  },
+  {
+   "title": "Asian stocks climb as Taiwan, South Korea lead gains; India slips - Investing.com",
+   "summary": "",
+   "source": "Investing.com",
+   "date": "2026-12-21",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZnZ1Q0FDNV9uNy02WjZZZ3lpZktXdzlUUEZjNS1KUTAxc2ZQVFpNOVZDRmZxTUsyT0xYZTQ3amh0X0QycGtrTTlKQmJaVFhKbXNVYlZ3SFdqUWRXZ2UwWklTQ1NTUVpHZU0tM29nT01YZl9YVHNPUVFXekh4cTVvMDBFV0Z2SHprNEVkcVVjY09DYWNZUXpIWEtkY045cmFDTHdvX2E0LTZHT0lVaS1FVDJVRXVGZFR1Wk1NbzJjRjc",
+   "feed": "News - Taiwan and Korea",
+   "nid": "N41"
+  },
+  {
+   "title": "Brazil’s Trabuco to Unveil Team as Markets Seek Fiscal Clues - Bloomberg",
+   "summary": "",
+   "source": "Bloomberg",
+   "date": "2026-12-22",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNHlHVDFfWDlkQ3ptWmUzbWMtS21DWHUxZldBYjc1c0djNHNMY1FLZXRaNERfVGVSMjZRdFRlQld4MW1aSWo2aUZLWjBDZmhPSVY3bk9BMk95SkE3d0RpMVU0YjdvTmhwX2NRVks4N2QzdTVGa1pMWjlxY25MRDhXVUFEYzIwSkFPOF80dzZVXzgzTDB0R2tvaFVMQXJlVlpGcHE3ZFRTSzk1dEFDQXR0TkZ1UQ?oc=5",
+   "feed": "News - Brazil and Latin America",
+   "nid": "N42"
+  },
+  {
+   "title": "Australian Dollar gains ground amid softer US Dollar, RBA minutes loom - FXStreet",
+   "summary": "",
+   "source": "FXStreet",
+   "date": "2026-12-21",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN2lHZ0hzMEV1cW9tdFdKYUtIM3FhLVBONjNnbGJuN1JaaFExTFNGVVlHcVF3Y1B5dURaVVpKVHE2R3hEYXljVm5RRTRNVW9pR2FVcEJIQWpkdXhTSnRSLXhnZTJLOTFWaUo3dUFuRW9xVnctOUhrUDk0dHZ5VHlNNVhIblEtQXBNMUJWOFpzVHJ1aUd0YlREQXRCcEtaY1RHSXpGT3BSN1h1ZFdIWXBPWHZB?oc=5",
+   "feed": "News - Australia and Asia Pacific",
+   "nid": "N43"
+  },
+  {
+   "title": "Nomura Systematic Emerging Markets Equity Fund Q3 2026 Commentary (IPOIX) - Seeking Alpha",
+   "summary": "",
+   "source": "Seeking Alpha",
+   "date": "2026-12-22",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMzNUZlRZNURGQzVFV29TUXZNcUpSeE42WkdfMExqZ1JrcGNMTzdxWXhYOXA3WVZEaUpBS1BnamFEbzY5VWM1d3ZpTlhWNWpUWk9WSUE5Ry1ZTnp4VWtnYWw2TXZDTlRtWmc1dXlDcGwta0xkMDN5M0lfbTdZam1rblprZmhTSmkyWlFjdEZoLTRDYjNFNkRzdk54WlY0STBlQVlIWTRsUGFRNGxuUkp2WkNHT2daek4yWE5fZThtOUV",
+   "feed": "News - emerging markets",
+   "nid": "N44"
+  },
+  {
+   "title": "US-China Relations in the Trump 2.0 Era: A Timeline - China Briefing",
+   "summary": "US-China Relations in the Trump 2.0 Era: A Timeline    China Briefing",
+   "source": "China Briefing",
+   "date": "2026-12-18",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVl9rOHkwQl9VYldidlJVajgtZzY4VE5TQmt6eEQ2czIxaTk5N3Ywd3diVXdCT3dKVmhUNmxMRjJ0UnJKdGE2TUtuNklrdWx4UTVGZG5kY1pvWnNEWUhkdmZ5WkV3R0plREV6aTlGc1JEUHVQeG02VzRsVE82OERteXhsMGNfTEVPMllnN0p3?oc=5",
+   "feed": "News - trade and tariffs",
+   "nid": "N45"
+  },
+  {
+   "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget - The New York Times",
+   "summary": "",
+   "source": "The New York Times",
+   "date": "2026-12-19",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZFFWMkdYMjEzUmhkVlVRcWo3MGhMSEp1enBtNWZMamZFUUlrT1VsNVVlRUxlT1VUZ3pPUGE1N2lzZVRYdkdlWmxOelNIUndicTI0TnNDRVp4Tmd3NjBVVmRwbG5Pc3VfUHhpalRnQjA2TUR2TFg5a3ZTV3p2dXNOWEZJTXlydi04R2c?oc=5",
+   "feed": "News - elections and politics",
+   "nid": "N46"
+  },
+  {
+   "title": "Rising Yields & Wider Spreads Test Bond Investors in 2027 - ETF Database",
+   "summary": "Rising Yields & Wider Spreads Test Bond Investors in 2027    ETF Database",
+   "source": "ETF Database",
+   "date": "2026-12-23",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNzlqSk9tejdDb0QtblFDd1B4S082TDRrREtCZmZ6WGR2Tkc4SU4ybDVfLUZMUTdIbllCYV9YNGVVTzdzN2tXTUVmUHNkN1NTazM5a3FXSi1YVTNiT1JhTVhkZjdqWng3aG1vS1dkWFlWSG1FUmpOSWVHLUh6ZXNYVVVMNkN5bjdiRGRjRHpQZ2laRDFKUy01R0p3?oc=5",
+   "feed": "News - global rates and bonds",
+   "nid": "N47"
+  },
+  {
+   "title": "Franklin Small-Mid Cap Growth Fund Q3 2026 Commentary (FSGAX) - Seeking Alpha",
+   "summary": "",
+   "source": "Seeking Alpha",
+   "date": "2026-12-20",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMDVPUDEzLXV5RXBaR2g2b1VuV0F6MHJhVS1wTy1CSlZqN0YxZU5oNFNhTGFRdnFCS0k0ZEVzNVVyVWlRc2NFbTlmRklHbHhWenVfT3VFWXh2Ujd1eHp2blhwVEpoTThQU2F6eWp5SVhqM3UySFZORzlIVktfaWxELUJYaGRKc2RsX0RxTHE2S21mbmk4S0UtMW1R?oc=5",
+   "feed": "News - style rotation",
+   "nid": "N48"
+  },
+  {
+   "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+   "summary": "",
+   "source": "ECB press",
+   "date": "2026-12-18",
+   "link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+   "feed": "ECB press",
+   "nid": "N49"
+  },
+  {
+   "title": "Stock market forecast 2027: Why the S&P 500 could rise about 25% by year-end - Chase Bank",
+   "summary": "",
+   "source": "Chase Bank",
+   "date": "2026-12-17",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOHFxMVN5eVZ0bDJVbGdiUlBlOTRTYnFoRExzTmZSdDcxUl80NEVXc05WZUpydkxndUJ6RXNocTNKMl9NNnlqWDZoTDJkcEY4S3BrQkEwOThhX1NyTGJqS0hoUW1vTVVVbEFGX0RCaHdFclExTzBCYl9tQnBpRUhONFF1eVhzMTUyZ284U25UZmVXMUVfaDlnRG1zbVd0eUlFT0dhQTlnc01nX3RDa0piWjFlZXpQT0lDV2pabkhkaw?",
+   "feed": "News - United States",
+   "nid": "N50"
+  },
+  {
+   "title": "What’s happening this week in economics? - Deloitte",
+   "summary": "What’s happening this week in economics?    Deloitte",
+   "source": "Deloitte",
+   "date": "2026-12-21",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcV9VYnV0R0RPcWN0d2g1SHJIVlNmaVA1TV9nXzRKdVlFcWtSMjQ1T1B0djE4dDNRanZvSVFGX0ZBNUd6cnZkVnAtenFuMnFzdU9zYzg5cFdkTVRxU1F5YVVXVFhVWGdhd2RsTDBkNS1Xcm9ub1FnMFp5NnB3WVBYa3JJa1FVbG5IT0ZRRHphTUhtNThkenVJS1ZrdWNDdw?oc=5",
+   "feed": "News - euro area and Germany",
+   "nid": "N51"
+  },
+  {
+   "title": "Bank of England holds rates steady at 4%, but hints at February hike - Investing.com",
+   "summary": "",
+   "source": "Investing.com",
+   "date": "2026-12-17",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeFYxRGNsOHdOQW5nNVdXdEd0WWZqdnM4YXRnSDlGQjZ3VUh6cEJRekx6MDZrNFEwdFR0T0xab18xT0tGMmw1eGV0SWVvaDVPX2Y3UkgtWE43VUowT1RwQ1FfcVpEazl4TWg3aXNFdkcyS2Ixc044YVFxdFZTXzdiN0w3cC10dVZkRDRwZXJYU3YwR25VcWFZS0UzYkhFVEFOMjJHVXFqZHpEb083ckUyTWJyU0JzVjQ?oc=5",
+   "feed": "News - United Kingdom",
+   "nid": "N52"
+  },
+  {
+   "title": "Swiss franc remains near 20-month low as Swiss rates hold at zero - www.tmgm.com",
+   "summary": "",
+   "source": "www.tmgm.com",
+   "date": "2026-12-18",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcERpYlRjYmNabGtSVnNQNmxQT2g4VTlrMXRaM3hPNU84ei1FRUsyT2hMRF9RemcxQTRBMnZmLVQ2NWc4anBaUENYcnU4UFl1bWVha2VKcU85NE9Rb3Q1NmJzWDFXRlEzUDJ4SU1JZ1hvZlJuREUyN1lHY2I2RHZUU2NTaFh5YUdOXy12TEpXT0xkc1MxZEh6bjFFLVZhdEd0R1VLd2ZvR1hyb05vNklkSGYtNDktZTAyTF96Y1luUVJ",
+   "feed": "News - Switzerland",
+   "nid": "N53"
+  },
+  {
+   "title": "Japan's central bank raises its benchmark interest rate to around 1.5% - The Globe and Mail",
+   "summary": "",
+   "source": "The Globe and Mail",
+   "date": "2026-12-18",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOT0xGYWgyZWJMazN5RDk1U19aZlI0cmlqUzJzbEJqUldtSTRaZmdQWDkxWWx4QnNvcGdHRUVxNjYtZnlTWWh6VTIzV1piRDdJR0EyNUhFdmp3bWdPZ28tUjB0WExpVmVDNjlzeDZGMl9rMmxfX2NfbUhrelpvSnNpSHNxczllejQtbER2al9nQmRvaHVWeG1kQXNINjFRbm1TQklrcTJ4RndBcDFXcmRXVXEyRF9Ydm5aTzF0dEZ4M2M",
+   "feed": "News - Japan",
+   "nid": "N54"
+  },
+  {
+   "title": "Chinese stocks’ turbulent 2026: AI deflates, defensive plays revive - South China Morning Post",
+   "summary": "",
+   "source": "South China Morning Post",
+   "date": "2026-12-22",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdTEwNE9LSnV2QkdtM1MwU1NYc0ZXWjRtMEpiRkY0SHB3OVdjZ1IzNmhWd25zcEUyRG1lVUJ4RERMNFB6QmJ5QS10NE44U2hTVXYyNjRTUWMwU3ZhMHBybDRIcF9IdmVCTG9KclNUQzhrTFRDaEJPSlRsTHphb2NkTUwwS3BxQ2JpRnBZclZKRHYzSTF1RndUTmRkZE9hRkU3NUowaEljaE9YWHpBelFDQmgzbW1UTEVnZXN6a09idXh",
+   "feed": "News - China",
+   "nid": "N55"
+  },
+  {
+   "title": "India's RBI discusses liquidity strain ahead of heavy bulk deposit maturities, bankers say - marketscreener.com",
+   "summary": "",
+   "source": "marketscreener.com",
+   "date": "2026-12-21",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWnN1aHJfaEhNaTdlbUhfV3puZXc5SHlhemtBZjg5TkZvRExhdEpRLTFXN3hTQWVPeTc5X2pXTnY5S0l2RVdlWVI1dzZzZ194cVNPcWVJSVlGSTVRTGx1ZUFWd19PY2xYNFM5V2FPY2VJVmRfQnVCLWpMQWpUd0l6T1lmTDUxUGFCdWsyM1BFM0JJeVJQUEpBcXZ1ODU1ek02WWVJVkdtV1dxV2xGbFNZei1LQWdibFNXdGQwVmFySDZ",
+   "feed": "News - India",
+   "nid": "N56"
+  },
+  {
+   "title": "Taiwan's central bank raises rates for the first time since 2024 as AI exports run hot - Startup Fortune",
+   "summary": "",
+   "source": "Startup Fortune",
+   "date": "2026-12-17",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaVE0NDZydkJHdi1yT0lPZERNaWs1U3RLU0Ntd0w3bDNqUXN4dVFINTA1TXB6dzEzd2U5TG41R2dPQVR2RW1LY1BXeFFyX2RKMWhnM1JlT3VWczlFWEI4bnVZOUt0VTdrejN5WEFIZkxGU0pVSk1EV05veTFqSUlpMDEwdWtLVmFfZTlQbVRWLTZiWmdHWXF2TUFyRjFzTF8wZGpyaWdNRWNxU1V2a2R3Q2VxOA?oc=5",
+   "feed": "News - Taiwan and Korea",
+   "nid": "N57"
+  },
+  {
+   "title": "Brazil Central Bank Keeps Selic at 13.75% - Briefs Finance",
+   "summary": "Brazil Central Bank Keeps Selic at 13.75%    Briefs Finance",
+   "source": "Briefs Finance",
+   "date": "2026-12-17",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbVdLNExfV1Q3SUZYejNINTVQWk9nVTdxTFBfQXdxYnVBdHgyMWVrcGFacVM2YkhWWHZkclpEc0RWbW0tV21lT0Q3eGMtanFjZ3BPWWtLd1pEMTNmVVc1N0RMR0VBUUVLTm9ZMUtHaGZaT0tlTUNhcEZZQnFHZUx5S2l4RmdURnhYbXF3WWlIM1k?oc=5",
+   "feed": "News - Brazil and Latin America",
+   "nid": "N58"
+  },
+  {
+   "title": "Forget about hacking for a moment. The RBA sold our gold. - The Australian",
+   "summary": "Forget about hacking for a moment. The RBA sold our gold.    The Australian",
+   "source": "The Australian",
+   "date": "2026-12-17",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOUV9Nb2pVTkJxS011cEZSbGNXeHphZVZ0aHlpVHlOcVNMLW1td014YTdsbFhIdmhkaHkwWlJTWV84YXpGTE55NmtZVm4yeHdWLUM3cENmOUR5czAzY3EwWXFUS05PcFFjZzRMVDY3aTNvWHhZaTdsSFI2NVEzY0xMNk5PWjREU2RYYXMyaU9FUXpIcjhMTFNqVl93Nl9ibVJMcmVoamdEdmZZNGhoYmtqd0NDN2VQRDUybXNBZWVoN3Z",
+   "feed": "News - Australia and Asia Pacific",
+   "nid": "N59"
+  },
+  {
+   "title": "Wall Street gains, oil dips after US inflation report - Reuters",
+   "summary": "Wall Street gains, oil dips after US inflation report    Reuters",
+   "source": "Reuters",
+   "date": "2026-12-23",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
+   "feed": "News - emerging markets",
+   "nid": "N60"
+  },
+  {
+   "title": "It’s a tough time to be an American exporter - Marketplace.org",
+   "summary": "It’s a tough time to be an American exporter    Marketplace.org",
+   "source": "Marketplace.org",
+   "date": "2026-12-21",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPS084SE9helJhLUZCU01qN3NINlE3RE02Xy1GNDdueERRcnUxX05uTFVVSHA3c0RmNTNFVEF0SEZhRHd5eXlURzNfT25tNy1fc0VCOHBLclRVLWkxSlBreThmRXpGU1dJUHRjZFVIYjZ5dXBkVmJqM1JMWE5MVHNmWF96Q29rQU5KQ2hwOS13XzJvdw?oc=5",
+   "feed": "News - trade and tariffs",
+   "nid": "N61"
+  },
+  {
+   "title": "Italy government wins budget confidence vote after voter-friendly revisions - Reuters",
+   "summary": "",
+   "source": "Reuters",
+   "date": "2026-12-21",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY3J0MUFqdFU3b1RHaThJQWpfX21nbFV6WnFVc2JMaVNHbnFPUFd3b2VaM19UNVFsVmpIU09pWEMxVjVJTEUtTGdfNFk0SFNNYXZLLWNyUzV0LVdydnZaUDFJZEVHR216Tk5KSE45T3pERThBLTkxbWxoRUhXT01xenhEVHlkWGRtUmhWZlpBNVpyU0V3dEFQSWlGSzhkbHlqOWhMNnhxNEQ5N2xfdWgwNS1ZR1M1OUFr?oc=5",
+   "feed": "News - elections and politics",
+   "nid": "N62"
+  },
+  {
+   "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation - CNBC",
+   "summary": "",
+   "source": "CNBC",
+   "date": "2026-12-22",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa3Rma01kSmFpMjhyc2swTmVYN3VMSDd4UVlzYkFFT0laYXlPbG11NHduU2owbVBxbW1FN29LR0VKbE1qTldjdXg1S2g3ZG8tYUtMdU15WTVjZjhsbk9PdVBvZXcxNXZYeVdra0R3R2pINDJZY1JSckJsckhTekY3NC1n0gGHAUFVX3lxTE1HcmNyYVYyZ2VWdEdpMFlQMmZEcy11N3dXcGlKcTY5RmdmQlRhME1HWWpYbmpsOUFjVVp",
+   "feed": "News - global rates and bonds",
+   "nid": "N63"
+  },
+  {
+   "title": "Value ETF Beats Growth in 2026: What Lies Ahead in 2027? - Yahoo Finance",
+   "summary": "Value ETF Beats Growth in 2026: What Lies Ahead in 2027?    Yahoo Finance",
+   "source": "Yahoo Finance",
+   "date": "2026-12-21",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUlVCcS1USHpqcXZQTFhlWkRNbFo0Mks0Mm53cHM5RmxhcWg0VXlyN0thNWpjZTZMVTVOM1g2em1HWko2dVkxazhTNndFOW9xZ0FDTUxZSWZvdWZ6OXR2Q3N2NGNyV2pTQmpaNTNSRTZwN2hmOXZfWGNLQTkyT1E3ZGo5b0pSVzhfRmk3cnZCa1JlZElwbEFV?oc=5",
+   "feed": "News - style rotation",
+   "nid": "N64"
+  }
+ ],
+ "data": [
+  {
+   "what": "World (FTSE All-World) (VWCE)",
+   "week_pct": 5.37,
+   "return_3m_pct": 0.2,
+   "return_12m_pct": 17.7,
+   "did": "D01"
+  },
+  {
+   "what": "US: S&P 500 (SXR8)",
+   "week_pct": 6.23,
+   "return_3m_pct": 1.6,
+   "return_12m_pct": 18.4,
+   "did": "D02"
+  },
+  {
+   "what": "US: Nasdaq-100 (SXRV)",
+   "week_pct": 6.96,
+   "return_3m_pct": -3.1,
+   "return_12m_pct": 19.9,
+   "did": "D03"
+  },
+  {
+   "what": "Europe: MSCI Europe (EUNK)",
+   "week_pct": 4.5,
+   "return_3m_pct": 3.3,
+   "return_12m_pct": 15.0,
+   "did": "D04"
+  },
+  {
+   "what": "Netherlands: AEX (IAEX)",
+   "week_pct": 4.37,
+   "return_3m_pct": 2.2,
+   "return_12m_pct": 20.3,
+   "did": "D05"
+  },
+  {
+   "what": "Japan: MSCI Japan (IJPA)",
+   "week_pct": 4.87,
+   "return_3m_pct": -1.3,
+   "return_12m_pct": 22.9,
+   "did": "D06"
+  },
+  {
+   "what": "Emerging markets: MSCI EM (EMIM)",
+   "week_pct": 2.39,
+   "return_3m_pct": -9.6,
+   "return_12m_pct": 16.7,
+   "did": "D07"
+  },
+  {
+   "what": "ECB deposit rate",
+   "date": "2026-12-23",
+   "value": 2.75,
+   "value_1m_ago": 2.5,
+   "value_1y_ago": 2.0,
+   "did": "D08"
+  },
+  {
+   "what": "US federal funds rate (effective)",
+   "date": "2026-12-22",
+   "value": 4.14,
+   "value_1m_ago": 3.88,
+   "value_1y_ago": 3.64,
+   "did": "D09"
+  },
+  {
+   "what": "Euro area 10y government yield (AAA)",
+   "date": "2026-12-22",
+   "value": 3.2798,
+   "value_1m_ago": 3.3608,
+   "value_1y_ago": 2.9967,
+   "did": "D10"
+  },
+  {
+   "what": "EUR/USD",
+   "date": "2026-12-23",
+   "value": 1.0678,
+   "value_1m_ago": 1.0939,
+   "value_1y_ago": 1.1786,
+   "did": "D11"
+  },
+  {
+   "what": "Euro area inflation (HICP, y/y)",
+   "date": "2026-11-01",
+   "value": 3.7,
+   "value_1m_ago": 4.0,
+   "value_1y_ago": 2.1,
+   "did": "D12"
+  },
+  {
+   "what": "Share of trackers in an uptrend (breadth, %)",
+   "value": 73.9,
+   "did": "D13"
+  },
+  {
+   "what": "VIX (expected US equity volatility)",
+   "latest": 15.68,
+   "1m_ago": 26.62,
+   "3m_ago": 15.18,
+   "12m_ago": 14.0,
+   "median_12m": 17.48,
+   "did": "D14"
+  },
+  {
+   "what": "US 10-year Treasury yield (%)",
+   "latest": 5.028,
+   "1m_ago": 4.92,
+   "3m_ago": 5.11,
+   "12m_ago": 4.17,
+   "median_12m": 4.54,
+   "did": "D15"
+  },
+  {
+   "what": "Brent crude oil (USD)",
+   "latest": 90.65,
+   "change_1m_pct": 1.4,
+   "change_3m_pct": -15.0,
+   "change_12m_pct": 45.3,
+   "vs_200d_avg_pct": -5.9,
+   "did": "D16"
+  },
+  {
+   "what": "Copper (USD)",
+   "latest": 5.411,
+   "change_1m_pct": -3.8,
+   "change_3m_pct": -19.5,
+   "change_12m_pct": -1.2,
+   "vs_200d_avg_pct": -12.4,
+   "did": "D17"
+  },
+  {
+   "what": "Gold (USD)",
+   "latest": 3618.6,
+   "change_1m_pct": -0.9,
+   "change_3m_pct": -15.8,
+   "change_12m_pct": -19.7,
+   "vs_200d_avg_pct": -15.6,
+   "did": "D18"
+  },
+  {
+   "what": "US dollar vs euro (euros per unit; up = USD stronger)",
+   "latest": 0.9365,
+   "change_1m_pct": 2.4,
+   "change_3m_pct": 6.9,
+   "change_12m_pct": 10.4,
+   "vs_200d_avg_pct": 6.7,
+   "did": "D19"
+  },
+  {
+   "what": "Japanese yen vs euro (euros per unit; up = JPY stronger)",
+   "latest": 0.0058,
+   "change_1m_pct": 0.7,
+   "change_3m_pct": 4.3,
+   "change_12m_pct": 6.5,
+   "vs_200d_avg_pct": 5.1,
+   "did": "D20"
+  },
+  {
+   "what": "British pound vs euro (euros per unit; up = GBP stronger)",
+   "latest": 1.1952,
+   "change_1m_pct": 0.0,
+   "change_3m_pct": 2.7,
+   "change_12m_pct": 4.3,
+   "vs_200d_avg_pct": 2.1,
+   "did": "D21"
+  },
+  {
+   "what": "Swiss franc vs euro (euros per unit; up = CHF stronger)",
+   "latest": 1.0812,
+   "change_1m_pct": -0.7,
+   "change_3m_pct": 1.5,
+   "change_12m_pct": 0.4,
+   "vs_200d_avg_pct": 0.1,
+   "did": "D22"
+  },
+  {
+   "what": "Chinese renminbi vs euro (euros per unit; up = CNY stronger)",
+   "latest": 0.1397,
+   "change_1m_pct": 1.9,
+   "change_3m_pct": 6.9,
+   "change_12m_pct": 15.7,
+   "vs_200d_avg_pct": 7.5,
+   "did": "D23"
+  },
+  {
+   "what": "Indian rupee vs euro (euros per unit; up = INR stronger)",
+   "latest": 0.0101,
+   "change_1m_pct": 2.5,
+   "change_3m_pct": 10.2,
+   "change_12m_pct": 6.5,
+   "vs_200d_avg_pct": 8.8,
+   "did": "D24"
+  },
+  {
+   "what": "Korean won vs euro (euros per unit; up = KRW stronger)",
+   "latest": 0.0007,
+   "change_1m_pct": 3.2,
+   "change_3m_pct": 9.0,
+   "change_12m_pct": 22.1,
+   "vs_200d_avg_pct": 13.2,
+   "did": "D25"
+  },
+  {
+   "what": "Brazilian real vs euro (euros per unit; up = BRL stronger)",
+   "latest": 0.1657,
+   "change_1m_pct": 8.7,
+   "change_3m_pct": -3.0,
+   "change_12m_pct": 9.1,
+   "vs_200d_avg_pct": -1.6,
+   "did": "D26"
+  },
+  {
+   "what": "Australian dollar vs euro (euros per unit; up = AUD stronger)",
+   "latest": 0.6084,
+   "change_1m_pct": 0.6,
+   "change_3m_pct": -1.8,
+   "change_12m_pct": 7.1,
+   "vs_200d_avg_pct": -0.7,
+   "did": "D27"
+  }
+ ],
+ "instruments": [
+  {
+   "id": "SXR8",
+   "name": "iShares Core S&P 500 UCITS ETF Acc",
+   "index": "S&P 500",
+   "tag": "us",
+   "ref": "VWCE",
+   "held": false,
+   "rank": 7,
+   "return_3m_pct": 1.6,
+   "return_12m_pct": 18.9,
+   "vs_200d_pct": 6.2
+  },
+  {
+   "id": "SXRV",
+   "name": "iShares Nasdaq 100 UCITS ETF Acc",
+   "index": "Nasdaq-100",
+   "tag": "us",
+   "ref": "VWCE",
+   "held": false,
+   "rank": 15,
+   "return_3m_pct": -3.1,
+   "return_12m_pct": 19.9,
+   "vs_200d_pct": 4.3
+  },
+  {
+   "id": "ZPRR",
+   "name": "SPDR Russell 2000 US Small Cap UCITS ETF",
+   "index": "Russell 2000",
+   "tag": "us",
+   "ref": "VWCE",
+   "held": false,
+   "rank": 16,
+   "return_3m_pct": 0.1,
+   "return_12m_pct": 16.9,
+   "vs_200d_pct": 1.4
+  },
+  {
+   "id": "XDEW",
+   "name": "Xtrackers S&P 500 Equal Weight UCITS ETF 1C",
+   "index": "S&P 500 Equal Weight",
+   "tag": "us",
+   "ref": "VWCE",
+   "held": true,
+   "rank": 2,
+   "return_3m_pct": 8.5,
+   "return_12m_pct": 24.3,
+   "vs_200d_pct": 9.6
+  },
+  {
+   "id": "EUNK",
+   "name": "iShares Core MSCI Europe UCITS ETF Acc",
+   "index": "MSCI Europe",
+   "tag": "europe",
+   "ref": "VWCE",
+   "held": false,
+   "rank": 11,
+   "return_3m_pct": 3.3,
+   "return_12m_pct": 15.2,
+   "vs_200d_pct": 4.7
+  },
+  {
+   "id": "SXRT",
+   "name": "iShares Core EURO STOXX 50 UCITS ETF Acc",
+   "index": "EURO STOXX 50",
+   "tag": "europe",
+   "ref": "VWCE",
+   "held": false,
+   "rank": 18,
+   "return_3m_pct": -0.5,
+   "return_12m_pct": 11.1,
+   "vs_200d_pct": 2.3
+  },
+  {
+   "id": "EXS1",
+   "name": "iShares Core DAX UCITS ETF (DE)",
+   "index": "DAX",
+   "tag": "germany",
+   "ref": "VWCE",
+   "held": false,
+   "rank": 12,
+   "return_3m_pct": 3.4,
+   "return_12m_pct": 7.8,
+   "vs_200d_pct": 4.7
+  },
+  {
+   "id": "IAEX",
+   "name": "iShares AEX UCITS ETF",
+   "index": "AEX",
+   "tag": "netherlands",
+   "ref": "VWCE",
+   "held": false,
+   "rank": 4,
+   "return_3m_pct": 2.2,
+   "return_12m_pct": 20.3,
+   "vs_200d_pct": 5.0
+  },
+  {
+   "id": "XSMI",
+   "name": "Xtrackers Switzerland UCITS ETF 1D",
+   "index": "SMI",
+   "tag": "switzerland",
+   "ref": "VWCE",
+   "held": true,
+   "rank": 8,
+   "return_3m_pct": 10.1,
+   "return_12m_pct": 15.7,
+   "vs_200d_pct": 7.1
+  },
+  {
+   "id": "XDUK",
+   "name": "Xtrackers FTSE 100 UCITS ETF 1C",
+   "index": "FTSE 100",
+   "tag": "uk",
+   "ref": "VWCE",
+   "held": true,
+   "rank": 3,
+   "return_3m_pct": 5.1,
+   "return_12m_pct": 18.8,
+   "vs_200d_pct": 6.1
+  },
+  {
+   "id": "IJPA",
+   "name": "iShares Core MSCI Japan IMI UCITS ETF Acc",
+   "index": "MSCI Japan IMI",
+   "tag": "japan",
+   "ref": "VWCE",
+   "held": false,
+   "rank": 10,
+   "return_3m_pct": -1.3,
+   "return_12m_pct": 22.9,
+   "vs_200d_pct": 4.3
+  },
+  {
+   "id": "SXR1",
+   "name": "iShares Core MSCI Pacific ex Japan UCITS ETF",
+   "index": "MSCI Pacific ex Japan",
+   "tag": "pacific_ex_japan",
+   "ref": "VWCE",
+   "held": false,
+   "rank": 14,
+   "return_3m_pct": 0.3,
+   "return_12m_pct": 15.6,
+   "vs_200d_pct": 1.6
+  },
+  {
+   "id": "EMIM",
+   "name": "iShares Core MSCI EM IMI UCITS ETF Acc",
+   "index": "MSCI EM IMI",
+   "tag": "emerging",
+   "ref": "VWCE",
+   "held": false,
+   "rank": 20,
+   "return_3m_pct": -9.6,
+   "return_12m_pct": 16.7,
+   "vs_200d_pct": -3.5
+  },
+  {
+   "id": "ICGA",
+   "name": "iShares MSCI China UCITS ETF Acc",
+   "index": "MSCI China",
+   "tag": "china",
+   "ref": "VWCE",
+   "held": false,
+   "rank": 21,
+   "return_3m_pct": -4.8,
+   "return_12m_pct": -13.6,
+   "vs_200d_pct": -4.5
+  },
+  {
+   "id": "QDV5",
+   "name": "iShares MSCI India UCITS ETF Acc",
+   "index": "MSCI India",
+   "tag": "india",
+   "ref": "VWCE",
+   "held": true,
+   "rank": 6,
+   "return_3m_pct": 15.8,
+   "return_12m_pct": 3.8,
+   "vs_200d_pct": 13.6
+  },
+  {
+   "id": "DBX5",
+   "name": "Xtrackers MSCI Taiwan UCITS ETF 1C",
+   "index": "MSCI Taiwan",
+   "tag": "taiwan",
+   "ref": "VWCE",
+   "held": false,
+   "rank": 19,
+   "return_3m_pct": -19.3,
+   "return_12m_pct": 46.5,
+   "vs_200d_pct": -10.1
+  },
+  {
+   "id": "DBX8",
+   "name": "Xtrackers MSCI Korea UCITS ETF 1C",
+   "index": "MSCI Korea",
+   "tag": "korea",
+   "ref": "VWCE",
+   "held": false,
+   "rank": 17,
+   "return_3m_pct": -14.6,
+   "return_12m_pct": 73.4,
+   "vs_200d_pct": -8.7
+  },
+  {
+   "id": "IQQB",
+   "name": "iShares MSCI Brazil UCITS ETF (Dist)",
+   "index": "MSCI Brazil",
+   "tag": "brazil",
+   "ref": "VWCE",
+   "held": false,
+   "rank": 23,
+   "return_3m_pct": -12.7,
+   "return_12m_pct": 5.8,
+   "vs_200d_pct": -8.5
+  },
+  {
+   "id": "IS3Q",
+   "name": "iShares Edge MSCI World Quality Factor UCITS ETF",
+   "index": "MSCI World Quality",
+   "tag": "quality",
+   "ref": "VWCE",
+   "held": false,
+   "rank": 5,
+   "return_3m_pct": 3.2,
+   "return_12m_pct": 19.4,
+   "vs_200d_pct": 6.3
+  },
+  {
+   "id": "IS3S",
+   "name": "iShares Edge MSCI World Value Factor UCITS ETF",
+   "index": "MSCI World Value",
+   "tag": "value",
+   "ref": "VWCE",
+   "held": false,
+   "rank": 13,
+   "return_3m_pct": -2.6,
+   "return_12m_pct": 38.4,
+   "vs_200d_pct": 5.5
+  },
+  {
+   "id": "IS3R",
+   "name": "iShares Edge MSCI World Momentum Factor UCITS ETF",
+   "index": "MSCI World Momentum",
+   "tag": "momentum",
+   "ref": "VWCE",
+   "held": false,
+   "rank": 22,
+   "return_3m_pct": -9.4,
+   "return_12m_pct": 14.0,
+   "vs_200d_pct": -2.6
+  },
+  {
+   "id": "IQQ0",
+   "name": "iShares Edge MSCI World Minimum Volatility UCITS ETF",
+   "index": "MSCI World Minimum Volatility",
+   "tag": "min_vol",
+   "ref": "VWCE",
+   "held": true,
+   "rank": 1,
+   "return_3m_pct": 11.7,
+   "return_12m_pct": 20.0,
+   "vs_200d_pct": 11.9
+  },
+  {
+   "id": "IUSN",
+   "name": "iShares MSCI World Small Cap UCITS ETF Acc",
+   "index": "MSCI World Small Cap",
+   "tag": "world_small_cap",
+   "ref": "VWCE",
+   "held": false,
+   "rank": 9,
+   "return_3m_pct": 2.6,
+   "return_12m_pct": 19.8,
+   "vs_200d_pct": 4.4
+  }
+ ],
+ "held": [
+  "XDEW",
+  "XSMI",
+  "XDUK",
+  "QDV5",
+  "IQQ0"
+ ],
+ "open_theses": []
+}

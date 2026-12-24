@@ -1,0 +1,36 @@
+{
+ "source": {
+  "en": "ai:claude-sonnet:attempt1",
+  "nl": "ai:claude-sonnet:attempt1"
+ },
+ "problems": {
+  "en": [],
+  "nl": []
+ },
+ "en": {
+  "headline": "The portfolio gained this week but trails its benchmark since the start.",
+  "what_happened": "The portfolio gained 4.15% this week, behind the benchmark's 5.37%. Since the start on 9 December it is up 1.17% against 1.9% for the benchmark, a gap of 0.74 percentage points.",
+  "why": "Since the start, iShares MSCI India (QDV5) cost 0.23 points, returning -0.56% from an 8.0% starting weight. Xtrackers FTSE 100 (XDUK) cost 0.22 points, returning -0.91% from 8.0%. This week India weighed most, at 0.56 points.",
+  "what_we_do": "The rules made no trades and deferred none. World shares are trending up, and market breadth of 73.9% is above the 40% threshold. In this setting the rules hold five smaller satellite funds alongside the core Vanguard FTSE All-World (VWCE).",
+  "trades": [],
+  "markets": "This week world shares rose 5.37%, the S&P 500 6.23%, Europe 4.5%, the Netherlands 4.37%, Japan 4.87% and emerging markets 2.39%. The ECB deposit rate is 2.75%, against 2.5% a month earlier. Euro area inflation, dated November 2026, was 3.7%, and EUR/USD is 1.0678.",
+  "watch": [
+   "Xtrackers Switzerland (XSMI), a holding, ranks 8 with a score of 61.",
+   "iShares AEX (IAEX), not held, scores 71; the replacement margin is 25 points.",
+   "iShares MSCI India (QDV5) fell 1.36% this week; it ranks 6 and its trend is up."
+  ]
+ },
+ "nl": {
+  "headline": "Deze week steeg de portefeuille 4,15%, minder dan de benchmark met 5,37%.",
+  "what_happened": "Deze week won de portefeuille 4,15%, tegenover 5,37% voor de benchmark (100% VWCE, FTSE All-World). Sinds de start is dat 1,17% tegenover 1,9%, een verschil van 0,74 procentpunt in het nadeel van de portefeuille.",
+  "why": "Sinds de start kostten iShares MSCI India (QDV5) 0,23 en Xtrackers FTSE 100 (XDUK) 0,22 procentpunt. Hun eigen rendement was -0,56% en -0,91%, elk bij 8,0% startgewicht. Deze week woog India het zwaarst, met 0,56 procentpunt, gevolgd door ongebruikt geld met 0,18.",
+  "what_we_do": "Deze week zijn er geen transacties en geen uitgestelde wijzigingen. De regels staan in de offensieve stand: wereldaandelen hebben een stijgende trend en de marktbreedte is 73,9%, boven de drempel van 40%. Daarbij horen 5 aanvullende posities naast de kernpositie.",
+  "trades": [],
+  "markets": "Deze week stegen wereldaandelen 5,37%, de S&P 500 6,23%, Europa 4,5%, de AEX 4,37%, Japan 4,87% en opkomende markten 2,39%. De ECB-depositorente staat op 2,75% en de effectieve Amerikaanse federal funds-rente op 4,14%. De inflatie in de eurozone was in november 3,7%.",
+  "watch": [
+   "Xtrackers Switzerland (XSMI) staat op rang 8, de laagste rang van de aangehouden fondsen.",
+   "iShares AEX (IAEX) staat op rang 4 zonder positie; voor vervanging geldt een marge van 25 punten.",
+   "De marktbreedte van 73,9% en de trend van wereldaandelen bepalen of de offensieve stand blijft."
+  ]
+ }
+}

@@ -1,0 +1,4 @@
+date,event,id,instrument,direction,horizon,probability,detail
+2026-12-23,new,T001,SXR8,up,3m,0.555,The S&P 500 beats world equities thanks to a strong dollar
+2026-12-23,rejected,T002,IS3S,up,3m,0.505,"red team: The move looks largely priced: value returned 38.4% over twelve months against 17.7% for the world index (D01), and the tracker then lost 2.6% over three months while the world index gained 0.2%. So v"
+2026-12-23,active,T001,SXR8,up,3m,0.555,

@@ -1,0 +1,460 @@
+{
+ "next_id": 3,
+ "theses": [
+  {
+   "id": "T001",
+   "created": "2026-12-23",
+   "status": "active",
+   "instrument": "SXR8",
+   "name": "iShares Core S&P 500 UCITS ETF Acc",
+   "ref": "VWCE",
+   "direction": "up",
+   "horizon": "3m",
+   "probability": 0.555,
+   "probability_analyst": 0.57,
+   "probability_redteam": 0.54,
+   "title_en": "The S&P 500 beats world equities thanks to a strong dollar",
+   "title_nl": "De S&P 500 verslaat de wereldindex dankzij een sterke dollar",
+   "driver_type": "currency",
+   "trigger": "The effective fed funds rate rose to 4.14 from 3.88 in a month (D09), while new US chip export controls hit Asian shares (N09, N25).",
+   "evidence": [
+    "D09",
+    "D08",
+    "D11",
+    "D19",
+    "D07",
+    "N09",
+    "N25",
+    "N02"
+   ],
+   "chain": [
+    {
+     "step": "The Fed tightens from a higher level than the ECB",
+     "mechanism": "Short-term rates of 4.14 in the US against 2.75 in the euro area make dollar cash more attractive and support the dollar against the euro.",
+     "precedent": "In 2022 faster Fed tightening went together with a strong dollar against the euro."
+    },
+    {
+     "step": "A firm dollar raises US returns in euro",
+     "mechanism": "The S&P 500 is fully exposed to US shares, while the world index also holds other currencies that benefit less from a dollar rise.",
+     "precedent": "In 2022 the dollar cushioned US equity losses for euro investors."
+    },
+    {
+     "step": "Chip curbs weigh more on emerging Asia",
+     "mechanism": "The world index holds Taiwan, Korea and China, which the S&P 500 does not. Weakness there drags on the world index relative to the US.",
+     "precedent": "In 2018 the US-China trade conflict hurt emerging markets more than US shares."
+    }
+   ],
+   "priced_in": "Partly priced: the dollar is up 6.9% against the euro in three months (D19) and the S&P 500 beat the world index by 1.6% against 0.2% over that period (D02, D01). The chip export news is only days old.",
+   "falsified_if": [
+    "EUR/USD rises back above 1.0939",
+    "Emerging markets beat the S&P 500 in euro for several weeks in a row",
+    "The chip export curbs are withdrawn or substantially weakened"
+   ],
+   "counter_analyst": "US yields around 5.028 press on richly valued US growth shares, and China could retaliate against American chip companies. The dollar is already stretched above its 200-day average.",
+   "counter": "The S&P 500 makes up a very large part of the world index, so there is little room to differ: over three months it returned 1.6% against 0.2% (D02, D01), and over twelve months 18.4% against 17.7%. That small lead came while the dollar gained 6.9% against the euro (D19), so even a strong currency tailwind bought little. The dollar is already 6.7% above its 200-day average, and the ECB is tightening too, with its deposit rate at 2.75 from 2.5 a month ago (D08), so the rate gap is not simply widening. Last week the S&P 500 already rose 6.23% against 5.37% for the world index (D02, D01), which prices in part of the relief. A US 10-year yield of 5.028 (D15) presses on highly valued US shares, and Trump himself is reported as saying the chip bill would likely cause a trade war and drive stock prices down (N13), which would also hit US chip companies. Emerging markets have already lost 9.6% in three months (D07), so a rebound there would work against the thesis.",
+   "verdict": "keep",
+   "model": "opus",
+   "note": null,
+   "trend_agreed_at_entry": true,
+   "history": [
+    [
+     "2026-12-23",
+     0.555
+    ]
+   ],
+   "sources": [
+    {
+     "title": "US growth outlook brightens but risks are mounting - Deloitte",
+     "summary": "US growth outlook brightens but risks are mounting    Deloitte",
+     "source": "Deloitte",
+     "date": "2026-12-18",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPenRYbVVidzhLTkVVbXN2VHd4VjY3ZGlZWjBFa0NCQ2xPcEhneHlWZVhud3p2cUVMcWNsdkEzLTlpcmVxREZBbDBkOGFEa0wySEx4YkdoMkdzT3N6NXRnQ19waFNqM3BCdkE1bmczY1pHNVNxQkxoRnpkMk15cERnSklGLTc0ZlZvMzFxeEEtalR1UWF3R0VWNjZCWXFqMUk0VERZWHdpaHplWTdFdmlldQ?oc=5",
+     "feed": "News - United States",
+     "nid": "N02"
+    },
+    {
+     "title": "Asian shares mostly fall after US approves chip exports controls on China - Bozeman Daily Chronicle",
+     "summary": "",
+     "source": "Bozeman Daily Chronicle",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNbGRXNzAyNXl4S01KdktCazBYcVJlY21zRHJ5T1hOeVVoOGdEbzhUWWNfa3hQQTd5SWpOLTBEY0tYcTh2ZS1pNGFZQWpjbUVvWC0tcWtKNlp2a2JTa3hza2poYTlVMFFOX3hsTWw5blVBZGpscmpScTVOM0lQQ2dHNFJ1NDhpZVczUXpKcVp1ZTV3ODMyTlkxVUxHVm5WR0JyNXhpd3M4R2NDZnNYeWdlV0ZLTHYzMHRNb3ZEWV95VTk",
+     "feed": "News - Taiwan and Korea",
+     "nid": "N09"
+    },
+    {
+     "title": "Asia semiconductor stocks slide on fresh U.S. curbs targeting chip exports - Yahoo Finance",
+     "summary": "",
+     "source": "Yahoo Finance",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTlVzbDlIekdhVm91V1hTaWJabmUxRFFEREEySFhoNE1HNU5DcHpJeWhhTjhMbHU5OFA0UlhWY3ZIc09kODhocVcyU0JMQ3kySlVVa092RExJNXd2VG9sZDlMU2V2ajJ0blVUdFVVaHByanBoRDVwTDBjQm4xU1JmcHMxVjJKWG9iZlpwai1lUVI0UEdwdjRwVERqaGhOREk?oc=5",
+     "feed": "News - Taiwan and Korea",
+     "nid": "N25"
+    },
+    {
+     "what": "Emerging markets: MSCI EM (EMIM)",
+     "week_pct": 2.39,
+     "return_3m_pct": -9.6,
+     "return_12m_pct": 16.7,
+     "did": "D07"
+    },
+    {
+     "what": "ECB deposit rate",
+     "date": "2026-12-23",
+     "value": 2.75,
+     "value_1m_ago": 2.5,
+     "value_1y_ago": 2.0,
+     "did": "D08"
+    },
+    {
+     "what": "US federal funds rate (effective)",
+     "date": "2026-12-22",
+     "value": 4.14,
+     "value_1m_ago": 3.88,
+     "value_1y_ago": 3.64,
+     "did": "D09"
+    },
+    {
+     "what": "EUR/USD",
+     "date": "2026-12-23",
+     "value": 1.0678,
+     "value_1m_ago": 1.0939,
+     "value_1y_ago": 1.1786,
+     "did": "D11"
+    },
+    {
+     "what": "US dollar vs euro (euros per unit; up = USD stronger)",
+     "latest": 0.9365,
+     "change_1m_pct": 2.4,
+     "change_3m_pct": 6.9,
+     "change_12m_pct": 10.4,
+     "vs_200d_avg_pct": 6.7,
+     "did": "D19"
+    }
+   ]
+  },
+  {
+   "id": "T002",
+   "created": "2026-12-23",
+   "status": "rejected",
+   "instrument": "IS3S",
+   "name": "iShares Edge MSCI World Value Factor UCITS ETF",
+   "ref": "VWCE",
+   "direction": "up",
+   "horizon": "3m",
+   "probability": 0.505,
+   "probability_analyst": 0.55,
+   "probability_redteam": 0.46,
+   "title_en": "High interest rates help global value shares beat world equities",
+   "title_nl": "Hoge rentes helpen waardeaandelen de wereldindex te verslaan",
+   "driver_type": "style",
+   "trigger": "Large value is reported back on top (N32) while the US 10-year yield has risen to 5.028 from 4.92 a month ago (D15).",
+   "evidence": [
+    "N32",
+    "N64",
+    "D15",
+    "D08",
+    "D09",
+    "N52",
+    "N54"
+   ],
+   "chain": [
+    {
+     "step": "Policy rates and long yields stay high",
+     "mechanism": "The Fed, ECB and Bank of Japan have raised rates and the Bank of England hints at a hike, which leaves little room for a quick fall in yields.",
+     "precedent": "In 2022 broad central bank tightening pushed yields up worldwide."
+    },
+    {
+     "step": "Higher yields weigh on distant profits",
+     "mechanism": "Growth shares depend more on profits far in the future, which are worth less at a higher discount rate. Value shares earn more of their profits now.",
+     "precedent": "In 2022 value held up much better than growth as yields rose."
+    },
+    {
+     "step": "Value sectors gain relative to the world index",
+     "mechanism": "Banks can earn more on lending when rates are higher, and the value index holds more of such companies than the broad world index.",
+     "precedent": "European and Japanese banks benefited when negative or very low rates ended."
+    }
+   ],
+   "priced_in": "The longer trend is well known: value is up 38.4% over twelve months against 17.7% for the world index (D01). Over three months it lost 2.6%, so recent enthusiasm has cooled.",
+   "falsified_if": [
+    "The US 10-year yield falls below its 12-month median of 4.54",
+    "The Nasdaq-100 keeps leading the world index as it did last week",
+    "Growth data weaken so much that banks and cyclical shares lag"
+   ],
+   "counter_analyst": "The latest rebound was led by the Nasdaq-100, not by value. The value index may also hold cheap chip and Japanese shares, which are exposed to export curbs and further Japanese rate hikes.",
+   "counter": "The move looks largely priced: value returned 38.4% over twelve months against 17.7% for the world index (D01), and the tracker then lost 2.6% over three months while the world index gained 0.2%. So value lagged in the very period in which the Fed and the ECB raised rates (D09, D08), which undermines the claimed mechanism. The US 10-year yield is in fact below its level of three months ago, at 5.028 against 5.11 (D15), and the euro area 10-year yield fell over the past month (D10), so long yields are not clearly rising. Last week's rebound was led by the Nasdaq-100 with 6.96% (D03), and the VIX fell to 15.68 from 26.62 (D14), a setting that tends to favour growth. The currency leg is weak as well: a world value index usually holds less in the US and more in Japan than the world index, so it gains less from a strong dollar (D19). Copper is down 19.5% in three months (D17), a poor sign for cyclical value shares. The supporting news consists of headlines about value's past success (N32, N64), which often come late in a move.",
+   "verdict": "drop",
+   "model": "opus",
+   "note": null,
+   "trend_agreed_at_entry": true,
+   "history": [
+    [
+     "2026-12-23",
+     0.505
+    ]
+   ],
+   "sources": [
+    {
+     "title": "Large Value Is Back On Top: 3 Breakout Candidates to Watch Now - Investor's Business Daily",
+     "summary": "",
+     "source": "Investor's Business Daily",
+     "date": "2026-12-23",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZjJmVnhjazJxUnpZbTQwMjlZbzh0Mm5SVTdYUWxiaDE1X190ZVZWSGY3TGp0U1BQMmEtT05fZk5yRTMzVnF2bFN1N1ZNMHZjN0xLd0JoZmVkcU5jRS1JRTJrUUtzN1FSZ3dFT1JyZktKWm5JRG5ZS3NacVZCaXptZV9IMkdFckdJaTVDNWVwSGJ3SE0?oc=5",
+     "feed": "News - style rotation",
+     "nid": "N32"
+    },
+    {
+     "title": "Bank of England holds rates steady at 4%, but hints at February hike - Investing.com",
+     "summary": "",
+     "source": "Investing.com",
+     "date": "2026-12-17",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeFYxRGNsOHdOQW5nNVdXdEd0WWZqdnM4YXRnSDlGQjZ3VUh6cEJRekx6MDZrNFEwdFR0T0xab18xT0tGMmw1eGV0SWVvaDVPX2Y3UkgtWE43VUowT1RwQ1FfcVpEazl4TWg3aXNFdkcyS2Ixc044YVFxdFZTXzdiN0w3cC10dVZkRDRwZXJYU3YwR25VcWFZS0UzYkhFVEFOMjJHVXFqZHpEb083ckUyTWJyU0JzVjQ?oc=5",
+     "feed": "News - United Kingdom",
+     "nid": "N52"
+    },
+    {
+     "title": "Japan's central bank raises its benchmark interest rate to around 1.5% - The Globe and Mail",
+     "summary": "",
+     "source": "The Globe and Mail",
+     "date": "2026-12-18",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOT0xGYWgyZWJMazN5RDk1U19aZlI0cmlqUzJzbEJqUldtSTRaZmdQWDkxWWx4QnNvcGdHRUVxNjYtZnlTWWh6VTIzV1piRDdJR0EyNUhFdmp3bWdPZ28tUjB0WExpVmVDNjlzeDZGMl9rMmxfX2NfbUhrelpvSnNpSHNxczllejQtbER2al9nQmRvaHVWeG1kQXNINjFRbm1TQklrcTJ4RndBcDFXcmRXVXEyRF9Ydm5aTzF0dEZ4M2M",
+     "feed": "News - Japan",
+     "nid": "N54"
+    },
+    {
+     "title": "Value ETF Beats Growth in 2026: What Lies Ahead in 2027? - Yahoo Finance",
+     "summary": "Value ETF Beats Growth in 2026: What Lies Ahead in 2027?    Yahoo Finance",
+     "source": "Yahoo Finance",
+     "date": "2026-12-21",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUlVCcS1USHpqcXZQTFhlWkRNbFo0Mks0Mm53cHM5RmxhcWg0VXlyN0thNWpjZTZMVTVOM1g2em1HWko2dVkxazhTNndFOW9xZ0FDTUxZSWZvdWZ6OXR2Q3N2NGNyV2pTQmpaNTNSRTZwN2hmOXZfWGNLQTkyT1E3ZGo5b0pSVzhfRmk3cnZCa1JlZElwbEFV?oc=5",
+     "feed": "News - style rotation",
+     "nid": "N64"
+    },
+    {
+     "what": "ECB deposit rate",
+     "date": "2026-12-23",
+     "value": 2.75,
+     "value_1m_ago": 2.5,
+     "value_1y_ago": 2.0,
+     "did": "D08"
+    },
+    {
+     "what": "US federal funds rate (effective)",
+     "date": "2026-12-22",
+     "value": 4.14,
+     "value_1m_ago": 3.88,
+     "value_1y_ago": 3.64,
+     "did": "D09"
+    },
+    {
+     "what": "US 10-year Treasury yield (%)",
+     "latest": 5.028,
+     "1m_ago": 4.92,
+     "3m_ago": 5.11,
+     "12m_ago": 4.17,
+     "median_12m": 4.54,
+     "did": "D15"
+    }
+   ]
+  }
+ ],
+ "view": {
+  "date": "2026-12-23",
+  "worldview": [
+   {
+    "type": "monetary",
+    "now": "The effective fed funds rate rose to 4.14 from 3.88 a month ago (D09) and the ECB deposit rate to 2.75 from 2.5 (D08). Japan raised its rate to around 1.5% (N54), Taiwan hiked for the first time since 2024 (N57) and the Bank of England held at 4% while hinting at a February hike (N52). The US 10-year yield stands at 5.028 (D15), against 3.2798 for the euro area (D10).",
+    "priced": "Much of the tightening is visible in yields: the US 10-year is well above its 12-month median of 4.54 but below its level of three months ago (5.11). Headlines already discuss Fed hikes in 2027 (N27).",
+    "breaks_if": "US inflation cools enough for markets to drop further Fed hikes, or the ECB turns clearly more hawkish than the Fed.",
+    "evidence": [
+     "D08",
+     "D09",
+     "D10",
+     "D15",
+     "N27",
+     "N52",
+     "N54",
+     "N57"
+    ],
+    "title_en": "Central banks are tightening again, with the Fed in front",
+    "title_nl": "Centrale banken verkrappen weer, met de Fed voorop"
+   },
+   {
+    "type": "geopolitics",
+    "now": "Asian shares mostly fell after the US approved chip export controls on China (N09) and Asian semiconductor stocks slid (N25). Trump says the bill will likely cause a trade war and push stock prices down (N13).",
+    "priced": "Partly priced: Taiwan has lost 19.3% and Korea 14.6% in euro over three months, yet both remain far ahead over twelve months. Sentiment is jumpy, with the Hang Seng rising on Intel AI chip news (N38).",
+    "breaks_if": "The curbs are watered down, delayed or offset by exemptions, or chip demand proves strong enough to outweigh them.",
+    "evidence": [
+     "N09",
+     "N13",
+     "N25",
+     "N38"
+    ],
+    "title_en": "New US chip export curbs put Asian technology under pressure",
+    "title_nl": "Nieuwe Amerikaanse chipbeperkingen zetten Aziatische technologie onder druk"
+   },
+   {
+    "type": "currency",
+    "now": "EUR/USD fell to 1.0678 from 1.0939 a month ago (D11). The dollar gained 6.9% against the euro in three months and 10.4% in twelve (D19). The yen, rupee and won also rose against the euro over three months (D20, D24, D25), so the euro itself is weak.",
+    "priced": "The dollar already trades 6.7% above its 200-day average (D19), so a good part of the rate gap is in the price and a pause is possible.",
+    "breaks_if": "EUR/USD climbs back above 1.0939, for example because the ECB keeps hiking against inflation of 3.7% (D12).",
+    "evidence": [
+     "D11",
+     "D12",
+     "D19",
+     "D20",
+     "D24",
+     "D25"
+    ],
+    "title_en": "The strong dollar lifts US returns for euro investors",
+    "title_nl": "De sterke dollar stuwt Amerikaanse rendementen voor eurobeleggers"
+   },
+   {
+    "type": "risk_sentiment",
+    "now": "The VIX dropped to 15.68 from 26.62 a month ago (D14) and world equity gained 5.37% in a week (D01), led by the Nasdaq-100 and the S&P 500 (D03, D02). Emerging markets lagged with 2.39% (D07).",
+    "priced": "Calm is largely priced: the VIX is below its 12-month median of 17.48 (D14). Defensive markets that led over three months may lag if the calm lasts.",
+    "breaks_if": "Volatility jumps again on trade conflict, AI doubts or Middle East tension (N21).",
+    "evidence": [
+     "D01",
+     "D02",
+     "D03",
+     "D07",
+     "D14",
+     "N21"
+    ],
+    "title_en": "Fear has faded fast after a sharp rebound",
+    "title_nl": "De angst is snel weggeëbd na een scherp herstel"
+   },
+   {
+    "type": "style",
+    "now": "Value beat growth in 2026 (N64) and large value is reported back on top (N32), while the US 10-year yield sits at 5.028 (D15). World momentum is down 9.4% in three months.",
+    "priced": "World value is up 38.4% over twelve months, so the trend is well known. It has lost 2.6% over three months, which removed some of the enthusiasm.",
+    "breaks_if": "Bond yields fall clearly or large US growth stocks resume sustained leadership.",
+    "evidence": [
+     "N32",
+     "N64",
+     "D15"
+    ],
+    "title_en": "High bond yields keep the value style in favour",
+    "title_nl": "Hoge obligatierentes houden waardeaandelen in trek"
+   }
+  ],
+  "regime": {
+   "key": "risk_on_dollar_strong",
+   "label_en": "Risk on, strong dollar",
+   "label_nl": "Risicobereid, sterke dollar",
+   "favoured": [
+    "us",
+    "momentum",
+    "quality",
+    "japan",
+    "india"
+   ],
+   "inputs": {
+    "world_equity_trend": "up",
+    "breadth_pct": 73.9,
+    "dollar_known": true
+   }
+  },
+  "sources": {
+   "N09": {
+    "title": "Asian shares mostly fall after US approves chip exports controls on China - Bozeman Daily Chronicle",
+    "summary": "",
+    "source": "Bozeman Daily Chronicle",
+    "date": "2026-12-22",
+    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNbGRXNzAyNXl4S01KdktCazBYcVJlY21zRHJ5T1hOeVVoOGdEbzhUWWNfa3hQQTd5SWpOLTBEY0tYcTh2ZS1pNGFZQWpjbUVvWC0tcWtKNlp2a2JTa3hza2poYTlVMFFOX3hsTWw5blVBZGpscmpScTVOM0lQQ2dHNFJ1NDhpZVczUXpKcVp1ZTV3ODMyTlkxVUxHVm5WR0JyNXhpd3M4R2NDZnNYeWdlV0ZLTHYzMHRNb3ZEWV95VTk",
+    "feed": "News - Taiwan and Korea",
+    "nid": "N09"
+   },
+   "N13": {
+    "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down - WSJ",
+    "summary": "",
+    "source": "WSJ",
+    "date": "2026-12-23",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5",
+    "feed": "News - trade and tariffs",
+    "nid": "N13"
+   },
+   "N21": {
+    "title": "Swiss Franc gains as safe-haven demand emerges on AI uncertainty, Middle East tensions - FXStreet",
+    "summary": "",
+    "source": "FXStreet",
+    "date": "2026-12-22",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWF9uSEV5N3ZXZUE2QWh0VTYwdGZHQjRGTHR1ZldKYU5OVHBLTlFRZEdwNE1TTzJ6Zlo4cjJ6MTl4WjFPd3l4RDR4WGFoNkRFV285ZEpxSVlKLUFFNktxcTJLc3JRY0dZaHoyazJ0TWlqZXBLcTFqYTB5QWpXa3Bic1BEV1luYkdCSDJxb0dyQmJuelFISzVESUlfYnJtbHBFeUxBT1lmTC15ZjVFTWJMNjJQdHYwdkxvX3V1UmRNeFd",
+    "feed": "News - Switzerland",
+    "nid": "N21"
+   },
+   "N25": {
+    "title": "Asia semiconductor stocks slide on fresh U.S. curbs targeting chip exports - Yahoo Finance",
+    "summary": "",
+    "source": "Yahoo Finance",
+    "date": "2026-12-22",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTlVzbDlIekdhVm91V1hTaWJabmUxRFFEREEySFhoNE1HNU5DcHpJeWhhTjhMbHU5OFA0UlhWY3ZIc09kODhocVcyU0JMQ3kySlVVa092RExJNXd2VG9sZDlMU2V2ajJ0blVUdFVVaHByanBoRDVwTDBjQm4xU1JmcHMxVjJKWG9iZlpwai1lUVI0UEdwdjRwVERqaGhOREk?oc=5",
+    "feed": "News - Taiwan and Korea",
+    "nid": "N25"
+   },
+   "N27": {
+    "title": "Australian Dollar: What RBA cuts and Fed hikes in 2027 could mean for the Aussie - FXStreet",
+    "summary": "",
+    "source": "FXStreet",
+    "date": "2026-12-17",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSVBCZlBFYy14Z0FaZE1JM0U1cl9leDNWS1lacmZUOE10X1ZrNWg4NGR5dkR2cDJZSHYtUkZxTmF2WHFzM2VsVzkzcWg4TmUyejg2aUlyUjB5blF4RDdONm94UHpMaENCRWY5Y1lLVFBoSmwyUnBoSDEyNTQ0dnBCQnhabmdpaVMzUTExMkd4NlVnR216Yllxd2xtNWloeDJsMzZjM3dNRlQzSkdEUjRibVhMSXpfZjhHb0xRd0x4c3Z",
+    "feed": "News - Australia and Asia Pacific",
+    "nid": "N27"
+   },
+   "N32": {
+    "title": "Large Value Is Back On Top: 3 Breakout Candidates to Watch Now - Investor's Business Daily",
+    "summary": "",
+    "source": "Investor's Business Daily",
+    "date": "2026-12-23",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZjJmVnhjazJxUnpZbTQwMjlZbzh0Mm5SVTdYUWxiaDE1X190ZVZWSGY3TGp0U1BQMmEtT05fZk5yRTMzVnF2bFN1N1ZNMHZjN0xLd0JoZmVkcU5jRS1JRTJrUUtzN1FSZ3dFT1JyZktKWm5JRG5ZS3NacVZCaXptZV9IMkdFckdJaTVDNWVwSGJ3SE0?oc=5",
+    "feed": "News - style rotation",
+    "nid": "N32"
+   },
+   "N38": {
+    "title": "Asia markets diverge: Nikkei falls on BOJ rate-hike signals; Hang Seng jumps on Intel AI chip news - Seeking Alpha",
+    "summary": "",
+    "source": "Seeking Alpha",
+    "date": "2026-12-23",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUThEVGx6amVhWjUtYVNFN0RzQ2J2ejlIaUx6eWNWZnZpSjVzWmMxa2VUdjJkblhWREJDc1pNZjRVQUJiZHFFTzNTclY0SUtmTlFGNVl3Wl9MS1BXb3JmQ3pwUFZtVDNDaEs4MzJqcHNkdHVieUtWR3VEQnFqYjhJX09ET2FxWlhVemJBekdDQkJTZkVsSWpuMnd1MFNVbnVQazFpY2YyVm1BSkN2bm1NUl92NnUzeVMweTNHMEZiOGh",
+    "feed": "News - Japan",
+    "nid": "N38"
+   },
+   "N52": {
+    "title": "Bank of England holds rates steady at 4%, but hints at February hike - Investing.com",
+    "summary": "",
+    "source": "Investing.com",
+    "date": "2026-12-17",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeFYxRGNsOHdOQW5nNVdXdEd0WWZqdnM4YXRnSDlGQjZ3VUh6cEJRekx6MDZrNFEwdFR0T0xab18xT0tGMmw1eGV0SWVvaDVPX2Y3UkgtWE43VUowT1RwQ1FfcVpEazl4TWg3aXNFdkcyS2Ixc044YVFxdFZTXzdiN0w3cC10dVZkRDRwZXJYU3YwR25VcWFZS0UzYkhFVEFOMjJHVXFqZHpEb083ckUyTWJyU0JzVjQ?oc=5",
+    "feed": "News - United Kingdom",
+    "nid": "N52"
+   },
+   "N54": {
+    "title": "Japan's central bank raises its benchmark interest rate to around 1.5% - The Globe and Mail",
+    "summary": "",
+    "source": "The Globe and Mail",
+    "date": "2026-12-18",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOT0xGYWgyZWJMazN5RDk1U19aZlI0cmlqUzJzbEJqUldtSTRaZmdQWDkxWWx4QnNvcGdHRUVxNjYtZnlTWWh6VTIzV1piRDdJR0EyNUhFdmp3bWdPZ28tUjB0WExpVmVDNjlzeDZGMl9rMmxfX2NfbUhrelpvSnNpSHNxczllejQtbER2al9nQmRvaHVWeG1kQXNINjFRbm1TQklrcTJ4RndBcDFXcmRXVXEyRF9Ydm5aTzF0dEZ4M2M",
+    "feed": "News - Japan",
+    "nid": "N54"
+   },
+   "N57": {
+    "title": "Taiwan's central bank raises rates for the first time since 2024 as AI exports run hot - Startup Fortune",
+    "summary": "",
+    "source": "Startup Fortune",
+    "date": "2026-12-17",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaVE0NDZydkJHdi1yT0lPZERNaWs1U3RLU0Ntd0w3bDNqUXN4dVFINTA1TXB6dzEzd2U5TG41R2dPQVR2RW1LY1BXeFFyX2RKMWhnM1JlT3VWczlFWEI4bnVZOUt0VTdrejN5WEFIZkxGU0pVSk1EV05veTFqSUlpMDEwdWtLVmFfZTlQbVRWLTZiWmdHWXF2TUFyRjFzTF8wZGpyaWdNRWNxU1V2a2R3Q2VxOA?oc=5",
+    "feed": "News - Taiwan and Korea",
+    "nid": "N57"
+   },
+   "N64": {
+    "title": "Value ETF Beats Growth in 2026: What Lies Ahead in 2027? - Yahoo Finance",
+    "summary": "Value ETF Beats Growth in 2026: What Lies Ahead in 2027?    Yahoo Finance",
+    "source": "Yahoo Finance",
+    "date": "2026-12-21",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUlVCcS1USHpqcXZQTFhlWkRNbFo0Mks0Mm53cHM5RmxhcWg0VXlyN0thNWpjZTZMVTVOM1g2em1HWko2dVkxazhTNndFOW9xZ0FDTUxZSWZvdWZ6OXR2Q3N2NGNyV2pTQmpaNTNSRTZwN2hmOXZfWGNLQTkyT1E3ZGo5b0pSVzhfRmk3cnZCa1JlZElwbEFV?oc=5",
+    "feed": "News - style rotation",
+    "nid": "N64"
+   }
+  }
+ }
+}
