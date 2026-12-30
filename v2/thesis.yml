@@ -131,3 +131,18 @@ feeds:
   - {name: News - elections and politics, query: "election government budget markets"}
   - {name: News - global rates and bonds, query: "bond yields central banks global"}
   - {name: News - style rotation, query: "value growth small caps rotation stocks"}
+
+# Stories of the week (v2/stories.py, the same file in all four reports). Information only; written by Sonnet after the
+# probabilities above are fixed, never read back by the radar. Owner 2026-12-30: three stories, differentiated per report.
+stories:
+  max_stories: 3
+  reader: >-
+    The reader is a euro investor in index funds who chooses between the world index and regions, countries and styles.
+  angle: >-
+    Index stories are about relative performance: why one region, country or style could beat the world index (VWCE), not
+    whether shares in general go up. Tell them through relative growth, earnings, what an index is made of (Taiwan is
+    mostly chips, the FTSE 100 energy, banks and miners, Switzerland healthcare and food, India domestic growth), the
+    currency effect for a euro investor, policy rates per region, and country politics or reforms. Say how much of the
+    portfolio already sits in that region or style ("portfolio" field) and, where it matters, how concentrated the index is.
+  terms: >-
+    Name indices and regions in words (S&P 500, FTSE 100, MSCI India, equal-weighted S&P 500) next to the fund code.

@@ -100,6 +100,8 @@ def full_theses(facts: dict) -> dict:
     from v2 import thesis as TH
     ids = [r["id"] for r in facts["scan_top10"]] or ["SXR8", "EUNK", "IJPA"]
     facts["theses"] = TH.fullest(TH.config(), ids, facts["report_date"])
+    from v2 import stories as S  # stories of the week at their longest, three of them
+    facts["stories"] = S.fullest(S.config())
     return facts
 
 
@@ -155,8 +157,15 @@ def size_budget() -> None:
     check(len(flows) <= 5, f"≤ 5 workflows ({len(flows)})")
 
 
+
+def stories_rules() -> None:
+    """Stories of the week (v2/stories.py): status by code, no invented numbers or sources, no anchoring of the radar."""
+    from v2 import stories as S
+    for ok, what in S.acceptance_checks():
+        check(ok, "stories: " + what)
+
 def main() -> None:
-    for step in (history_reconciles, fresh_state, rules_hold, radar, report_renders, size_budget):
+    for step in (history_reconciles, fresh_state, rules_hold, radar, report_renders, size_budget, stories_rules):
         try:
             step()
         except Exception as exc:  # a crashing check is a failing check
