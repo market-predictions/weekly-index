@@ -13,16 +13,16 @@
     "horizon": "3m",
     "direction": "up",
     "nl": {
-     "title": "Sterke dollar kan S&P 500 helpen",
-     "text": "De Amerikaanse beleidsrente steeg naar 4,14; die van de ECB staat op 2,75. Dat kan de dollar steunen en zo de S&P 500 (SXR8) in euro helpen. Nieuwe chipbeperkingen raken Aziatische aandelen [N09][N25], die wel in de wereldindex zitten maar niet in de S&P 500. Kans dat de S&P 500 VWCE over drie maanden verslaat: 55,5%. Niet in portefeuille; rang 7.",
-     "counter": "De S&P 500 weegt zeer zwaar in de wereldindex, dus het verschil kan klein blijven.",
-     "wrong_if": "EUR/USD stijgt weer boven 1,0939, of opkomende markten verslaan wekenlang de S&P 500."
+     "title": "S&P 500 kan profiteren van sterke dollar",
+     "text": "De Amerikaanse beleidsrente is 4,14%, die van de ECB 2,75%. Dat kan de dollar steunen en Amerikaanse rendementen in euro's verhogen. Nieuwe chipbeperkingen raakten Aziatische aandelen [N09][N25]. De wereldindex (VWCE) bevat Aziatische chiplanden, de S&P 500 (SXR8) niet. Over drie maanden won de S&P 500 1,6%, de wereldindex 0,2%. De portefeuille heeft SXR8 niet.",
+     "counter": "Ondanks 6,9% dollarwinst in drie maanden bleef de voorsprong klein; Amerika weegt al zwaar mee.",
+     "wrong_if": "EUR/USD stijgt weer boven 1,0939, of opkomende markten verslaan de S&P 500 wekenlang."
     },
     "en": {
-     "title": "Strong dollar could help the S&P 500",
-     "text": "The US policy rate rose to 4.14; the ECB's stands at 2.75. That could support the dollar and so lift the S&P 500 (SXR8) in euro. New chip curbs are hitting Asian shares [N09][N25], which sit in the world index but not in the S&P 500. Probability that the S&P 500 beats VWCE over three months: 55.5%. Not held; ranked 7.",
-     "counter": "The S&P 500 is a very large part of the world index, so the gap may stay small.",
-     "wrong_if": "EUR/USD climbs back above 1.0939, or emerging markets beat the S&P 500 for several weeks."
+     "title": "Strong dollar could lift the S&P 500",
+     "text": "The US policy rate is 4.14%, the ECB's 2.75%. That could support the dollar and raise US returns in euros. New chip curbs hit Asian shares [N09][N25]. The world index (VWCE) holds Asian chip countries; the S&P 500 (SXR8) does not. Over three months the S&P 500 gained 1.6%, the world index 0.2%. The portfolio does not hold SXR8.",
+     "counter": "Despite a 6.9% dollar gain in three months, the lead stayed small; America already dominates.",
+     "wrong_if": "EUR/USD climbs back above 1.0939, or emerging markets beat the S&P 500 for weeks."
     }
    },
    {
@@ -35,16 +35,16 @@
     "horizon": null,
     "direction": null,
     "nl": {
-     "title": "Centrale banken verkrappen weer, Fed voorop",
-     "text": "De Amerikaanse beleidsrente ging in een maand van 3,88 naar 4,14, die van de ECB van 2,5 naar 2,75. Japan verhoogde naar ongeveer 1,5% [N54], Taiwan verhoogde ook [N57], de Bank of England hield 4% aan [N52]. Het renteverschil met Europa zou de dollar kunnen steunen, gunstig voor Amerikaanse aandelen in euro. Hoge obligatierentes kunnen juist dure aandelen drukken.",
-     "counter": "Veel verkrapping lijkt al verwerkt; de Amerikaanse tienjaarsrente staat lager dan drie maanden geleden.",
-     "wrong_if": "De Amerikaanse inflatie koelt flink af, of de ECB wordt duidelijk strenger dan de Fed."
+     "title": "Renteverhogingen: de Fed loopt voorop",
+     "text": "De Amerikaanse beleidsrente ging in een maand van 3,88% naar 4,14%, die van de ECB van 2,5% naar 2,75%. Japan [N54] en Taiwan [N57] verhoogden ook. De Bank of England hintte op februari [N52]. Een hogere Amerikaanse rente kan de dollar steunen, gunstig voor eurobeleggers met dollarbezit. Een hoge tienjaarsrente (VS: 5,028%) kan duur gewaardeerde aandelen juist drukken.",
+     "counter": "Veel kan al ingeprijsd zijn: de Amerikaanse tienjaarsrente ligt ruim boven haar jaarmediaan van 4,54%.",
+     "wrong_if": "De Amerikaanse inflatie koelt genoeg af, of de ECB wordt duidelijk strenger dan de Fed."
     },
     "en": {
-     "title": "Central banks tighten again, Fed in front",
-     "text": "The US policy rate went from 3.88 to 4.14 in a month, the ECB's from 2.5 to 2.75. Japan raised to around 1.5% [N54], Taiwan hiked too [N57], and the Bank of England held at 4% [N52]. The rate gap with Europe could support the dollar, which would help US shares in euro. High bond yields could instead weigh on expensive shares.",
-     "counter": "Much tightening seems priced in; the US 10-year yield is below its level three months ago.",
-     "wrong_if": "US inflation cools markedly, or the ECB turns clearly more hawkish than the Fed."
+     "title": "Rate hikes return, with the Fed ahead",
+     "text": "The US policy rate rose from 3.88% to 4.14% in a month, the ECB's from 2.5% to 2.75%. Japan [N54] and Taiwan [N57] also raised rates. The Bank of England hinted at February [N52]. Higher US rates could support the dollar, helping euro investors who own dollar assets. A high ten-year yield (US: 5.028%) could instead weigh on highly valued shares.",
+     "counter": "Much may be priced in: the US ten-year yield sits well above its 4.54% yearly median.",
+     "wrong_if": "US inflation cools enough, or the ECB turns clearly tougher than the Fed."
     }
    },
    {
@@ -57,16 +57,16 @@
     "horizon": null,
     "direction": null,
     "nl": {
-     "title": "Amerikaanse chipbeperkingen drukken op Aziatische technologie",
-     "text": "De VS keurden beperkingen op chipexport naar China goed; Aziatische aandelen daalden [N09][N25]. Trump zegt dat de wet waarschijnlijk een handelsoorlog en koersdalingen veroorzaakt [N13]. Taiwan verloor in drie maanden 19,3% in euro, Korea 14,6%, al liggen beide over twaalf maanden nog ver voor. Als de beperkingen blijven, kunnen deze chipmarkten verder achterblijven. Ook Amerikaanse chipbedrijven lopen risico.",
-     "counter": "Chipvraag kan zwaarder wegen; de Hang Seng steeg al op AI-chipnieuws van Intel [N38].",
-     "wrong_if": "De beperkingen worden afgezwakt, uitgesteld of deels tenietgedaan door uitzonderingen."
+     "title": "Chipbeperkingen zetten Aziatische technologie onder druk",
+     "text": "De VS keurden beperkingen op chipexport naar China goed. Aziatische aandelen daalden overwegend [N09], vooral chipaandelen stonden onder druk [N25]. Trump noemt een handelsoorlog waarschijnlijk [N13]. Taiwan, vooral chips, verloor in drie maanden 19,3% in euro's, Korea 14,6%. Als de handelsruzie oploopt, kunnen zulke chipmarkten verder achterblijven. Markten die minder van chips afhangen, zouden relatief kunnen winnen.",
+     "counter": "Taiwan en Korea liggen over twaalf maanden nog ver voor, en de klap is deels ingeprijsd.",
+     "wrong_if": "De beperkingen worden afgezwakt, uitgesteld of verzacht met vrijstellingen, of de chipvraag overtreft de schade."
     },
     "en": {
-     "title": "US chip curbs pressure Asian technology",
-     "text": "The US approved curbs on chip exports to China, and Asian shares fell [N09][N25]. Trump says the bill will likely cause a trade war and push share prices down [N13]. Taiwan lost 19.3% in euro over three months, Korea 14.6%, though both remain far ahead over twelve months. If the curbs stay, these chip markets could lag further. US chip companies are also at risk.",
-     "counter": "Chip demand could outweigh the curbs; the Hang Seng already jumped on Intel AI chip news [N38].",
-     "wrong_if": "The curbs are watered down, delayed or largely offset by exemptions."
+     "title": "Chip curbs put Asian technology under pressure",
+     "text": "The US approved curbs on chip exports to China. Asian shares mostly fell [N09], and chip stocks slid [N25]. Trump says a trade war is likely [N13]. Taiwan, mostly chips, lost 19.3% in euros over three months, Korea 14.6%. If the trade fight grows, such chip markets could lag further. Markets that depend less on chips could gain in relative terms.",
+     "counter": "Taiwan and Korea remain far ahead over twelve months, and the blow is partly priced.",
+     "wrong_if": "The curbs are weakened, delayed or softened by exemptions, or chip demand outweighs the damage."
     }
    }
   ],
