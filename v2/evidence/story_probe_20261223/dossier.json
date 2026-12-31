@@ -1,0 +1,66 @@
+{
+ "stories": {
+  "T001": {
+   "opened": "2026-12-23",
+   "kind": "thesis",
+   "last_told": "2026-12-23",
+   "last_status": "new",
+   "last_text_en": "The US policy rate is 4.14%, the ECB's 2.75%. That could support the dollar and raise US returns in euros. New chip curbs hit Asian shares [N09][N25]. The world index (VWCE) holds Asian chip countries; the S&P 500 (SXR8) does not. Over three months the S&P 500 gained 1.6%, the world index 0.2%. The portfolio does not hold SXR8.",
+   "last_text_nl": "De Amerikaanse beleidsrente is 4,14%, die van de ECB 2,75%. Dat kan de dollar steunen en Amerikaanse rendementen in euro's verhogen. Nieuwe chipbeperkingen raakten Aziatische aandelen [N09][N25]. De wereldindex (VWCE) bevat Aziatische chiplanden, de S&P 500 (SXR8) niet. Over drie maanden won de S&P 500 1,6%, de wereldindex 0,2%. De portefeuille heeft SXR8 niet.",
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "status": "new"
+    }
+   ],
+   "card": {
+    "id": "T001",
+    "instrument": "SXR8",
+    "name": "iShares Core S&P 500 UCITS ETF Acc",
+    "direction": "up",
+    "horizon": "3m",
+    "probability": 0.555,
+    "title_en": "The S&P 500 beats world equities thanks to a strong dollar",
+    "title_nl": "De S&P 500 verslaat de wereldindex dankzij een sterke dollar",
+    "created": "2026-12-23"
+   },
+   "last": {
+    "date": "2026-12-23",
+    "stage": "active",
+    "rank": 7,
+    "trend_up": true,
+    "recheck": 0.555
+   }
+  },
+  "driver:monetary": {
+   "opened": "2026-12-23",
+   "kind": "driver",
+   "last_told": "2026-12-23",
+   "last_status": "driver",
+   "last_text_en": "The US policy rate rose from 3.88% to 4.14% in a month, the ECB's from 2.5% to 2.75%. Japan [N54] and Taiwan [N57] also raised rates. The Bank of England hinted at February [N52]. Higher US rates could support the dollar, helping euro investors who own dollar assets. A high ten-year yield (US: 5.028%) could instead weigh on highly valued shares.",
+   "last_text_nl": "De Amerikaanse beleidsrente ging in een maand van 3,88% naar 4,14%, die van de ECB van 2,5% naar 2,75%. Japan [N54] en Taiwan [N57] verhoogden ook. De Bank of England hintte op februari [N52]. Een hogere Amerikaanse rente kan de dollar steunen, gunstig voor eurobeleggers met dollarbezit. Een hoge tienjaarsrente (VS: 5,028%) kan duur gewaardeerde aandelen juist drukken.",
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "status": "driver"
+    }
+   ],
+   "title_en": "Central banks are tightening again, with the Fed in front"
+  },
+  "driver:geopolitics": {
+   "opened": "2026-12-23",
+   "kind": "driver",
+   "last_told": "2026-12-23",
+   "last_status": "driver",
+   "last_text_en": "The US approved curbs on chip exports to China. Asian shares mostly fell [N09], and chip stocks slid [N25]. Trump says a trade war is likely [N13]. Taiwan, mostly chips, lost 19.3% in euros over three months, Korea 14.6%. If the trade fight grows, such chip markets could lag further. Markets that depend less on chips could gain in relative terms.",
+   "last_text_nl": "De VS keurden beperkingen op chipexport naar China goed. Aziatische aandelen daalden overwegend [N09], vooral chipaandelen stonden onder druk [N25]. Trump noemt een handelsoorlog waarschijnlijk [N13]. Taiwan, vooral chips, verloor in drie maanden 19,3% in euro's, Korea 14,6%. Als de handelsruzie oploopt, kunnen zulke chipmarkten verder achterblijven. Markten die minder van chips afhangen, zouden relatief kunnen winnen.",
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "status": "driver"
+    }
+   ],
+   "title_en": "New US chip export curbs put Asian technology under pressure"
+  }
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "2026-12-23": {
+  "available": true,
+  "quiet": [],
+  "stories": [
+   {
+    "key": "T001",
+    "status": "new",
+    "rejected": false,
+    "instrument": "SXR8",
+    "held": false,
+    "probability": 0.555,
+    "horizon": "3m",
+    "direction": "up",
+    "nl": {
+     "title": "S&P 500 kan profiteren van sterke dollar",
+     "text": "De Amerikaanse beleidsrente is 4,14%, die van de ECB 2,75%. Dat kan de dollar steunen en Amerikaanse rendementen in euro's verhogen. Nieuwe chipbeperkingen raakten Aziatische aandelen [N09][N25]. De wereldindex (VWCE) bevat Aziatische chiplanden, de S&P 500 (SXR8) niet. Over drie maanden won de S&P 500 1,6%, de wereldindex 0,2%. De portefeuille heeft SXR8 niet.",
+     "counter": "Ondanks 6,9% dollarwinst in drie maanden bleef de voorsprong klein; Amerika weegt al zwaar mee.",
+     "wrong_if": "EUR/USD stijgt weer boven 1,0939, of opkomende markten verslaan de S&P 500 wekenlang."
+    },
+    "en": {
+     "title": "Strong dollar could lift the S&P 500",
+     "text": "The US policy rate is 4.14%, the ECB's 2.75%. That could support the dollar and raise US returns in euros. New chip curbs hit Asian shares [N09][N25]. The world index (VWCE) holds Asian chip countries; the S&P 500 (SXR8) does not. Over three months the S&P 500 gained 1.6%, the world index 0.2%. The portfolio does not hold SXR8.",
+     "counter": "Despite a 6.9% dollar gain in three months, the lead stayed small; America already dominates.",
+     "wrong_if": "EUR/USD climbs back above 1.0939, or emerging markets beat the S&P 500 for weeks."
+    }
+   },
+   {
+    "key": "driver:monetary",
+    "status": "driver",
+    "rejected": false,
+    "instrument": null,
+    "held": false,
+    "probability": null,
+    "horizon": null,
+    "direction": null,
+    "nl": {
+     "title": "Renteverhogingen: de Fed loopt voorop",
+     "text": "De Amerikaanse beleidsrente ging in een maand van 3,88% naar 4,14%, die van de ECB van 2,5% naar 2,75%. Japan [N54] en Taiwan [N57] verhoogden ook. De Bank of England hintte op februari [N52]. Een hogere Amerikaanse rente kan de dollar steunen, gunstig voor eurobeleggers met dollarbezit. Een hoge tienjaarsrente (VS: 5,028%) kan duur gewaardeerde aandelen juist drukken.",
+     "counter": "Veel kan al ingeprijsd zijn: de Amerikaanse tienjaarsrente ligt ruim boven haar jaarmediaan van 4,54%.",
+     "wrong_if": "De Amerikaanse inflatie koelt genoeg af, of de ECB wordt duidelijk strenger dan de Fed."
+    },
+    "en": {
+     "title": "Rate hikes return, with the Fed ahead",
+     "text": "The US policy rate rose from 3.88% to 4.14% in a month, the ECB's from 2.5% to 2.75%. Japan [N54] and Taiwan [N57] also raised rates. The Bank of England hinted at February [N52]. Higher US rates could support the dollar, helping euro investors who own dollar assets. A high ten-year yield (US: 5.028%) could instead weigh on highly valued shares.",
+     "counter": "Much may be priced in: the US ten-year yield sits well above its 4.54% yearly median.",
+     "wrong_if": "US inflation cools enough, or the ECB turns clearly tougher than the Fed."
+    }
+   },
+   {
+    "key": "driver:geopolitics",
+    "status": "driver",
+    "rejected": false,
+    "instrument": null,
+    "held": false,
+    "probability": null,
+    "horizon": null,
+    "direction": null,
+    "nl": {
+     "title": "Chipbeperkingen zetten Aziatische technologie onder druk",
+     "text": "De VS keurden beperkingen op chipexport naar China goed. Aziatische aandelen daalden overwegend [N09], vooral chipaandelen stonden onder druk [N25]. Trump noemt een handelsoorlog waarschijnlijk [N13]. Taiwan, vooral chips, verloor in drie maanden 19,3% in euro's, Korea 14,6%. Als de handelsruzie oploopt, kunnen zulke chipmarkten verder achterblijven. Markten die minder van chips afhangen, zouden relatief kunnen winnen.",
+     "counter": "Taiwan en Korea liggen over twaalf maanden nog ver voor, en de klap is deels ingeprijsd.",
+     "wrong_if": "De beperkingen worden afgezwakt, uitgesteld of verzacht met vrijstellingen, of de chipvraag overtreft de schade."
+    },
+    "en": {
+     "title": "Chip curbs put Asian technology under pressure",
+     "text": "The US approved curbs on chip exports to China. Asian shares mostly fell [N09], and chip stocks slid [N25]. Trump says a trade war is likely [N13]. Taiwan, mostly chips, lost 19.3% in euros over three months, Korea 14.6%. If the trade fight grows, such chip markets could lag further. Markets that depend less on chips could gain in relative terms.",
+     "counter": "Taiwan and Korea remain far ahead over twelve months, and the blow is partly priced.",
+     "wrong_if": "The curbs are weakened, delayed or softened by exemptions, or chip demand outweighs the damage."
+    }
+   }
+  ],
+  "problems": [],
+  "source": "ai:claude-sonnet:attempt1"
+ }
+}
