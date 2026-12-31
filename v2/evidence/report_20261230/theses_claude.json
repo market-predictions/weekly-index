@@ -1,0 +1,256 @@
+{
+ "analyst": {
+  "worldview": [
+   {
+    "type": "monetary",
+    "title_en": "Central banks are tightening again and borrowing costs keep rising",
+    "title_nl": "Centrale banken verkrappen weer en lenen wordt wereldwijd duurder",
+    "now": "The effective federal funds rate rose to 4.14 from 3.88 a month ago (D09) and the ECB deposit rate to 2.75 from 2.5 (D08). The US ten-year yield is 5.056, up from 4.92 a month ago (D15). News links weaker stocks to rising bond yields (N32) and describes dearer borrowing around the world (N48). This weighs on long-duration growth and on indebted companies, and helps cash-rich companies and European banks.",
+    "priced": "Much is known: the US ten-year yield is still below the 5.29 of three months ago (D15), and the Nasdaq-100 has already lagged with -2.1 over three months (D03). The Fed minutes (N01) are out, but the input gives no content, so their tone is an open risk.",
+    "breaks_if": "The US ten-year yield falls back below 4.92, or central banks signal that the tightening is over.",
+    "evidence": [
+     "D08",
+     "D09",
+     "D15",
+     "D03",
+     "N01",
+     "N32",
+     "N48"
+    ]
+   },
+   {
+    "type": "currency",
+    "title_en": "The strong dollar lifts American shares for euro investors",
+    "title_nl": "De sterke dollar stuwt Amerikaanse aandelen voor eurobeleggers",
+    "now": "EUR/USD fell to 1.0597 from 1.0894 a month ago (D11). The dollar gained 7.2 percent against the euro over three months (D19). The renminbi, rupee and won also rose against the euro (D23, D24, D25), while the real and the Australian dollar slipped over three months (D26, D27).",
+    "priced": "The dollar already stands 7.4 percent above its 200-day average against the euro (D19), so a good part of the rate gap is priced. Part of the recent demand was a safe-haven bid after the strike on Cuba (N28), and that bid is reported to be fading (N12).",
+    "breaks_if": "EUR/USD climbs back above 1.0894, for example because the ECB sounds stricter than the Fed.",
+    "evidence": [
+     "D11",
+     "D19",
+     "D23",
+     "D24",
+     "D25",
+     "D26",
+     "D27",
+     "N12",
+     "N28"
+    ]
+   },
+   {
+    "type": "technology",
+    "title_en": "Chip export curbs and AI doubts hit Taiwan and Korea",
+    "title_nl": "Chipbeperkingen en twijfel over AI raken Taiwan en Korea",
+    "now": "A sweeping US export-control bill became law and Asian chip stocks slid (N25). Chipmaker weakness also weighed on US stocks (N32). Commentators warn that Korea and Taiwan would be hit hardest if AI enthusiasm breaks (N09), although Asian shares rebounded afterwards (N41).",
+    "priced": "The Taiwan tracker is down 19.5 percent and the Korea tracker 19.2 percent over three months, after very large gains over twelve months. Much of the bad news is therefore in prices and sharp rebounds are possible, but the longer-term gains leave room for more profit-taking.",
+    "breaks_if": "The export rules are softened or broadly exempted, or chipmakers raise their outlook convincingly in the coming earnings season.",
+    "evidence": [
+     "N25",
+     "N32",
+     "N09",
+     "N41",
+     "D07"
+    ]
+   },
+   {
+    "type": "fiscal",
+    "title_en": "China promises faster spending while its economy remains weak",
+    "title_nl": "China belooft sneller te besteden, maar de economie blijft zwak",
+    "now": "China plans to speed up fiscal spending in 2027 (N23) and the trade truce with the US was extended by six months (N13). At the same time the bond market signals a very weak economy (N07) and the central bank warns about bond-market risks after the slide in yields (N64).",
+    "priced": "The China tracker is down 11.9 percent over twelve months, so expectations are low, while the renminbi has already gained 16.5 percent against the euro (D23). The truce is known; actual spending is not yet visible in the inputs.",
+    "breaks_if": "Concrete and large demand support arrives and Chinese shares start to beat world equities, or the truce collapses.",
+    "evidence": [
+     "N23",
+     "N13",
+     "N07",
+     "N64",
+     "D23"
+    ]
+   },
+   {
+    "type": "style",
+    "title_en": "Market leadership is moving from momentum to steadier shares",
+    "title_nl": "Het leiderschap verschuift van momentum naar stabielere aandelen",
+    "now": "Over three months the minimum volatility tracker gained 14.7 percent and the equal-weight S&P 500 tracker 11.8 percent, while the momentum tracker lost 8.1 percent. News points to institutional money moving into European value stocks (N49) and to strong small-cap value in 2026 (N17).",
+    "priced": "The move is well advanced: minimum volatility stands 13.8 percent above its 200-day average. Volatility has dropped to 16.82 from 21.96 a month ago (D14), which reduces the need for defensive shares and makes a pause likely.",
+    "breaks_if": "Chip and momentum shares take back the lead while volatility stays low.",
+    "evidence": [
+     "N49",
+     "N17",
+     "D14",
+     "D03"
+    ]
+   }
+  ],
+  "scores": {
+   "SXR8": 0.56,
+   "SXRV": 0.47,
+   "ZPRR": 0.47,
+   "XDEW": 0.54,
+   "EUNK": 0.51,
+   "SXRT": 0.47,
+   "EXS1": 0.48,
+   "IAEX": 0.47,
+   "XSMI": 0.51,
+   "XDUK": 0.51,
+   "IJPA": 0.48,
+   "SXR1": 0.44,
+   "EMIM": 0.43,
+   "ICGA": 0.43,
+   "QDV5": 0.52,
+   "DBX5": 0.43,
+   "DBX8": 0.43,
+   "IQQB": 0.41,
+   "IS3Q": 0.56,
+   "IS3S": 0.51,
+   "IS3R": 0.43,
+   "IQQ0": 0.51,
+   "IUSN": 0.49
+  },
+  "theses": [
+   {
+    "title": "Quality shares beat world equities as borrowing costs keep rising",
+    "title_nl": "Kwaliteitsaandelen verslaan de wereldindex nu lenen duurder wordt",
+    "instrument": "IS3Q",
+    "direction": "up",
+    "horizon": "3m",
+    "probability": 0.56,
+    "driver_type": "monetary",
+    "trigger": "The effective federal funds rate rose to 4.14 from 3.88 in a month (D09) and the US ten-year yield to 5.056 from 4.92 (D15), while news reports stocks under pressure from rising bond yields (N32).",
+    "evidence": [
+     "D09",
+     "D15",
+     "D19",
+     "N32",
+     "N48",
+     "N25"
+    ],
+    "chain": [
+     {
+      "step": "Central banks tighten and long-term yields rise",
+      "mechanism": "Refinancing becomes more expensive, which squeezes profits at companies with heavy debt.",
+      "precedent": "In 2022 rapid tightening hurt indebted and unprofitable companies in particular."
+     },
+     {
+      "step": "Investors pay more for strong balance sheets",
+      "mechanism": "The quality index selects companies with high returns on equity, low debt and stable profits, which depend less on outside funding.",
+      "precedent": "Quality has often held up better late in the cycle, but 2022 showed that expensive quality shares can also suffer from higher yields."
+     },
+     {
+      "step": "The regional and currency mix helps in euro",
+      "mechanism": "The index covers developed markets only and leans heavily on the US. It therefore gains from a firm dollar and has no direct holdings in the emerging markets hit by the chip curbs.",
+      "precedent": "In 2022 a strong dollar cushioned losses on American shares for euro investors."
+     }
+    ],
+    "priced_in": "Partly. The tracker gained 4.7 percent over three months against 2.0 for the world index (D01) and stands 7.7 percent above its 200-day average. The dollar has already risen 7.2 percent against the euro over three months (D19). The edge is therefore modest.",
+    "falsified_if": [
+     "EUR/USD rises back above 1.0894",
+     "The US ten-year yield falls below 4.92 while weaker, indebted companies lead the market",
+     "The quality tracker lags the world index for several weeks in a row"
+    ],
+    "counter": "The quality index also holds large technology and chip companies, so a deeper fall in AI shares would hurt it. A strong rebound in emerging markets or a weaker dollar would also favour the world index."
+   },
+   {
+    "title": "European shares beat world equities as chip shares struggle",
+    "title_nl": "Europese aandelen verslaan de wereldindex nu chipaandelen het moeilijk hebben",
+    "instrument": "EUNK",
+    "direction": "up",
+    "horizon": "3m",
+    "probability": 0.52,
+    "driver_type": "style",
+    "trigger": "News reports institutional money rotating into European value stocks (N49), just as the new US export-control law pushes chip stocks lower (N25).",
+    "evidence": [
+     "N49",
+     "N25",
+     "N32",
+     "D04",
+     "D08",
+     "D16"
+    ],
+    "chain": [
+     {
+      "step": "Export curbs and AI doubts weigh on chip shares",
+      "mechanism": "The world index leans heavily on large technology companies, so weakness there drags on the benchmark.",
+      "precedent": "In 2022 falling technology shares pulled the world index down more than markets with many value shares."
+     },
+     {
+      "step": "Money looks for cheaper and less AI-dependent markets",
+      "mechanism": "Europe has more banks, healthcare, consumer and industrial companies and fewer large technology companies.",
+      "precedent": "In 2022 value-heavy markets held up better than growth-heavy markets while rates rose."
+     },
+     {
+      "step": "Higher ECB rates and cheaper oil support European profits",
+      "mechanism": "A deposit rate of 2.75 (D08) supports bank interest margins, while the 14.9 percent fall in Brent over three months (D16) eases costs for industry and households.",
+      "precedent": "European banks earned clearly more interest income after the ECB left negative rates in 2022."
+     }
+    ],
+    "priced_in": "Partly. Europe gained 4.9 percent over three months against 2.0 for the world index (D01, D04), but it lagged in the latest week with 0.82 against 1.63. The rotation is visible but not one-way.",
+    "falsified_if": [
+     "The dollar keeps strengthening and EUR/USD falls clearly below 1.0597",
+     "Chip shares recover and the Nasdaq-100 beats European shares for several weeks",
+     "Brent rises again and wipes out its three-month fall"
+    ],
+    "counter": "The dollar is the main risk: further dollar strength lifts the large American share of the world index in euro. Higher ECB rates can also slow the European economy, so the edge is small."
+   }
+  ]
+ },
+ "reviews": {
+  "new:IS3Q": {
+   "key": "new:IS3Q",
+   "verdict": "keep",
+   "probability": 0.51,
+   "counter": "The rate argument cuts both ways: quality shares are relatively expensive, and a US ten-year yield at 5.056 (D15) pressures high valuations as much as weak balance sheets. The yield is also below its level of 5.29 three months ago, so the claimed tightening of long-term funding is not a clean trend. The index is built from developed-market large caps that already dominate VWCE, so there is little room to differ, and it carries large technology and chip names that suffer directly from the weakness in N32. Part of the move is already priced: the tracker gained 4.7 percent over three months and stands 7.7 percent above its 200-day average. The currency leg is stretched too, with the dollar up 7.2 percent against the euro in three months (D19), and N12 reports that the dollar's haven bid is fading while technology lifts emerging markets. If defensive leadership persists, minimum volatility or equal weight captures it better than quality.",
+   "evidence": [
+    "D15",
+    "D19",
+    "D01",
+    "N32",
+    "N12"
+   ],
+   "title_en": "Quality shares beat the world index as borrowing becomes more expensive",
+   "title_nl": "Kwaliteitsaandelen verslaan de wereldindex nu lenen duurder wordt"
+  },
+  "new:EUNK": {
+   "key": "new:EUNK",
+   "verdict": "drop",
+   "probability": 0.43,
+   "counter": "The currency leg works against this thesis: EUR/USD fell to 1.0597 from 1.0894 in a month (D11), and a firmer dollar lifts the large American part of VWCE in euro while much of Europe earns nothing from it. The Fed funds rate of 4.14 (D09) remains well above the ECB rate of 2.75 (D08), which supports the dollar further. The ECB is raising rates with inflation at 3.7 percent (D12), which threatens growth and valuations as well as helping bank margins. Momentum has already turned, with Europe up 0.82 percent in the latest week against 1.63 for the world index (D04, D01), and Europe also trails over twelve months with 15.2 against 19.1. The rotation evidence is a single headline without figures (N49), and Asian shares already rebounded from the chip curbs (N41). The current regime favours the US, momentum, quality, Japan and India, not Europe.",
+   "evidence": [
+    "D11",
+    "D09",
+    "D08",
+    "D12",
+    "D04",
+    "D01",
+    "N49",
+    "N41"
+   ],
+   "title_en": "European shares beat the world index as chip shares struggle",
+   "title_nl": "Europese aandelen verslaan de wereldindex nu chipaandelen het moeilijk hebben"
+  },
+  "T001": {
+   "key": "T001",
+   "verdict": "keep",
+   "probability": 0.55,
+   "counter": "The S&P 500 is by far the largest building block of VWCE, so any lead will be small and easily reversed. The dollar has already gained 7.2 percent against the euro in three months (D19), so much of the currency support is priced, and the ECB is also tightening, with its rate up to 2.75 from 2.5 (D08). The S&P 500 is itself heavy in chip and technology shares, which N32 names as the source of current pressure, while a ten-year yield of 5.056 (D15) weighs on its valuation. Emerging markets have already fallen 7.8 percent in three months (D07), which leaves room for a rebound as N12 and N41 suggest. None of the falsification conditions is visible, however: EUR/USD is at 1.0597 (D11), below the 1.0939 limit, the S&P 500 beat emerging markets in the latest week (D02, D07), and the chip curbs became law rather than being weakened (N25).",
+   "evidence": [
+    "D19",
+    "D08",
+    "D15",
+    "D11",
+    "D02",
+    "D07",
+    "N32",
+    "N12",
+    "N41",
+    "N25"
+   ],
+   "title_en": "The S&P 500 beats world equities thanks to a strong dollar",
+   "title_nl": "De S&P 500 verslaat de wereldindex dankzij een sterke dollar"
+  }
+ },
+ "rejected": [
+  "market data missing: rate_US, rate_XM, rate_GB, rate_JP, rate_CH, rate_CN, rate_BR, rate_AU",
+  "news feeds skipped: News - euro area and Germany: HTTPError"
+ ]
+}

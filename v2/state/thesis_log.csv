@@ -2,3 +2,6 @@ date,event,id,instrument,direction,horizon,probability,detail
 2026-12-23,new,T001,SXR8,up,3m,0.555,The S&P 500 beats world equities thanks to a strong dollar
 2026-12-23,rejected,T002,IS3S,up,3m,0.505,"red team: The move looks largely priced: value returned 38.4% over twelve months against 17.7% for the world index (D01), and the tracker then lost 2.6% over three months while the world index gained 0.2%. So v"
 2026-12-23,active,T001,SXR8,up,3m,0.555,
+2026-12-30,new,T003,IS3Q,up,3m,0.535,Quality shares beat the world index as borrowing becomes more expensive
+2026-12-30,rejected,T004,EUNK,up,3m,0.475,"red team: The currency leg works against this thesis: EUR/USD fell to 1.0597 from 1.0894 in a month (D11), and a firmer dollar lifts the large American part of VWCE in euro while much of Europe earns nothing fr"
+2026-12-30,active,T003,IS3Q,up,3m,0.535,

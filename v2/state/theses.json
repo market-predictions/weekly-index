@@ -1,5 +1,5 @@
 {
- "next_id": 3,
+ "next_id": 5,
  "theses": [
   {
    "id": "T001",
@@ -60,6 +60,10 @@
     [
      "2026-12-23",
      0.555
+    ],
+    [
+     "2026-12-30",
+     0.55
     ]
    ],
    "sources": [
@@ -255,87 +259,318 @@
      "did": "D15"
     }
    ]
+  },
+  {
+   "id": "T003",
+   "created": "2026-12-30",
+   "status": "active",
+   "instrument": "IS3Q",
+   "name": "iShares Edge MSCI World Quality Factor UCITS ETF",
+   "ref": "VWCE",
+   "direction": "up",
+   "horizon": "3m",
+   "probability": 0.535,
+   "probability_analyst": 0.56,
+   "probability_redteam": 0.51,
+   "title_en": "Quality shares beat the world index as borrowing becomes more expensive",
+   "title_nl": "Kwaliteitsaandelen verslaan de wereldindex nu lenen duurder wordt",
+   "driver_type": "monetary",
+   "trigger": "The effective federal funds rate rose to 4.14 from 3.88 in a month (D09) and the US ten-year yield to 5.056 from 4.92 (D15), while news reports stocks under pressure from rising bond yields (N32).",
+   "evidence": [
+    "D09",
+    "D15",
+    "D19",
+    "N32",
+    "N48",
+    "N25"
+   ],
+   "chain": [
+    {
+     "step": "Central banks tighten and long-term yields rise",
+     "mechanism": "Refinancing becomes more expensive, which squeezes profits at companies with heavy debt.",
+     "precedent": "In 2022 rapid tightening hurt indebted and unprofitable companies in particular."
+    },
+    {
+     "step": "Investors pay more for strong balance sheets",
+     "mechanism": "The quality index selects companies with high returns on equity, low debt and stable profits, which depend less on outside funding.",
+     "precedent": "Quality has often held up better late in the cycle, but 2022 showed that expensive quality shares can also suffer from higher yields."
+    },
+    {
+     "step": "The regional and currency mix helps in euro",
+     "mechanism": "The index covers developed markets only and leans heavily on the US. It therefore gains from a firm dollar and has no direct holdings in the emerging markets hit by the chip curbs.",
+     "precedent": "In 2022 a strong dollar cushioned losses on American shares for euro investors."
+    }
+   ],
+   "priced_in": "Partly. The tracker gained 4.7 percent over three months against 2.0 for the world index (D01) and stands 7.7 percent above its 200-day average. The dollar has already risen 7.2 percent against the euro over three months (D19). The edge is therefore modest.",
+   "falsified_if": [
+    "EUR/USD rises back above 1.0894",
+    "The US ten-year yield falls below 4.92 while weaker, indebted companies lead the market",
+    "The quality tracker lags the world index for several weeks in a row"
+   ],
+   "counter_analyst": "The quality index also holds large technology and chip companies, so a deeper fall in AI shares would hurt it. A strong rebound in emerging markets or a weaker dollar would also favour the world index.",
+   "counter": "The rate argument cuts both ways: quality shares are relatively expensive, and a US ten-year yield at 5.056 (D15) pressures high valuations as much as weak balance sheets. The yield is also below its level of 5.29 three months ago, so the claimed tightening of long-term funding is not a clean trend. The index is built from developed-market large caps that already dominate VWCE, so there is little room to differ, and it carries large technology and chip names that suffer directly from the weakness in N32. Part of the move is already priced: the tracker gained 4.7 percent over three months and stands 7.7 percent above its 200-day average. The currency leg is stretched too, with the dollar up 7.2 percent against the euro in three months (D19), and N12 reports that the dollar's haven bid is fading while technology lifts emerging markets. If defensive leadership persists, minimum volatility or equal weight captures it better than quality.",
+   "verdict": "keep",
+   "model": "opus",
+   "note": null,
+   "trend_agreed_at_entry": true,
+   "history": [
+    [
+     "2026-12-30",
+     0.535
+    ]
+   ],
+   "sources": [
+    {
+     "title": "Asian chip stocks slide as Trump lets sweeping U.S. export-control bill become law without his signature - Fortune",
+     "summary": "",
+     "source": "Fortune",
+     "date": "2026-12-28",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMTFmeFRxeVd1V01yU3NFbFFBQ2FQREgzeTlvOEtSbnRWUEFKdm5xTDg3R0FMYkRLZ0lnMEVkeHU4WmV1dVc0WjBCT2R6VDhDc0hMMTZEaURfTjNCYk1FeW1qaGJUcHVWbU9YQXlaN1RXS2U5cnBfZ19QY3lIRE5QaWg3ZTUteTMx?oc=5",
+     "feed": "News - Taiwan and Korea",
+     "nid": "N25"
+    },
+    {
+     "title": "Stocks Pressured by Chipmaker Weakness and Rising Bond Yields - Nasdaq",
+     "summary": "",
+     "source": "Nasdaq",
+     "date": "2026-12-30",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2JqU0g2Nnl4aFlEVjFQUWRSbng1TWROR3dnRDd3NWNVYWJPMVZGbVpBekdNeTNiSVJzNEFjQloybWJ2OTVhc2NlUlV2SFE4UWwwX1BnNGdLVVpxekNoVzJmV3NpUGlZSEM5UmZwQzdBa0JpNEctbWcydW56bUF5YWhlc1pHdlVDZmxZcThnOERhckg0?oc=5",
+     "feed": "News - global rates and bonds",
+     "nid": "N32"
+    },
+    {
+     "title": "Why Borrowing Is More Expensive Around The World Heading Into 2027 - Forbes Middle East",
+     "summary": "",
+     "source": "Forbes Middle East",
+     "date": "2026-12-30",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOWcwTDZhVkxqQ3JIbDhJdVRPQ3J1S253UkdjalpHVmRNeUIzMnVOZ3FMblZVQ2NKWElxOFM1SFdGTkR4MXNlbnl5QWpfSUx1bERGWHdRUjBrRlZwWFpqaEFzM2E4OGdWUU1aQUl6V3lwN0YyU3hCMGkyTERiSHlfUlNPQTZXU2ViXy10NldPQXdIQ1ZsbXk3Q1RiMnZ1ZkhmUG5Nb2dZUEN5WFk2QlR4QTd6bTI5QnN5YmEwZ2VXaw?",
+     "feed": "News - global rates and bonds",
+     "nid": "N48"
+    },
+    {
+     "what": "US federal funds rate (effective)",
+     "date": "2026-12-29",
+     "value": 4.14,
+     "value_1m_ago": 3.88,
+     "value_1y_ago": 3.64,
+     "did": "D09"
+    },
+    {
+     "what": "US 10-year Treasury yield (%)",
+     "latest": 5.056,
+     "1m_ago": 4.92,
+     "3m_ago": 5.29,
+     "12m_ago": 4.13,
+     "median_12m": 4.56,
+     "did": "D15"
+    },
+    {
+     "what": "US dollar vs euro (euros per unit; up = USD stronger)",
+     "latest": 0.9437,
+     "change_1m_pct": 2.8,
+     "change_3m_pct": 7.2,
+     "change_12m_pct": 10.9,
+     "vs_200d_avg_pct": 7.4,
+     "did": "D19"
+    }
+   ]
+  },
+  {
+   "id": "T004",
+   "created": "2026-12-30",
+   "status": "rejected",
+   "instrument": "EUNK",
+   "name": "iShares Core MSCI Europe UCITS ETF Acc",
+   "ref": "VWCE",
+   "direction": "up",
+   "horizon": "3m",
+   "probability": 0.475,
+   "probability_analyst": 0.52,
+   "probability_redteam": 0.43,
+   "title_en": "European shares beat the world index as chip shares struggle",
+   "title_nl": "Europese aandelen verslaan de wereldindex nu chipaandelen het moeilijk hebben",
+   "driver_type": "style",
+   "trigger": "News reports institutional money rotating into European value stocks (N49), just as the new US export-control law pushes chip stocks lower (N25).",
+   "evidence": [
+    "N49",
+    "N25",
+    "N32",
+    "D04",
+    "D08",
+    "D16"
+   ],
+   "chain": [
+    {
+     "step": "Export curbs and AI doubts weigh on chip shares",
+     "mechanism": "The world index leans heavily on large technology companies, so weakness there drags on the benchmark.",
+     "precedent": "In 2022 falling technology shares pulled the world index down more than markets with many value shares."
+    },
+    {
+     "step": "Money looks for cheaper and less AI-dependent markets",
+     "mechanism": "Europe has more banks, healthcare, consumer and industrial companies and fewer large technology companies.",
+     "precedent": "In 2022 value-heavy markets held up better than growth-heavy markets while rates rose."
+    },
+    {
+     "step": "Higher ECB rates and cheaper oil support European profits",
+     "mechanism": "A deposit rate of 2.75 (D08) supports bank interest margins, while the 14.9 percent fall in Brent over three months (D16) eases costs for industry and households.",
+     "precedent": "European banks earned clearly more interest income after the ECB left negative rates in 2022."
+    }
+   ],
+   "priced_in": "Partly. Europe gained 4.9 percent over three months against 2.0 for the world index (D01, D04), but it lagged in the latest week with 0.82 against 1.63. The rotation is visible but not one-way.",
+   "falsified_if": [
+    "The dollar keeps strengthening and EUR/USD falls clearly below 1.0597",
+    "Chip shares recover and the Nasdaq-100 beats European shares for several weeks",
+    "Brent rises again and wipes out its three-month fall"
+   ],
+   "counter_analyst": "The dollar is the main risk: further dollar strength lifts the large American share of the world index in euro. Higher ECB rates can also slow the European economy, so the edge is small.",
+   "counter": "The currency leg works against this thesis: EUR/USD fell to 1.0597 from 1.0894 in a month (D11), and a firmer dollar lifts the large American part of VWCE in euro while much of Europe earns nothing from it. The Fed funds rate of 4.14 (D09) remains well above the ECB rate of 2.75 (D08), which supports the dollar further. The ECB is raising rates with inflation at 3.7 percent (D12), which threatens growth and valuations as well as helping bank margins. Momentum has already turned, with Europe up 0.82 percent in the latest week against 1.63 for the world index (D04, D01), and Europe also trails over twelve months with 15.2 against 19.1. The rotation evidence is a single headline without figures (N49), and Asian shares already rebounded from the chip curbs (N41). The current regime favours the US, momentum, quality, Japan and India, not Europe.",
+   "verdict": "drop",
+   "model": "opus",
+   "note": null,
+   "trend_agreed_at_entry": true,
+   "history": [
+    [
+     "2026-12-30",
+     0.475
+    ]
+   ],
+   "sources": [
+    {
+     "title": "Asian chip stocks slide as Trump lets sweeping U.S. export-control bill become law without his signature - Fortune",
+     "summary": "",
+     "source": "Fortune",
+     "date": "2026-12-28",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMTFmeFRxeVd1V01yU3NFbFFBQ2FQREgzeTlvOEtSbnRWUEFKdm5xTDg3R0FMYkRLZ0lnMEVkeHU4WmV1dVc0WjBCT2R6VDhDc0hMMTZEaURfTjNCYk1FeW1qaGJUcHVWbU9YQXlaN1RXS2U5cnBfZ19QY3lIRE5QaWg3ZTUteTMx?oc=5",
+     "feed": "News - Taiwan and Korea",
+     "nid": "N25"
+    },
+    {
+     "title": "Stocks Pressured by Chipmaker Weakness and Rising Bond Yields - Nasdaq",
+     "summary": "",
+     "source": "Nasdaq",
+     "date": "2026-12-30",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2JqU0g2Nnl4aFlEVjFQUWRSbng1TWROR3dnRDd3NWNVYWJPMVZGbVpBekdNeTNiSVJzNEFjQloybWJ2OTVhc2NlUlV2SFE4UWwwX1BnNGdLVVpxekNoVzJmV3NpUGlZSEM5UmZwQzdBa0JpNEctbWcydW56bUF5YWhlc1pHdlVDZmxZcThnOERhckg0?oc=5",
+     "feed": "News - global rates and bonds",
+     "nid": "N32"
+    },
+    {
+     "title": "Why Institutional Money Is Rotating Into European Value Stocks Like Santander and TotalEnergies - Yahoo Finance",
+     "summary": "",
+     "source": "Yahoo Finance",
+     "date": "2026-12-28",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTTFyNXQ1YUpGUUlzdTExcDBiYnEycXZpTjJMLWRUOGhFSWJzc084UmlrZW9QWFZUSGZJUi1tSEllNVpHNmxkaDhXdU94LTZkX3VyMkxGUGVLUWdNemJESEgwalVNNzMxcTBwSng1X3NjY3pyNWZTczN2dkdFZDB1VFViT3VyMzJ2SXZsV1VPUFNoM1Vib3M0TEtOU0pNQ21UVHZHTHZ3MVNvdw?oc=5",
+     "feed": "News - style rotation",
+     "nid": "N49"
+    },
+    {
+     "what": "Europe: MSCI Europe (EUNK)",
+     "week_pct": 0.82,
+     "return_3m_pct": 4.9,
+     "return_12m_pct": 15.2,
+     "did": "D04"
+    },
+    {
+     "what": "ECB deposit rate",
+     "date": "2026-12-30",
+     "value": 2.75,
+     "value_1m_ago": 2.5,
+     "value_1y_ago": 2.0,
+     "did": "D08"
+    },
+    {
+     "what": "Brent crude oil (USD)",
+     "latest": 87.03,
+     "change_1m_pct": -9.0,
+     "change_3m_pct": -14.9,
+     "change_12m_pct": 40.6,
+     "vs_200d_avg_pct": -9.5,
+     "did": "D16"
+    }
+   ]
   }
  ],
  "view": {
-  "date": "2026-12-23",
+  "date": "2026-12-30",
   "worldview": [
    {
     "type": "monetary",
-    "now": "The effective fed funds rate rose to 4.14 from 3.88 a month ago (D09) and the ECB deposit rate to 2.75 from 2.5 (D08). Japan raised its rate to around 1.5% (N54), Taiwan hiked for the first time since 2024 (N57) and the Bank of England held at 4% while hinting at a February hike (N52). The US 10-year yield stands at 5.028 (D15), against 3.2798 for the euro area (D10).",
-    "priced": "Much of the tightening is visible in yields: the US 10-year is well above its 12-month median of 4.54 but below its level of three months ago (5.11). Headlines already discuss Fed hikes in 2027 (N27).",
-    "breaks_if": "US inflation cools enough for markets to drop further Fed hikes, or the ECB turns clearly more hawkish than the Fed.",
+    "now": "The effective federal funds rate rose to 4.14 from 3.88 a month ago (D09) and the ECB deposit rate to 2.75 from 2.5 (D08). The US ten-year yield is 5.056, up from 4.92 a month ago (D15). News links weaker stocks to rising bond yields (N32) and describes dearer borrowing around the world (N48). This weighs on long-duration growth and on indebted companies, and helps cash-rich companies and European banks.",
+    "priced": "Much is known: the US ten-year yield is still below the 5.29 of three months ago (D15), and the Nasdaq-100 has already lagged with -2.1 over three months (D03). The Fed minutes (N01) are out, but the input gives no content, so their tone is an open risk.",
+    "breaks_if": "The US ten-year yield falls back below 4.92, or central banks signal that the tightening is over.",
     "evidence": [
      "D08",
      "D09",
-     "D10",
      "D15",
-     "N27",
-     "N52",
-     "N54",
-     "N57"
+     "D03",
+     "N01",
+     "N32",
+     "N48"
     ],
-    "title_en": "Central banks are tightening again, with the Fed in front",
-    "title_nl": "Centrale banken verkrappen weer, met de Fed voorop"
-   },
-   {
-    "type": "geopolitics",
-    "now": "Asian shares mostly fell after the US approved chip export controls on China (N09) and Asian semiconductor stocks slid (N25). Trump says the bill will likely cause a trade war and push stock prices down (N13).",
-    "priced": "Partly priced: Taiwan has lost 19.3% and Korea 14.6% in euro over three months, yet both remain far ahead over twelve months. Sentiment is jumpy, with the Hang Seng rising on Intel AI chip news (N38).",
-    "breaks_if": "The curbs are watered down, delayed or offset by exemptions, or chip demand proves strong enough to outweigh them.",
-    "evidence": [
-     "N09",
-     "N13",
-     "N25",
-     "N38"
-    ],
-    "title_en": "New US chip export curbs put Asian technology under pressure",
-    "title_nl": "Nieuwe Amerikaanse chipbeperkingen zetten Aziatische technologie onder druk"
+    "title_en": "Central banks are tightening again and borrowing costs keep rising",
+    "title_nl": "Centrale banken verkrappen weer en lenen wordt wereldwijd duurder"
    },
    {
     "type": "currency",
-    "now": "EUR/USD fell to 1.0678 from 1.0939 a month ago (D11). The dollar gained 6.9% against the euro in three months and 10.4% in twelve (D19). The yen, rupee and won also rose against the euro over three months (D20, D24, D25), so the euro itself is weak.",
-    "priced": "The dollar already trades 6.7% above its 200-day average (D19), so a good part of the rate gap is in the price and a pause is possible.",
-    "breaks_if": "EUR/USD climbs back above 1.0939, for example because the ECB keeps hiking against inflation of 3.7% (D12).",
+    "now": "EUR/USD fell to 1.0597 from 1.0894 a month ago (D11). The dollar gained 7.2 percent against the euro over three months (D19). The renminbi, rupee and won also rose against the euro (D23, D24, D25), while the real and the Australian dollar slipped over three months (D26, D27).",
+    "priced": "The dollar already stands 7.4 percent above its 200-day average against the euro (D19), so a good part of the rate gap is priced. Part of the recent demand was a safe-haven bid after the strike on Cuba (N28), and that bid is reported to be fading (N12).",
+    "breaks_if": "EUR/USD climbs back above 1.0894, for example because the ECB sounds stricter than the Fed.",
     "evidence": [
      "D11",
-     "D12",
      "D19",
-     "D20",
+     "D23",
      "D24",
-     "D25"
+     "D25",
+     "D26",
+     "D27",
+     "N12",
+     "N28"
     ],
-    "title_en": "The strong dollar lifts US returns for euro investors",
-    "title_nl": "De sterke dollar stuwt Amerikaanse rendementen voor eurobeleggers"
+    "title_en": "The strong dollar lifts American shares for euro investors",
+    "title_nl": "De sterke dollar stuwt Amerikaanse aandelen voor eurobeleggers"
    },
    {
-    "type": "risk_sentiment",
-    "now": "The VIX dropped to 15.68 from 26.62 a month ago (D14) and world equity gained 5.37% in a week (D01), led by the Nasdaq-100 and the S&P 500 (D03, D02). Emerging markets lagged with 2.39% (D07).",
-    "priced": "Calm is largely priced: the VIX is below its 12-month median of 17.48 (D14). Defensive markets that led over three months may lag if the calm lasts.",
-    "breaks_if": "Volatility jumps again on trade conflict, AI doubts or Middle East tension (N21).",
+    "type": "technology",
+    "now": "A sweeping US export-control bill became law and Asian chip stocks slid (N25). Chipmaker weakness also weighed on US stocks (N32). Commentators warn that Korea and Taiwan would be hit hardest if AI enthusiasm breaks (N09), although Asian shares rebounded afterwards (N41).",
+    "priced": "The Taiwan tracker is down 19.5 percent and the Korea tracker 19.2 percent over three months, after very large gains over twelve months. Much of the bad news is therefore in prices and sharp rebounds are possible, but the longer-term gains leave room for more profit-taking.",
+    "breaks_if": "The export rules are softened or broadly exempted, or chipmakers raise their outlook convincingly in the coming earnings season.",
     "evidence": [
-     "D01",
-     "D02",
-     "D03",
-     "D07",
-     "D14",
-     "N21"
+     "N25",
+     "N32",
+     "N09",
+     "N41",
+     "D07"
     ],
-    "title_en": "Fear has faded fast after a sharp rebound",
-    "title_nl": "De angst is snel weggeëbd na een scherp herstel"
+    "title_en": "Chip export curbs and AI doubts hit Taiwan and Korea",
+    "title_nl": "Chipbeperkingen en twijfel over AI raken Taiwan en Korea"
+   },
+   {
+    "type": "fiscal",
+    "now": "China plans to speed up fiscal spending in 2027 (N23) and the trade truce with the US was extended by six months (N13). At the same time the bond market signals a very weak economy (N07) and the central bank warns about bond-market risks after the slide in yields (N64).",
+    "priced": "The China tracker is down 11.9 percent over twelve months, so expectations are low, while the renminbi has already gained 16.5 percent against the euro (D23). The truce is known; actual spending is not yet visible in the inputs.",
+    "breaks_if": "Concrete and large demand support arrives and Chinese shares start to beat world equities, or the truce collapses.",
+    "evidence": [
+     "N23",
+     "N13",
+     "N07",
+     "N64",
+     "D23"
+    ],
+    "title_en": "China promises faster spending while its economy remains weak",
+    "title_nl": "China belooft sneller te besteden, maar de economie blijft zwak"
    },
    {
     "type": "style",
-    "now": "Value beat growth in 2026 (N64) and large value is reported back on top (N32), while the US 10-year yield sits at 5.028 (D15). World momentum is down 9.4% in three months.",
-    "priced": "World value is up 38.4% over twelve months, so the trend is well known. It has lost 2.6% over three months, which removed some of the enthusiasm.",
-    "breaks_if": "Bond yields fall clearly or large US growth stocks resume sustained leadership.",
+    "now": "Over three months the minimum volatility tracker gained 14.7 percent and the equal-weight S&P 500 tracker 11.8 percent, while the momentum tracker lost 8.1 percent. News points to institutional money moving into European value stocks (N49) and to strong small-cap value in 2026 (N17).",
+    "priced": "The move is well advanced: minimum volatility stands 13.8 percent above its 200-day average. Volatility has dropped to 16.82 from 21.96 a month ago (D14), which reduces the need for defensive shares and makes a pause likely.",
+    "breaks_if": "Chip and momentum shares take back the lead while volatility stays low.",
     "evidence": [
-     "N32",
-     "N64",
-     "D15"
+     "N49",
+     "N17",
+     "D14",
+     "D03"
     ],
-    "title_en": "High bond yields keep the value style in favour",
-    "title_nl": "Hoge obligatierentes houden waardeaandelen in trek"
+    "title_en": "Market leadership is moving from momentum to steadier shares",
+    "title_nl": "Het leiderschap verschuift van momentum naar stabielere aandelen"
    }
   ],
   "regime": {
@@ -356,103 +591,130 @@
    }
   },
   "sources": {
-   "N09": {
-    "title": "Asian shares mostly fall after US approves chip exports controls on China - Bozeman Daily Chronicle",
+   "N01": {
+    "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
     "summary": "",
-    "source": "Bozeman Daily Chronicle",
-    "date": "2026-12-22",
-    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNbGRXNzAyNXl4S01KdktCazBYcVJlY21zRHJ5T1hOeVVoOGdEbzhUWWNfa3hQQTd5SWpOLTBEY0tYcTh2ZS1pNGFZQWpjbUVvWC0tcWtKNlp2a2JTa3hza2poYTlVMFFOX3hsTWw5blVBZGpscmpScTVOM0lQQ2dHNFJ1NDhpZVczUXpKcVp1ZTV3ODMyTlkxVUxHVm5WR0JyNXhpd3M4R2NDZnNYeWdlV0ZLTHYzMHRNb3ZEWV95VTk",
+    "source": "Federal Reserve",
+    "date": "2026-12-30",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+    "feed": "Federal Reserve",
+    "nid": "N01"
+   },
+   "N07": {
+    "title": "The bond market warns China's economy is in freefall and recession risk is on Wall Street's radar - Fortune",
+    "summary": "",
+    "source": "Fortune",
+    "date": "2026-12-26",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQelctRlBrZGd1LWJQVDF3UXF6Z1NyNVoxVElnWjUxVWg4UF8tc2NOVmRRWXlvSUZpeGl4WXNWaF9VRFdIMVplSDIxamJTTVROb2JEMWdzakkwS0xfWW1BNHBEaDU4ak5yRXgwWkZ1a2lhbHFVd1RuRmpvT3J4RGMtc0tfMHBqNV9KTXhhU3AxaVRwazZWd3pKWFF0VmxYRWFoV19sM3dsdUtteVlyZ3NpX1Jn?oc=5",
+    "feed": "News - China",
+    "nid": "N07"
+   },
+   "N09": {
+    "title": "“The stock market correction has already begun”: South Korea and Taiwan face the biggest blow if the AI bubble bursts; preemptive action urgently needed to avert a financial crisis - economy.ac",
+    "summary": "",
+    "source": "economy.ac",
+    "date": "2026-12-29",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5SV0xKRWQyd3I4Uk5kT1Z5MUI3d0ZkZTF5YVN4M091TGlQU0FDSkN3eW9NVVZYMnVpYmhIOU1uOGFINjNYcUZfLUtwZzZMNk9IQkxvWUxhOA?oc=5",
     "feed": "News - Taiwan and Korea",
     "nid": "N09"
    },
-   "N13": {
-    "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down - WSJ",
+   "N12": {
+    "title": "Tech Lifts Emerging Market Stocks as Dollar Haven Bid Fades - Bloomberg.com",
     "summary": "",
-    "source": "WSJ",
-    "date": "2026-12-23",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5",
+    "source": "Bloomberg.com",
+    "date": "2026-12-29",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdk41UDFfalA3SnFNMlkzWVNibXN4OUVoTTNrRVdKYldaYnFaVmt4bEFMaWYxYUxXNF9nZ3ZVMmdtVlVmWm8wb280UDhKSlJJTFhxX29jRGxRZldtSWp2WHZWT3JiRDQ0QmxncW5UQjFaZnFFMy1KX01vOWlFRjdmb1BrZC1hMDlDcUJpQnhSUVhURy1TWGhtNUFpamJ4Q1Jib2NxdHBwQzhmNkFSaEdr?oc=5",
+    "feed": "News - emerging markets",
+    "nid": "N12"
+   },
+   "N13": {
+    "title": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
+    "summary": "",
+    "source": "Reuters",
+    "date": "2026-12-24",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
     "feed": "News - trade and tariffs",
     "nid": "N13"
    },
-   "N21": {
-    "title": "Swiss Franc gains as safe-haven demand emerges on AI uncertainty, Middle East tensions - FXStreet",
+   "N17": {
+    "title": "Small-Cap Value ETFs Beat the Market in 2026. Can They Keep Winning in 2027? - 24/7 Wall St.",
     "summary": "",
-    "source": "FXStreet",
-    "date": "2026-12-22",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWF9uSEV5N3ZXZUE2QWh0VTYwdGZHQjRGTHR1ZldKYU5OVHBLTlFRZEdwNE1TTzJ6Zlo4cjJ6MTl4WjFPd3l4RDR4WGFoNkRFV285ZEpxSVlKLUFFNktxcTJLc3JRY0dZaHoyazJ0TWlqZXBLcTFqYTB5QWpXa3Bic1BEV1luYkdCSDJxb0dyQmJuelFISzVESUlfYnJtbHBFeUxBT1lmTC15ZjVFTWJMNjJQdHYwdkxvX3V1UmRNeFd",
-    "feed": "News - Switzerland",
-    "nid": "N21"
+    "source": "24/7 Wall St.",
+    "date": "2026-12-30",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRWNkSFd1OHZkc3Z3d0h3Ti1xWThBMkVSSFUxajZBaUtTVlh2LXl0dmF2ajBTQzM2UmkwTzR6eTgyTW5seXAzRU55a0hkdTB1RWxXOGJkakNxNGJ6NTJqMTBmMzMwVDZfeFYtdWRCdHNwLVhxMUZqZjRuQUhsaGtlbDNvWUtYVERwZ0Z5NVcyaXdPNUhKT1N6WHZlNUtsY3RVWnhIUlJhS2dRYmg1dUgxNHpzZ0xwZDgzSERqNEZZMA?",
+    "feed": "News - style rotation",
+    "nid": "N17"
+   },
+   "N23": {
+    "title": "China to Speed Fiscal Spending in 2027 - Briefs Finance",
+    "summary": "China to Speed Fiscal Spending in 2027    Briefs Finance",
+    "source": "Briefs Finance",
+    "date": "2026-12-26",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMmJpd0dvcXpJVnRyZjlVTmU3eXE2d0w5MElDYjlUamVKYmEyVGt6ZEpDVkhQWWdNbUpVLW1GQkxMbHlfOVZpNk92NGRycG1LSmZRZUd6RVExMmVVYUxfeW1UNlEtQktLb0RyYXZvcjFPc3dNcGJaNnZ1RGlJUDd1cHcwbWR2NnU1RVpVU3M3cC1nQQ?oc=5",
+    "feed": "News - China",
+    "nid": "N23"
    },
    "N25": {
-    "title": "Asia semiconductor stocks slide on fresh U.S. curbs targeting chip exports - Yahoo Finance",
+    "title": "Asian chip stocks slide as Trump lets sweeping U.S. export-control bill become law without his signature - Fortune",
     "summary": "",
-    "source": "Yahoo Finance",
-    "date": "2026-12-22",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTlVzbDlIekdhVm91V1hTaWJabmUxRFFEREEySFhoNE1HNU5DcHpJeWhhTjhMbHU5OFA0UlhWY3ZIc09kODhocVcyU0JMQ3kySlVVa092RExJNXd2VG9sZDlMU2V2ajJ0blVUdFVVaHByanBoRDVwTDBjQm4xU1JmcHMxVjJKWG9iZlpwai1lUVI0UEdwdjRwVERqaGhOREk?oc=5",
+    "source": "Fortune",
+    "date": "2026-12-28",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMTFmeFRxeVd1V01yU3NFbFFBQ2FQREgzeTlvOEtSbnRWUEFKdm5xTDg3R0FMYkRLZ0lnMEVkeHU4WmV1dVc0WjBCT2R6VDhDc0hMMTZEaURfTjNCYk1FeW1qaGJUcHVWbU9YQXlaN1RXS2U5cnBfZ19QY3lIRE5QaWg3ZTUteTMx?oc=5",
     "feed": "News - Taiwan and Korea",
     "nid": "N25"
    },
-   "N27": {
-    "title": "Australian Dollar: What RBA cuts and Fed hikes in 2027 could mean for the Aussie - FXStreet",
+   "N28": {
+    "title": "World stocks under pressure, dollar gains after US strike on Cuba - Reuters",
     "summary": "",
-    "source": "FXStreet",
-    "date": "2026-12-17",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSVBCZlBFYy14Z0FaZE1JM0U1cl9leDNWS1lacmZUOE10X1ZrNWg4NGR5dkR2cDJZSHYtUkZxTmF2WHFzM2VsVzkzcWg4TmUyejg2aUlyUjB5blF4RDdONm94UHpMaENCRWY5Y1lLVFBoSmwyUnBoSDEyNTQ0dnBCQnhabmdpaVMzUTExMkd4NlVnR216Yllxd2xtNWloeDJsMzZjM3dNRlQzSkdEUjRibVhMSXpfZjhHb0xRd0x4c3Z",
-    "feed": "News - Australia and Asia Pacific",
-    "nid": "N27"
+    "source": "Reuters",
+    "date": "2026-12-28",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
+    "feed": "News - emerging markets",
+    "nid": "N28"
    },
    "N32": {
-    "title": "Large Value Is Back On Top: 3 Breakout Candidates to Watch Now - Investor's Business Daily",
+    "title": "Stocks Pressured by Chipmaker Weakness and Rising Bond Yields - Nasdaq",
     "summary": "",
-    "source": "Investor's Business Daily",
-    "date": "2026-12-23",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZjJmVnhjazJxUnpZbTQwMjlZbzh0Mm5SVTdYUWxiaDE1X190ZVZWSGY3TGp0U1BQMmEtT05fZk5yRTMzVnF2bFN1N1ZNMHZjN0xLd0JoZmVkcU5jRS1JRTJrUUtzN1FSZ3dFT1JyZktKWm5JRG5ZS3NacVZCaXptZV9IMkdFckdJaTVDNWVwSGJ3SE0?oc=5",
-    "feed": "News - style rotation",
+    "source": "Nasdaq",
+    "date": "2026-12-30",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2JqU0g2Nnl4aFlEVjFQUWRSbng1TWROR3dnRDd3NWNVYWJPMVZGbVpBekdNeTNiSVJzNEFjQloybWJ2OTVhc2NlUlV2SFE4UWwwX1BnNGdLVVpxekNoVzJmV3NpUGlZSEM5UmZwQzdBa0JpNEctbWcydW56bUF5YWhlc1pHdlVDZmxZcThnOERhckg0?oc=5",
+    "feed": "News - global rates and bonds",
     "nid": "N32"
    },
-   "N38": {
-    "title": "Asia markets diverge: Nikkei falls on BOJ rate-hike signals; Hang Seng jumps on Intel AI chip news - Seeking Alpha",
+   "N41": {
+    "title": "Asia stocks rebound as investors shrug off U.S. strikes on Cuba, chip curbs - Yahoo Finance",
     "summary": "",
-    "source": "Seeking Alpha",
-    "date": "2026-12-23",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUThEVGx6amVhWjUtYVNFN0RzQ2J2ejlIaUx6eWNWZnZpSjVzWmMxa2VUdjJkblhWREJDc1pNZjRVQUJiZHFFTzNTclY0SUtmTlFGNVl3Wl9MS1BXb3JmQ3pwUFZtVDNDaEs4MzJqcHNkdHVieUtWR3VEQnFqYjhJX09ET2FxWlhVemJBekdDQkJTZkVsSWpuMnd1MFNVbnVQazFpY2YyVm1BSkN2bm1NUl92NnUzeVMweTNHMEZiOGh",
-    "feed": "News - Japan",
-    "nid": "N38"
-   },
-   "N52": {
-    "title": "Bank of England holds rates steady at 4%, but hints at February hike - Investing.com",
-    "summary": "",
-    "source": "Investing.com",
-    "date": "2026-12-17",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeFYxRGNsOHdOQW5nNVdXdEd0WWZqdnM4YXRnSDlGQjZ3VUh6cEJRekx6MDZrNFEwdFR0T0xab18xT0tGMmw1eGV0SWVvaDVPX2Y3UkgtWE43VUowT1RwQ1FfcVpEazl4TWg3aXNFdkcyS2Ixc044YVFxdFZTXzdiN0w3cC10dVZkRDRwZXJYU3YwR25VcWFZS0UzYkhFVEFOMjJHVXFqZHpEb083ckUyTWJyU0JzVjQ?oc=5",
-    "feed": "News - United Kingdom",
-    "nid": "N52"
-   },
-   "N54": {
-    "title": "Japan's central bank raises its benchmark interest rate to around 1.5% - The Globe and Mail",
-    "summary": "",
-    "source": "The Globe and Mail",
-    "date": "2026-12-18",
-    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOT0xGYWgyZWJMazN5RDk1U19aZlI0cmlqUzJzbEJqUldtSTRaZmdQWDkxWWx4QnNvcGdHRUVxNjYtZnlTWWh6VTIzV1piRDdJR0EyNUhFdmp3bWdPZ28tUjB0WExpVmVDNjlzeDZGMl9rMmxfX2NfbUhrelpvSnNpSHNxczllejQtbER2al9nQmRvaHVWeG1kQXNINjFRbm1TQklrcTJ4RndBcDFXcmRXVXEyRF9Ydm5aTzF0dEZ4M2M",
-    "feed": "News - Japan",
-    "nid": "N54"
-   },
-   "N57": {
-    "title": "Taiwan's central bank raises rates for the first time since 2024 as AI exports run hot - Startup Fortune",
-    "summary": "",
-    "source": "Startup Fortune",
-    "date": "2026-12-17",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaVE0NDZydkJHdi1yT0lPZERNaWs1U3RLU0Ntd0w3bDNqUXN4dVFINTA1TXB6dzEzd2U5TG41R2dPQVR2RW1LY1BXeFFyX2RKMWhnM1JlT3VWczlFWEI4bnVZOUt0VTdrejN5WEFIZkxGU0pVSk1EV05veTFqSUlpMDEwdWtLVmFfZTlQbVRWLTZiWmdHWXF2TUFyRjFzTF8wZGpyaWdNRWNxU1V2a2R3Q2VxOA?oc=5",
+    "source": "Yahoo Finance",
+    "date": "2026-12-29",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYnBaNzdqekR5RG9ObkNBZzZiclF6TVZnYmtlVGxRalJkMGdlbEMwMDRKclNLWDk3eHV2VGs3OHhFZW84MGR1bm4tTnVWTmdKSUJRV0Q0R0ZPdmlYVk5fbi1acWJLQWV4YTA4ZXYwLVRtTHVVQmt4Wm0wd2dHeHdBSUZjSllIN0dndk83Z3JKamJORVRWT0tMampoSmlVRmdWZkQwNFBFeXZDY00?oc=5",
     "feed": "News - Taiwan and Korea",
-    "nid": "N57"
+    "nid": "N41"
+   },
+   "N48": {
+    "title": "Why Borrowing Is More Expensive Around The World Heading Into 2027 - Forbes Middle East",
+    "summary": "",
+    "source": "Forbes Middle East",
+    "date": "2026-12-30",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOWcwTDZhVkxqQ3JIbDhJdVRPQ3J1S253UkdjalpHVmRNeUIzMnVOZ3FMblZVQ2NKWElxOFM1SFdGTkR4MXNlbnl5QWpfSUx1bERGWHdRUjBrRlZwWFpqaEFzM2E4OGdWUU1aQUl6V3lwN0YyU3hCMGkyTERiSHlfUlNPQTZXU2ViXy10NldPQXdIQ1ZsbXk3Q1RiMnZ1ZkhmUG5Nb2dZUEN5WFk2QlR4QTd6bTI5QnN5YmEwZ2VXaw?",
+    "feed": "News - global rates and bonds",
+    "nid": "N48"
+   },
+   "N49": {
+    "title": "Why Institutional Money Is Rotating Into European Value Stocks Like Santander and TotalEnergies - Yahoo Finance",
+    "summary": "",
+    "source": "Yahoo Finance",
+    "date": "2026-12-28",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTTFyNXQ1YUpGUUlzdTExcDBiYnEycXZpTjJMLWRUOGhFSWJzc084UmlrZW9QWFZUSGZJUi1tSEllNVpHNmxkaDhXdU94LTZkX3VyMkxGUGVLUWdNemJESEgwalVNNzMxcTBwSng1X3NjY3pyNWZTczN2dkdFZDB1VFViT3VyMzJ2SXZsV1VPUFNoM1Vib3M0TEtOU0pNQ21UVHZHTHZ3MVNvdw?oc=5",
+    "feed": "News - style rotation",
+    "nid": "N49"
    },
    "N64": {
-    "title": "Value ETF Beats Growth in 2026: What Lies Ahead in 2027? - Yahoo Finance",
-    "summary": "Value ETF Beats Growth in 2026: What Lies Ahead in 2027?    Yahoo Finance",
-    "source": "Yahoo Finance",
-    "date": "2026-12-21",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUlVCcS1USHpqcXZQTFhlWkRNbFo0Mks0Mm53cHM5RmxhcWg0VXlyN0thNWpjZTZMVTVOM1g2em1HWko2dVkxazhTNndFOW9xZ0FDTUxZSWZvdWZ6OXR2Q3N2NGNyV2pTQmpaNTNSRTZwN2hmOXZfWGNLQTkyT1E3ZGo5b0pSVzhfRmk3cnZCa1JlZElwbEFV?oc=5",
-    "feed": "News - style rotation",
+    "title": "China’s central bank flags bond-market risks after yields slide - The Business Times",
+    "summary": "",
+    "source": "The Business Times",
+    "date": "2026-12-26",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVUI1M1BZLVVETFQyZlhObFJEcnFiX213a3VvSkwwQzZlNTVWaUJmX1ZJSWRGOHFzY2gzblVyYVRlbEtSeWJkYzBtMzlsc1B5ZGRtYk9rRFpzdnJUckxTNG9FVHR0aVllQ0dwVWQwLVpYaFVCckc1SkRvRXJBYXBPYndybm1jRnZUSW9sV3ZzalpFRVVHUlZFUzRYYi1TTGJ2Q0p5QndIMDZ6RGRQN3c?oc=5",
+    "feed": "News - global rates and bonds",
     "nid": "N64"
    }
   }

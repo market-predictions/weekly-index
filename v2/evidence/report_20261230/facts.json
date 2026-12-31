@@ -1,0 +1,1440 @@
+{
+ "report_date": "2026-12-30",
+ "data_through": "2026-12-30",
+ "track_record_start": "2026-12-09",
+ "benchmark": {
+  "label": "100% VWCE (FTSE All-World)",
+  "weights": {
+   "VWCE": 1.0
+  }
+ },
+ "portfolio": {
+  "value_eur": 102312.9,
+  "value_before_trades_eur": 102312.9,
+  "cash_eur": 3266.29,
+  "cash_pct": 3.2,
+  "week_return_pct": 1.23,
+  "since_start_return_pct": 2.41,
+  "benchmark_week_return_pct": 1.63,
+  "benchmark_since_start_return_pct": 3.57,
+  "difference_vs_benchmark_pts": -1.15,
+  "n_positions": 6,
+  "start_value_eur": 99903.37
+ },
+ "regime": {
+  "state": "risk_on",
+  "breadth_pct": 73.9,
+  "world_equity_trend": "up",
+  "breadth_threshold_pct": 40,
+  "n_ranked": 23
+ },
+ "attribution": {
+  "since_start": {
+   "from": "2026-12-09",
+   "to": "2026-12-30",
+   "gap_pts": -1.15,
+   "benchmark_return_pct": 3.57,
+   "items": [
+    {
+     "id": "QDV5",
+     "name": "iShares MSCI India UCITS ETF Acc",
+     "pts": -0.49,
+     "own_return_pct": -2.19,
+     "start_weight_pct": 8.0
+    },
+    {
+     "id": "XDUK",
+     "name": "Xtrackers FTSE 100 UCITS ETF 1C",
+     "pts": -0.29,
+     "own_return_pct": -0.14,
+     "start_weight_pct": 8.0
+    },
+    {
+     "id": "XSMI",
+     "name": "Xtrackers Switzerland UCITS ETF 1D",
+     "pts": -0.2,
+     "own_return_pct": 0.99,
+     "start_weight_pct": 7.9
+    },
+    {
+     "id": "CASH",
+     "name": "Cash",
+     "pts": -0.13,
+     "own_return_pct": 0.0,
+     "start_weight_pct": 3.3
+    },
+    {
+     "id": "XDEW",
+     "name": "Xtrackers S&P 500 Equal Weight UCITS ETF 1C",
+     "pts": -0.07,
+     "own_return_pct": 2.71,
+     "start_weight_pct": 8.0
+    },
+    {
+     "id": "IQQ0",
+     "name": "iShares Edge MSCI World Minimum Volatility UCITS ETF",
+     "pts": -0.02,
+     "own_return_pct": 3.45,
+     "start_weight_pct": 8.0
+    },
+    {
+     "id": "VWCE",
+     "name": "Vanguard FTSE All-World UCITS ETF Acc",
+     "pts": 0.0,
+     "own_return_pct": 3.57,
+     "start_weight_pct": 56.9
+    }
+   ],
+   "residual_pts": 0.05
+  },
+  "week": {
+   "from": "2026-12-23",
+   "to": "2026-12-30",
+   "gap_pts": -0.4,
+   "benchmark_return_pct": 1.63,
+   "items": [
+    {
+     "id": "QDV5",
+     "name": "iShares MSCI India UCITS ETF Acc",
+     "pts": -0.26,
+     "own_return_pct": -1.64,
+     "start_weight_pct": 7.9
+    },
+    {
+     "id": "XSMI",
+     "name": "Xtrackers Switzerland UCITS ETF 1D",
+     "pts": -0.08,
+     "own_return_pct": 0.65,
+     "start_weight_pct": 7.8
+    },
+    {
+     "id": "XDUK",
+     "name": "Xtrackers FTSE 100 UCITS ETF 1C",
+     "pts": -0.07,
+     "own_return_pct": 0.78,
+     "start_weight_pct": 7.8
+    },
+    {
+     "id": "CASH",
+     "name": "Cash",
+     "pts": -0.05,
+     "own_return_pct": 0.0,
+     "start_weight_pct": 3.2
+    },
+    {
+     "id": "VWCE",
+     "name": "Vanguard FTSE All-World UCITS ETF Acc",
+     "pts": 0.0,
+     "own_return_pct": 1.63,
+     "start_weight_pct": 57.3
+    },
+    {
+     "id": "XDEW",
+     "name": "Xtrackers S&P 500 Equal Weight UCITS ETF 1C",
+     "pts": 0.02,
+     "own_return_pct": 1.93,
+     "start_weight_pct": 7.9
+    },
+    {
+     "id": "IQQ0",
+     "name": "iShares Edge MSCI World Minimum Volatility UCITS ETF",
+     "pts": 0.03,
+     "own_return_pct": 1.99,
+     "start_weight_pct": 8.0
+    }
+   ],
+   "residual_pts": 0.01
+  }
+ },
+ "trades": [],
+ "deferred": [],
+ "decision_notes": [],
+ "positions": [
+  {
+   "id": "VWCE",
+   "name": "Vanguard FTSE All-World UCITS ETF Acc",
+   "role": "core",
+   "shares": 340,
+   "price_eur": 173.14,
+   "value_eur": 58867.6,
+   "weight_pct": 57.5,
+   "week_return_pct": 1.63,
+   "return_3m_pct": 2.21,
+   "trend": "up",
+   "rank": null,
+   "score": null
+  },
+  {
+   "id": "IQQ0",
+   "name": "iShares Edge MSCI World Minimum Volatility UCITS ETF",
+   "role": "satellite",
+   "shares": 108,
+   "price_eur": 76.44,
+   "value_eur": 8255.52,
+   "weight_pct": 8.1,
+   "week_return_pct": 1.99,
+   "return_3m_pct": 14.72,
+   "trend": "up",
+   "rank": 2,
+   "score": 89
+  },
+  {
+   "id": "XDEW",
+   "name": "Xtrackers S&P 500 Equal Weight UCITS ETF 1C",
+   "role": "satellite",
+   "shares": 71,
+   "price_eur": 115.04,
+   "value_eur": 8167.84,
+   "weight_pct": 8.0,
+   "week_return_pct": 1.93,
+   "return_3m_pct": 11.8,
+   "trend": "up",
+   "rank": 1,
+   "score": 89
+  },
+  {
+   "id": "XDUK",
+   "name": "Xtrackers FTSE 100 UCITS ETF 1C",
+   "role": "satellite",
+   "shares": 374,
+   "price_eur": 21.34,
+   "value_eur": 7979.29,
+   "weight_pct": 7.8,
+   "week_return_pct": 0.78,
+   "return_3m_pct": 6.01,
+   "trend": "up",
+   "rank": 4,
+   "score": 70
+  },
+  {
+   "id": "XSMI",
+   "name": "Xtrackers Switzerland UCITS ETF 1D",
+   "role": "satellite",
+   "shares": 47,
+   "price_eur": 169.4,
+   "value_eur": 7961.8,
+   "weight_pct": 7.8,
+   "week_return_pct": 0.65,
+   "return_3m_pct": 11.17,
+   "trend": "up",
+   "rank": 11,
+   "score": 55
+  },
+  {
+   "id": "QDV5",
+   "name": "iShares MSCI India UCITS ETF Acc",
+   "role": "satellite",
+   "shares": 911,
+   "price_eur": 8.58,
+   "value_eur": 7814.56,
+   "weight_pct": 7.6,
+   "week_return_pct": -1.64,
+   "return_3m_pct": 17.31,
+   "trend": "up",
+   "rank": 6,
+   "score": 67
+  }
+ ],
+ "scan_top10": [
+  {
+   "rank": 1,
+   "id": "XDEW",
+   "name": "Xtrackers S&P 500 Equal Weight UCITS ETF 1C",
+   "score": 89,
+   "return_3m_pct": 11.8,
+   "return_6m_pct": 10.2,
+   "return_12m_pct": 26.4,
+   "trend": "up",
+   "held": true,
+   "new_in_top10": false
+  },
+  {
+   "rank": 2,
+   "id": "IQQ0",
+   "name": "iShares Edge MSCI World Minimum Volatility UCITS ETF",
+   "score": 89,
+   "return_3m_pct": 14.7,
+   "return_6m_pct": 16.7,
+   "return_12m_pct": 21.9,
+   "trend": "up",
+   "held": true,
+   "new_in_top10": false
+  },
+  {
+   "rank": 3,
+   "id": "IS3Q",
+   "name": "iShares Edge MSCI World Quality Factor UCITS ETF",
+   "score": 73,
+   "return_3m_pct": 4.7,
+   "return_6m_pct": 7.0,
+   "return_12m_pct": 20.6,
+   "trend": "up",
+   "held": false,
+   "new_in_top10": false
+  },
+  {
+   "rank": 4,
+   "id": "XDUK",
+   "name": "Xtrackers FTSE 100 UCITS ETF 1C",
+   "score": 70,
+   "return_3m_pct": 6.0,
+   "return_6m_pct": 6.7,
+   "return_12m_pct": 18.7,
+   "trend": "up",
+   "held": true,
+   "new_in_top10": false
+  },
+  {
+   "rank": 5,
+   "id": "SXR8",
+   "name": "iShares Core S&P 500 UCITS ETF Acc",
+   "score": 68,
+   "return_3m_pct": 3.6,
+   "return_6m_pct": 7.3,
+   "return_12m_pct": 20.1,
+   "trend": "up",
+   "held": false,
+   "new_in_top10": false
+  },
+  {
+   "rank": 6,
+   "id": "QDV5",
+   "name": "iShares MSCI India UCITS ETF Acc",
+   "score": 67,
+   "return_3m_pct": 17.3,
+   "return_6m_pct": 10.9,
+   "return_12m_pct": 3.7,
+   "trend": "up",
+   "held": true,
+   "new_in_top10": false
+  },
+  {
+   "rank": 7,
+   "id": "IUSN",
+   "name": "iShares MSCI World Small Cap UCITS ETF Acc",
+   "score": 62,
+   "return_3m_pct": 5.3,
+   "return_6m_pct": 2.7,
+   "return_12m_pct": 21.1,
+   "trend": "up",
+   "held": false,
+   "new_in_top10": false
+  },
+  {
+   "rank": 8,
+   "id": "IS3S",
+   "name": "iShares Edge MSCI World Value Factor UCITS ETF",
+   "score": 61,
+   "return_3m_pct": -0.6,
+   "return_6m_pct": 3.7,
+   "return_12m_pct": 38.3,
+   "trend": "up",
+   "held": false,
+   "new_in_top10": true
+  },
+  {
+   "rank": 9,
+   "id": "EUNK",
+   "name": "iShares Core MSCI Europe UCITS ETF Acc",
+   "score": 56,
+   "return_3m_pct": 4.2,
+   "return_6m_pct": 3.9,
+   "return_12m_pct": 15.9,
+   "trend": "up",
+   "held": false,
+   "new_in_top10": true
+  },
+  {
+   "rank": 10,
+   "id": "IAEX",
+   "name": "iShares AEX UCITS ETF",
+   "score": 55,
+   "return_3m_pct": 2.7,
+   "return_6m_pct": 5.8,
+   "return_12m_pct": 16.6,
+   "trend": "up",
+   "held": false,
+   "new_in_top10": false
+  }
+ ],
+ "scan_bottom5": [
+  {
+   "rank": 19,
+   "id": "SXRT",
+   "name": "iShares Core EURO STOXX 50 UCITS ETF Acc",
+   "score": 29,
+   "return_3m_pct": 0.3,
+   "return_6m_pct": -0.2,
+   "return_12m_pct": 11.7,
+   "trend": "up",
+   "held": false
+  },
+  {
+   "rank": 20,
+   "id": "ICGA",
+   "name": "iShares MSCI China UCITS ETF Acc",
+   "score": 20,
+   "return_3m_pct": -1.4,
+   "return_6m_pct": 1.1,
+   "return_12m_pct": -11.9,
+   "trend": "down",
+   "held": false
+  },
+  {
+   "rank": 21,
+   "id": "EMIM",
+   "name": "iShares Core MSCI EM IMI UCITS ETF Acc",
+   "score": 17,
+   "return_3m_pct": -7.8,
+   "return_6m_pct": -8.0,
+   "return_12m_pct": 13.8,
+   "trend": "down",
+   "held": false
+  },
+  {
+   "rank": 22,
+   "id": "IS3R",
+   "name": "iShares Edge MSCI World Momentum Factor UCITS ETF",
+   "score": 17,
+   "return_3m_pct": -8.1,
+   "return_6m_pct": -7.4,
+   "return_12m_pct": 14.9,
+   "trend": "down",
+   "held": false
+  },
+  {
+   "rank": 23,
+   "id": "IQQB",
+   "name": "iShares MSCI Brazil UCITS ETF (Dist)",
+   "score": 14,
+   "return_3m_pct": -7.9,
+   "return_6m_pct": -3.5,
+   "return_12m_pct": 6.9,
+   "trend": "down",
+   "held": false
+  }
+ ],
+ "market": [
+  {
+   "id": "VWCE",
+   "label_en": "World (FTSE All-World)",
+   "label_nl": "Wereld (FTSE All-World)",
+   "week_pct": 1.63,
+   "return_3m_pct": 2.0,
+   "return_12m_pct": 19.1
+  },
+  {
+   "id": "SXR8",
+   "label_en": "US: S&P 500",
+   "label_nl": "VS: S&P 500",
+   "week_pct": 1.78,
+   "return_3m_pct": 3.2,
+   "return_12m_pct": 20.1
+  },
+  {
+   "id": "SXRV",
+   "label_en": "US: Nasdaq-100",
+   "label_nl": "VS: Nasdaq-100",
+   "week_pct": 1.64,
+   "return_3m_pct": -2.1,
+   "return_12m_pct": 21.7
+  },
+  {
+   "id": "EUNK",
+   "label_en": "Europe: MSCI Europe",
+   "label_nl": "Europa: MSCI Europe",
+   "week_pct": 0.82,
+   "return_3m_pct": 4.9,
+   "return_12m_pct": 15.2
+  },
+  {
+   "id": "IAEX",
+   "label_en": "Netherlands: AEX",
+   "label_nl": "Nederland: AEX",
+   "week_pct": 1.22,
+   "return_3m_pct": 2.7,
+   "return_12m_pct": 20.6
+  },
+  {
+   "id": "IJPA",
+   "label_en": "Japan: MSCI Japan",
+   "label_nl": "Japan: MSCI Japan",
+   "week_pct": 1.61,
+   "return_3m_pct": -1.0,
+   "return_12m_pct": 24.9
+  },
+  {
+   "id": "EMIM",
+   "label_en": "Emerging markets: MSCI EM",
+   "label_nl": "Opkomende markten: MSCI EM",
+   "week_pct": 0.79,
+   "return_3m_pct": -7.8,
+   "return_12m_pct": 15.9
+  }
+ ],
+ "macro": {
+  "ecb_deposit_rate": {
+   "label_en": "ECB deposit rate",
+   "label_nl": "ECB-depositorente",
+   "unit": "%",
+   "source": "ecb",
+   "series": "FM/D.U2.EUR.4F.KR.DFR.LEV",
+   "date": "2026-12-30",
+   "value": 2.75,
+   "value_1m_ago": 2.5,
+   "value_1y_ago": 2.0,
+   "value_3m_ago": 2.5,
+   "stale": false,
+   "available": true
+  },
+  "fed_funds_effective": {
+   "label_en": "US federal funds rate (effective)",
+   "label_nl": "Amerikaanse federal funds-rente (effectief)",
+   "unit": "%",
+   "source": "nyfed",
+   "series": "effr",
+   "date": "2026-12-29",
+   "value": 4.14,
+   "value_1m_ago": 3.88,
+   "value_1y_ago": 3.64,
+   "value_3m_ago": 3.88,
+   "stale": false,
+   "available": true
+  },
+  "euro_10y_yield": {
+   "label_en": "Euro area 10y government yield (AAA)",
+   "label_nl": "Rente 10-jaars staatsobligaties eurozone (AAA)",
+   "unit": "%",
+   "source": "ecb",
+   "series": "YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y",
+   "date": "2026-12-29",
+   "value": 3.338,
+   "value_1m_ago": 3.3051,
+   "value_1y_ago": 2.9225,
+   "value_3m_ago": 3.464,
+   "stale": false,
+   "available": true
+  },
+  "eurusd": {
+   "label_en": "EUR/USD",
+   "label_nl": "EUR/USD",
+   "unit": "",
+   "source": "ecb",
+   "series": "EXR/D.USD.EUR.SP00.A",
+   "date": "2026-12-30",
+   "value": 1.0597,
+   "value_1m_ago": 1.0894,
+   "value_1y_ago": 1.1757,
+   "value_3m_ago": 1.1225,
+   "stale": false,
+   "available": true
+  },
+  "euro_inflation": {
+   "label_en": "Euro area inflation (HICP, y/y)",
+   "label_nl": "Inflatie eurozone (HICP, j/j)",
+   "unit": "%",
+   "source": "eurostat",
+   "series": "prc_hicp_minr:geo=EA,coicop18=TOTAL,unit=RCH_A",
+   "date": "2026-11-01",
+   "value": 3.7,
+   "value_1m_ago": 4.0,
+   "value_1y_ago": 2.1,
+   "value_3m_ago": 3.2,
+   "stale": false,
+   "available": true
+  }
+ },
+ "chart": [
+  {
+   "date": "2026-12-09",
+   "portfolio_index": 100.0,
+   "benchmark_index": 100.0
+  },
+  {
+   "date": "2026-12-16",
+   "portfolio_index": 97.14,
+   "benchmark_index": 96.71
+  },
+  {
+   "date": "2026-12-23",
+   "portfolio_index": 101.17,
+   "benchmark_index": 101.9
+  },
+  {
+   "date": "2026-12-30",
+   "portfolio_index": 102.41,
+   "benchmark_index": 103.57
+  }
+ ],
+ "rules": {
+  "satellites": {
+   "risk_on": 5,
+   "risk_off": 3
+  },
+  "satellite_weight_pct": 8.0,
+  "max_changes_per_week": 2,
+  "replacement_margin_pts": 25,
+  "cash_target_pct": 3.0,
+  "cost_bps": 10
+ },
+ "price_checks": {
+  "IQQ0": "verified",
+  "QDV5": "verified",
+  "VWCE": "verified",
+  "XDEW": "verified",
+  "XDUK": "verified",
+  "XSMI": "verified"
+ },
+ "theses": {
+  "available": true,
+  "source": "ai:claude-opus",
+  "problems": [
+   "market data missing: rate_US, rate_XM, rate_GB, rate_JP, rate_CH, rate_CN, rate_BR, rate_AU",
+   "news feeds skipped: News - euro area and Germany: HTTPError"
+  ],
+  "regime": {
+   "key": "risk_on_dollar_strong",
+   "label_en": "Risk on, strong dollar",
+   "label_nl": "Risicobereid, sterke dollar"
+  },
+  "view_date": "2026-12-30",
+  "worldview": [
+   {
+    "type": "monetary",
+    "now": "The effective federal funds rate rose to 4.14 from 3.88 a month ago (D09) and the ECB deposit rate to 2.75 from 2.5 (D08). The US ten-year yield is 5.056, up from 4.92 a month ago (D15). News links weaker stocks to rising bond yields (N32) and describes dearer borrowing around the world (N48). This weighs on long-duration growth and on indebted companies, and helps cash-rich companies and European banks.",
+    "priced": "Much is known: the US ten-year yield is still below the 5.29 of three months ago (D15), and the Nasdaq-100 has already lagged with -2.1 over three months (D03). The Fed minutes (N01) are out, but the input gives no content, so their tone is an open risk.",
+    "breaks_if": "The US ten-year yield falls back below 4.92, or central banks signal that the tightening is over.",
+    "evidence": [
+     "D08",
+     "D09",
+     "D15",
+     "D03",
+     "N01",
+     "N32",
+     "N48"
+    ],
+    "title_en": "Central banks are tightening again and borrowing costs keep rising",
+    "title_nl": "Centrale banken verkrappen weer en lenen wordt wereldwijd duurder"
+   },
+   {
+    "type": "currency",
+    "now": "EUR/USD fell to 1.0597 from 1.0894 a month ago (D11). The dollar gained 7.2 percent against the euro over three months (D19). The renminbi, rupee and won also rose against the euro (D23, D24, D25), while the real and the Australian dollar slipped over three months (D26, D27).",
+    "priced": "The dollar already stands 7.4 percent above its 200-day average against the euro (D19), so a good part of the rate gap is priced. Part of the recent demand was a safe-haven bid after the strike on Cuba (N28), and that bid is reported to be fading (N12).",
+    "breaks_if": "EUR/USD climbs back above 1.0894, for example because the ECB sounds stricter than the Fed.",
+    "evidence": [
+     "D11",
+     "D19",
+     "D23",
+     "D24",
+     "D25",
+     "D26",
+     "D27",
+     "N12",
+     "N28"
+    ],
+    "title_en": "The strong dollar lifts American shares for euro investors",
+    "title_nl": "De sterke dollar stuwt Amerikaanse aandelen voor eurobeleggers"
+   },
+   {
+    "type": "technology",
+    "now": "A sweeping US export-control bill became law and Asian chip stocks slid (N25). Chipmaker weakness also weighed on US stocks (N32). Commentators warn that Korea and Taiwan would be hit hardest if AI enthusiasm breaks (N09), although Asian shares rebounded afterwards (N41).",
+    "priced": "The Taiwan tracker is down 19.5 percent and the Korea tracker 19.2 percent over three months, after very large gains over twelve months. Much of the bad news is therefore in prices and sharp rebounds are possible, but the longer-term gains leave room for more profit-taking.",
+    "breaks_if": "The export rules are softened or broadly exempted, or chipmakers raise their outlook convincingly in the coming earnings season.",
+    "evidence": [
+     "N25",
+     "N32",
+     "N09",
+     "N41",
+     "D07"
+    ],
+    "title_en": "Chip export curbs and AI doubts hit Taiwan and Korea",
+    "title_nl": "Chipbeperkingen en twijfel over AI raken Taiwan en Korea"
+   },
+   {
+    "type": "fiscal",
+    "now": "China plans to speed up fiscal spending in 2027 (N23) and the trade truce with the US was extended by six months (N13). At the same time the bond market signals a very weak economy (N07) and the central bank warns about bond-market risks after the slide in yields (N64).",
+    "priced": "The China tracker is down 11.9 percent over twelve months, so expectations are low, while the renminbi has already gained 16.5 percent against the euro (D23). The truce is known; actual spending is not yet visible in the inputs.",
+    "breaks_if": "Concrete and large demand support arrives and Chinese shares start to beat world equities, or the truce collapses.",
+    "evidence": [
+     "N23",
+     "N13",
+     "N07",
+     "N64",
+     "D23"
+    ],
+    "title_en": "China promises faster spending while its economy remains weak",
+    "title_nl": "China belooft sneller te besteden, maar de economie blijft zwak"
+   },
+   {
+    "type": "style",
+    "now": "Over three months the minimum volatility tracker gained 14.7 percent and the equal-weight S&P 500 tracker 11.8 percent, while the momentum tracker lost 8.1 percent. News points to institutional money moving into European value stocks (N49) and to strong small-cap value in 2026 (N17).",
+    "priced": "The move is well advanced: minimum volatility stands 13.8 percent above its 200-day average. Volatility has dropped to 16.82 from 21.96 a month ago (D14), which reduces the need for defensive shares and makes a pause likely.",
+    "breaks_if": "Chip and momentum shares take back the lead while volatility stays low.",
+    "evidence": [
+     "N49",
+     "N17",
+     "D14",
+     "D03"
+    ],
+    "title_en": "Market leadership is moving from momentum to steadier shares",
+    "title_nl": "Het leiderschap verschuift van momentum naar stabielere aandelen"
+   }
+  ],
+  "min_probability_pct": 52,
+  "score_horizon_weeks": 4,
+  "open": [
+   {
+    "id": "T001",
+    "instrument": "SXR8",
+    "name": "iShares Core S&P 500 UCITS ETF Acc",
+    "ref": "VWCE",
+    "direction": "up",
+    "title_en": "The S&P 500 beats world equities thanks to a strong dollar",
+    "title_nl": "De S&P 500 verslaat de wereldindex dankzij een sterke dollar",
+    "probability_pct": 56,
+    "horizon": "3m",
+    "stage": "active",
+    "created": "2026-12-23",
+    "note": null,
+    "review": "2027-03-24"
+   },
+   {
+    "id": "T003",
+    "instrument": "IS3Q",
+    "name": "iShares Edge MSCI World Quality Factor UCITS ETF",
+    "ref": "VWCE",
+    "direction": "up",
+    "title_en": "Quality shares beat the world index as borrowing becomes more expensive",
+    "title_nl": "Kwaliteitsaandelen verslaan de wereldindex nu lenen duurder wordt",
+    "probability_pct": 54,
+    "horizon": "3m",
+    "stage": "active",
+    "created": "2026-12-30",
+    "note": null,
+    "review": "2027-03-31"
+   },
+   {
+    "id": "T004",
+    "instrument": "EUNK",
+    "name": "iShares Core MSCI Europe UCITS ETF Acc",
+    "ref": "VWCE",
+    "direction": "up",
+    "title_en": "European shares beat the world index as chip shares struggle",
+    "title_nl": "Europese aandelen verslaan de wereldindex nu chipaandelen het moeilijk hebben",
+    "probability_pct": 48,
+    "horizon": "3m",
+    "stage": "rejected",
+    "created": "2026-12-30",
+    "note": null,
+    "review": "2027-03-31"
+   }
+  ],
+  "top": [
+   {
+    "id": "SXR8",
+    "probability_pct": 56,
+    "ref": "VWCE"
+   },
+   {
+    "id": "IS3Q",
+    "probability_pct": 56,
+    "ref": "VWCE"
+   },
+   {
+    "id": "XDEW",
+    "probability_pct": 54,
+    "ref": "VWCE"
+   }
+  ],
+  "bottom": [
+   {
+    "id": "IQQB",
+    "probability_pct": 41,
+    "ref": "VWCE"
+   },
+   {
+    "id": "IS3R",
+    "probability_pct": 43,
+    "ref": "VWCE"
+   },
+   {
+    "id": "DBX8",
+    "probability_pct": 43,
+    "ref": "VWCE"
+   }
+  ],
+  "scores_all": [
+   {
+    "id": "SXR8",
+    "name": "iShares Core S&P 500 UCITS ETF Acc",
+    "ref": "VWCE",
+    "probability_pct": 56,
+    "return_12m_pct": 20.1,
+    "held": false
+   },
+   {
+    "id": "IS3Q",
+    "name": "iShares Edge MSCI World Quality Factor UCITS ETF",
+    "ref": "VWCE",
+    "probability_pct": 56,
+    "return_12m_pct": 20.6,
+    "held": false
+   },
+   {
+    "id": "XDEW",
+    "name": "Xtrackers S&P 500 Equal Weight UCITS ETF 1C",
+    "ref": "VWCE",
+    "probability_pct": 54,
+    "return_12m_pct": 26.4,
+    "held": true
+   },
+   {
+    "id": "QDV5",
+    "name": "iShares MSCI India UCITS ETF Acc",
+    "ref": "VWCE",
+    "probability_pct": 52,
+    "return_12m_pct": 3.7,
+    "held": true
+   },
+   {
+    "id": "EUNK",
+    "name": "iShares Core MSCI Europe UCITS ETF Acc",
+    "ref": "VWCE",
+    "probability_pct": 51,
+    "return_12m_pct": 15.9,
+    "held": false
+   },
+   {
+    "id": "XSMI",
+    "name": "Xtrackers Switzerland UCITS ETF 1D",
+    "ref": "VWCE",
+    "probability_pct": 51,
+    "return_12m_pct": 15.3,
+    "held": true
+   },
+   {
+    "id": "XDUK",
+    "name": "Xtrackers FTSE 100 UCITS ETF 1C",
+    "ref": "VWCE",
+    "probability_pct": 51,
+    "return_12m_pct": 18.7,
+    "held": true
+   },
+   {
+    "id": "IS3S",
+    "name": "iShares Edge MSCI World Value Factor UCITS ETF",
+    "ref": "VWCE",
+    "probability_pct": 51,
+    "return_12m_pct": 38.3,
+    "held": false
+   },
+   {
+    "id": "IQQ0",
+    "name": "iShares Edge MSCI World Minimum Volatility UCITS ETF",
+    "ref": "VWCE",
+    "probability_pct": 51,
+    "return_12m_pct": 21.9,
+    "held": true
+   },
+   {
+    "id": "IUSN",
+    "name": "iShares MSCI World Small Cap UCITS ETF Acc",
+    "ref": "VWCE",
+    "probability_pct": 49,
+    "return_12m_pct": 21.1,
+    "held": false
+   },
+   {
+    "id": "EXS1",
+    "name": "iShares Core DAX UCITS ETF (DE)",
+    "ref": "VWCE",
+    "probability_pct": 48,
+    "return_12m_pct": 7.8,
+    "held": false
+   },
+   {
+    "id": "IJPA",
+    "name": "iShares Core MSCI Japan IMI UCITS ETF Acc",
+    "ref": "VWCE",
+    "probability_pct": 48,
+    "return_12m_pct": 24.7,
+    "held": false
+   },
+   {
+    "id": "SXRV",
+    "name": "iShares Nasdaq 100 UCITS ETF Acc",
+    "ref": "VWCE",
+    "probability_pct": 47,
+    "return_12m_pct": 23.0,
+    "held": false
+   },
+   {
+    "id": "ZPRR",
+    "name": "SPDR Russell 2000 US Small Cap UCITS ETF",
+    "ref": "VWCE",
+    "probability_pct": 47,
+    "return_12m_pct": 19.3,
+    "held": false
+   },
+   {
+    "id": "SXRT",
+    "name": "iShares Core EURO STOXX 50 UCITS ETF Acc",
+    "ref": "VWCE",
+    "probability_pct": 47,
+    "return_12m_pct": 11.7,
+    "held": false
+   },
+   {
+    "id": "IAEX",
+    "name": "iShares AEX UCITS ETF",
+    "ref": "VWCE",
+    "probability_pct": 47,
+    "return_12m_pct": 16.6,
+    "held": false
+   },
+   {
+    "id": "SXR1",
+    "name": "iShares Core MSCI Pacific ex Japan UCITS ETF",
+    "ref": "VWCE",
+    "probability_pct": 44,
+    "return_12m_pct": 15.8,
+    "held": false
+   },
+   {
+    "id": "EMIM",
+    "name": "iShares Core MSCI EM IMI UCITS ETF Acc",
+    "ref": "VWCE",
+    "probability_pct": 43,
+    "return_12m_pct": 13.8,
+    "held": false
+   },
+   {
+    "id": "ICGA",
+    "name": "iShares MSCI China UCITS ETF Acc",
+    "ref": "VWCE",
+    "probability_pct": 43,
+    "return_12m_pct": -11.9,
+    "held": false
+   },
+   {
+    "id": "DBX5",
+    "name": "Xtrackers MSCI Taiwan UCITS ETF 1C",
+    "ref": "VWCE",
+    "probability_pct": 43,
+    "return_12m_pct": 57.7,
+    "held": false
+   },
+   {
+    "id": "DBX8",
+    "name": "Xtrackers MSCI Korea UCITS ETF 1C",
+    "ref": "VWCE",
+    "probability_pct": 43,
+    "return_12m_pct": 77.2,
+    "held": false
+   },
+   {
+    "id": "IS3R",
+    "name": "iShares Edge MSCI World Momentum Factor UCITS ETF",
+    "ref": "VWCE",
+    "probability_pct": 43,
+    "return_12m_pct": 14.9,
+    "held": false
+   },
+   {
+    "id": "IQQB",
+    "name": "iShares MSCI Brazil UCITS ETF (Dist)",
+    "ref": "VWCE",
+    "probability_pct": 41,
+    "return_12m_pct": 6.9,
+    "held": false
+   }
+  ],
+  "new_this_week": 1,
+  "rejected_this_week": 1,
+  "score": {
+   "closed": 0,
+   "hits": 0,
+   "brier": null,
+   "brier_naive": null,
+   "rejected_closed": 0,
+   "rejected_hits": 0,
+   "start": "2026-12-23",
+   "verdict_after_weeks": 52
+  },
+  "cross_section": {
+   "weeks": 0,
+   "ic_claude": null,
+   "ic_momentum": null,
+   "claude_coef_pts": null,
+   "claude_coef_t": null,
+   "top_minus_bottom_pts": null
+  },
+  "shadow": {
+   "since": "2026-12-23",
+   "shadow_pct": 1.78,
+   "claude_top_pct": 1.57,
+   "momentum_top_pct": 2.07,
+   "benchmark_pct": 1.63,
+   "n_active": 2,
+   "top_n": 5
+  },
+  "cards": [
+   {
+    "id": "T001",
+    "status": "active",
+    "instrument": "SXR8",
+    "name": "iShares Core S&P 500 UCITS ETF Acc",
+    "ref": "VWCE",
+    "direction": "up",
+    "horizon": "3m",
+    "probability": 0.555,
+    "probability_analyst": 0.57,
+    "probability_redteam": 0.54,
+    "title_en": "The S&P 500 beats world equities thanks to a strong dollar",
+    "title_nl": "De S&P 500 verslaat de wereldindex dankzij een sterke dollar",
+    "driver_type": "currency",
+    "trigger": "The effective fed funds rate rose to 4.14 from 3.88 in a month (D09), while new US chip export controls hit Asian shares (N09, N25).",
+    "chain": [
+     {
+      "step": "The Fed tightens from a higher level than the ECB",
+      "mechanism": "Short-term rates of 4.14 in the US against 2.75 in the euro area make dollar cash more attractive and support the dollar against the euro.",
+      "precedent": "In 2022 faster Fed tightening went together with a strong dollar against the euro."
+     },
+     {
+      "step": "A firm dollar raises US returns in euro",
+      "mechanism": "The S&P 500 is fully exposed to US shares, while the world index also holds other currencies that benefit less from a dollar rise.",
+      "precedent": "In 2022 the dollar cushioned US equity losses for euro investors."
+     },
+     {
+      "step": "Chip curbs weigh more on emerging Asia",
+      "mechanism": "The world index holds Taiwan, Korea and China, which the S&P 500 does not. Weakness there drags on the world index relative to the US.",
+      "precedent": "In 2018 the US-China trade conflict hurt emerging markets more than US shares."
+     }
+    ],
+    "priced_in": "Partly priced: the dollar is up 6.9% against the euro in three months (D19) and the S&P 500 beat the world index by 1.6% against 0.2% over that period (D02, D01). The chip export news is only days old.",
+    "falsified_if": [
+     "EUR/USD rises back above 1.0939",
+     "Emerging markets beat the S&P 500 in euro for several weeks in a row",
+     "The chip export curbs are withdrawn or substantially weakened"
+    ],
+    "counter_analyst": "US yields around 5.028 press on richly valued US growth shares, and China could retaliate against American chip companies. The dollar is already stretched above its 200-day average.",
+    "counter": "The S&P 500 makes up a very large part of the world index, so there is little room to differ: over three months it returned 1.6% against 0.2% (D02, D01), and over twelve months 18.4% against 17.7%. That small lead came while the dollar gained 6.9% against the euro (D19), so even a strong currency tailwind bought little. The dollar is already 6.7% above its 200-day average, and the ECB is tightening too, with its deposit rate at 2.75 from 2.5 a month ago (D08), so the rate gap is not simply widening. Last week the S&P 500 already rose 6.23% against 5.37% for the world index (D02, D01), which prices in part of the relief. A US 10-year yield of 5.028 (D15) presses on highly valued US shares, and Trump himself is reported as saying the chip bill would likely cause a trade war and drive stock prices down (N13), which would also hit US chip companies. Emerging markets have already lost 9.6% in three months (D07), so a rebound there would work against the thesis.",
+    "note": null,
+    "sources": [
+     {
+      "title": "US growth outlook brightens but risks are mounting - Deloitte",
+      "summary": "US growth outlook brightens but risks are mounting    Deloitte",
+      "source": "Deloitte",
+      "date": "2026-12-18",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPenRYbVVidzhLTkVVbXN2VHd4VjY3ZGlZWjBFa0NCQ2xPcEhneHlWZVhud3p2cUVMcWNsdkEzLTlpcmVxREZBbDBkOGFEa0wySEx4YkdoMkdzT3N6NXRnQ19waFNqM3BCdkE1bmczY1pHNVNxQkxoRnpkMk15cERnSklGLTc0ZlZvMzFxeEEtalR1UWF3R0VWNjZCWXFqMUk0VERZWHdpaHplWTdFdmlldQ?oc=5",
+      "feed": "News - United States",
+      "nid": "N02"
+     },
+     {
+      "title": "Asian shares mostly fall after US approves chip exports controls on China - Bozeman Daily Chronicle",
+      "summary": "",
+      "source": "Bozeman Daily Chronicle",
+      "date": "2026-12-22",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNbGRXNzAyNXl4S01KdktCazBYcVJlY21zRHJ5T1hOeVVoOGdEbzhUWWNfa3hQQTd5SWpOLTBEY0tYcTh2ZS1pNGFZQWpjbUVvWC0tcWtKNlp2a2JTa3hza2poYTlVMFFOX3hsTWw5blVBZGpscmpScTVOM0lQQ2dHNFJ1NDhpZVczUXpKcVp1ZTV3ODMyTlkxVUxHVm5WR0JyNXhpd3M4R2NDZnNYeWdlV0ZLTHYzMHRNb3ZEWV95VTk",
+      "feed": "News - Taiwan and Korea",
+      "nid": "N09"
+     },
+     {
+      "title": "Asia semiconductor stocks slide on fresh U.S. curbs targeting chip exports - Yahoo Finance",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "date": "2026-12-22",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTlVzbDlIekdhVm91V1hTaWJabmUxRFFEREEySFhoNE1HNU5DcHpJeWhhTjhMbHU5OFA0UlhWY3ZIc09kODhocVcyU0JMQ3kySlVVa092RExJNXd2VG9sZDlMU2V2ajJ0blVUdFVVaHByanBoRDVwTDBjQm4xU1JmcHMxVjJKWG9iZlpwai1lUVI0UEdwdjRwVERqaGhOREk?oc=5",
+      "feed": "News - Taiwan and Korea",
+      "nid": "N25"
+     },
+     {
+      "what": "Emerging markets: MSCI EM (EMIM)",
+      "week_pct": 2.39,
+      "return_3m_pct": -9.6,
+      "return_12m_pct": 16.7,
+      "did": "D07"
+     },
+     {
+      "what": "ECB deposit rate",
+      "date": "2026-12-23",
+      "value": 2.75,
+      "value_1m_ago": 2.5,
+      "value_1y_ago": 2.0,
+      "did": "D08"
+     },
+     {
+      "what": "US federal funds rate (effective)",
+      "date": "2026-12-22",
+      "value": 4.14,
+      "value_1m_ago": 3.88,
+      "value_1y_ago": 3.64,
+      "did": "D09"
+     },
+     {
+      "what": "EUR/USD",
+      "date": "2026-12-23",
+      "value": 1.0678,
+      "value_1m_ago": 1.0939,
+      "value_1y_ago": 1.1786,
+      "did": "D11"
+     },
+     {
+      "what": "US dollar vs euro (euros per unit; up = USD stronger)",
+      "latest": 0.9365,
+      "change_1m_pct": 2.4,
+      "change_3m_pct": 6.9,
+      "change_12m_pct": 10.4,
+      "vs_200d_avg_pct": 6.7,
+      "did": "D19"
+     }
+    ],
+    "created": "2026-12-23",
+    "history": [
+     [
+      "2026-12-23",
+      0.555
+     ],
+     [
+      "2026-12-30",
+      0.55
+     ]
+    ]
+   },
+   {
+    "id": "T003",
+    "status": "active",
+    "instrument": "IS3Q",
+    "name": "iShares Edge MSCI World Quality Factor UCITS ETF",
+    "ref": "VWCE",
+    "direction": "up",
+    "horizon": "3m",
+    "probability": 0.535,
+    "probability_analyst": 0.56,
+    "probability_redteam": 0.51,
+    "title_en": "Quality shares beat the world index as borrowing becomes more expensive",
+    "title_nl": "Kwaliteitsaandelen verslaan de wereldindex nu lenen duurder wordt",
+    "driver_type": "monetary",
+    "trigger": "The effective federal funds rate rose to 4.14 from 3.88 in a month (D09) and the US ten-year yield to 5.056 from 4.92 (D15), while news reports stocks under pressure from rising bond yields (N32).",
+    "chain": [
+     {
+      "step": "Central banks tighten and long-term yields rise",
+      "mechanism": "Refinancing becomes more expensive, which squeezes profits at companies with heavy debt.",
+      "precedent": "In 2022 rapid tightening hurt indebted and unprofitable companies in particular."
+     },
+     {
+      "step": "Investors pay more for strong balance sheets",
+      "mechanism": "The quality index selects companies with high returns on equity, low debt and stable profits, which depend less on outside funding.",
+      "precedent": "Quality has often held up better late in the cycle, but 2022 showed that expensive quality shares can also suffer from higher yields."
+     },
+     {
+      "step": "The regional and currency mix helps in euro",
+      "mechanism": "The index covers developed markets only and leans heavily on the US. It therefore gains from a firm dollar and has no direct holdings in the emerging markets hit by the chip curbs.",
+      "precedent": "In 2022 a strong dollar cushioned losses on American shares for euro investors."
+     }
+    ],
+    "priced_in": "Partly. The tracker gained 4.7 percent over three months against 2.0 for the world index (D01) and stands 7.7 percent above its 200-day average. The dollar has already risen 7.2 percent against the euro over three months (D19). The edge is therefore modest.",
+    "falsified_if": [
+     "EUR/USD rises back above 1.0894",
+     "The US ten-year yield falls below 4.92 while weaker, indebted companies lead the market",
+     "The quality tracker lags the world index for several weeks in a row"
+    ],
+    "counter_analyst": "The quality index also holds large technology and chip companies, so a deeper fall in AI shares would hurt it. A strong rebound in emerging markets or a weaker dollar would also favour the world index.",
+    "counter": "The rate argument cuts both ways: quality shares are relatively expensive, and a US ten-year yield at 5.056 (D15) pressures high valuations as much as weak balance sheets. The yield is also below its level of 5.29 three months ago, so the claimed tightening of long-term funding is not a clean trend. The index is built from developed-market large caps that already dominate VWCE, so there is little room to differ, and it carries large technology and chip names that suffer directly from the weakness in N32. Part of the move is already priced: the tracker gained 4.7 percent over three months and stands 7.7 percent above its 200-day average. The currency leg is stretched too, with the dollar up 7.2 percent against the euro in three months (D19), and N12 reports that the dollar's haven bid is fading while technology lifts emerging markets. If defensive leadership persists, minimum volatility or equal weight captures it better than quality.",
+    "note": null,
+    "sources": [
+     {
+      "title": "Asian chip stocks slide as Trump lets sweeping U.S. export-control bill become law without his signature - Fortune",
+      "summary": "",
+      "source": "Fortune",
+      "date": "2026-12-28",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMTFmeFRxeVd1V01yU3NFbFFBQ2FQREgzeTlvOEtSbnRWUEFKdm5xTDg3R0FMYkRLZ0lnMEVkeHU4WmV1dVc0WjBCT2R6VDhDc0hMMTZEaURfTjNCYk1FeW1qaGJUcHVWbU9YQXlaN1RXS2U5cnBfZ19QY3lIRE5QaWg3ZTUteTMx?oc=5",
+      "feed": "News - Taiwan and Korea",
+      "nid": "N25"
+     },
+     {
+      "title": "Stocks Pressured by Chipmaker Weakness and Rising Bond Yields - Nasdaq",
+      "summary": "",
+      "source": "Nasdaq",
+      "date": "2026-12-30",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2JqU0g2Nnl4aFlEVjFQUWRSbng1TWROR3dnRDd3NWNVYWJPMVZGbVpBekdNeTNiSVJzNEFjQloybWJ2OTVhc2NlUlV2SFE4UWwwX1BnNGdLVVpxekNoVzJmV3NpUGlZSEM5UmZwQzdBa0JpNEctbWcydW56bUF5YWhlc1pHdlVDZmxZcThnOERhckg0?oc=5",
+      "feed": "News - global rates and bonds",
+      "nid": "N32"
+     },
+     {
+      "title": "Why Borrowing Is More Expensive Around The World Heading Into 2027 - Forbes Middle East",
+      "summary": "",
+      "source": "Forbes Middle East",
+      "date": "2026-12-30",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOWcwTDZhVkxqQ3JIbDhJdVRPQ3J1S253UkdjalpHVmRNeUIzMnVOZ3FMblZVQ2NKWElxOFM1SFdGTkR4MXNlbnl5QWpfSUx1bERGWHdRUjBrRlZwWFpqaEFzM2E4OGdWUU1aQUl6V3lwN0YyU3hCMGkyTERiSHlfUlNPQTZXU2ViXy10NldPQXdIQ1ZsbXk3Q1RiMnZ1ZkhmUG5Nb2dZUEN5WFk2QlR4QTd6bTI5QnN5YmEwZ2VXaw?",
+      "feed": "News - global rates and bonds",
+      "nid": "N48"
+     },
+     {
+      "what": "US federal funds rate (effective)",
+      "date": "2026-12-29",
+      "value": 4.14,
+      "value_1m_ago": 3.88,
+      "value_1y_ago": 3.64,
+      "did": "D09"
+     },
+     {
+      "what": "US 10-year Treasury yield (%)",
+      "latest": 5.056,
+      "1m_ago": 4.92,
+      "3m_ago": 5.29,
+      "12m_ago": 4.13,
+      "median_12m": 4.56,
+      "did": "D15"
+     },
+     {
+      "what": "US dollar vs euro (euros per unit; up = USD stronger)",
+      "latest": 0.9437,
+      "change_1m_pct": 2.8,
+      "change_3m_pct": 7.2,
+      "change_12m_pct": 10.9,
+      "vs_200d_avg_pct": 7.4,
+      "did": "D19"
+     }
+    ],
+    "created": "2026-12-30",
+    "history": [
+     [
+      "2026-12-30",
+      0.535
+     ]
+    ]
+   },
+   {
+    "id": "T004",
+    "status": "rejected",
+    "instrument": "EUNK",
+    "name": "iShares Core MSCI Europe UCITS ETF Acc",
+    "ref": "VWCE",
+    "direction": "up",
+    "horizon": "3m",
+    "probability": 0.475,
+    "probability_analyst": 0.52,
+    "probability_redteam": 0.43,
+    "title_en": "European shares beat the world index as chip shares struggle",
+    "title_nl": "Europese aandelen verslaan de wereldindex nu chipaandelen het moeilijk hebben",
+    "driver_type": "style",
+    "trigger": "News reports institutional money rotating into European value stocks (N49), just as the new US export-control law pushes chip stocks lower (N25).",
+    "chain": [
+     {
+      "step": "Export curbs and AI doubts weigh on chip shares",
+      "mechanism": "The world index leans heavily on large technology companies, so weakness there drags on the benchmark.",
+      "precedent": "In 2022 falling technology shares pulled the world index down more than markets with many value shares."
+     },
+     {
+      "step": "Money looks for cheaper and less AI-dependent markets",
+      "mechanism": "Europe has more banks, healthcare, consumer and industrial companies and fewer large technology companies.",
+      "precedent": "In 2022 value-heavy markets held up better than growth-heavy markets while rates rose."
+     },
+     {
+      "step": "Higher ECB rates and cheaper oil support European profits",
+      "mechanism": "A deposit rate of 2.75 (D08) supports bank interest margins, while the 14.9 percent fall in Brent over three months (D16) eases costs for industry and households.",
+      "precedent": "European banks earned clearly more interest income after the ECB left negative rates in 2022."
+     }
+    ],
+    "priced_in": "Partly. Europe gained 4.9 percent over three months against 2.0 for the world index (D01, D04), but it lagged in the latest week with 0.82 against 1.63. The rotation is visible but not one-way.",
+    "falsified_if": [
+     "The dollar keeps strengthening and EUR/USD falls clearly below 1.0597",
+     "Chip shares recover and the Nasdaq-100 beats European shares for several weeks",
+     "Brent rises again and wipes out its three-month fall"
+    ],
+    "counter_analyst": "The dollar is the main risk: further dollar strength lifts the large American share of the world index in euro. Higher ECB rates can also slow the European economy, so the edge is small.",
+    "counter": "The currency leg works against this thesis: EUR/USD fell to 1.0597 from 1.0894 in a month (D11), and a firmer dollar lifts the large American part of VWCE in euro while much of Europe earns nothing from it. The Fed funds rate of 4.14 (D09) remains well above the ECB rate of 2.75 (D08), which supports the dollar further. The ECB is raising rates with inflation at 3.7 percent (D12), which threatens growth and valuations as well as helping bank margins. Momentum has already turned, with Europe up 0.82 percent in the latest week against 1.63 for the world index (D04, D01), and Europe also trails over twelve months with 15.2 against 19.1. The rotation evidence is a single headline without figures (N49), and Asian shares already rebounded from the chip curbs (N41). The current regime favours the US, momentum, quality, Japan and India, not Europe.",
+    "note": null,
+    "sources": [
+     {
+      "title": "Asian chip stocks slide as Trump lets sweeping U.S. export-control bill become law without his signature - Fortune",
+      "summary": "",
+      "source": "Fortune",
+      "date": "2026-12-28",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMTFmeFRxeVd1V01yU3NFbFFBQ2FQREgzeTlvOEtSbnRWUEFKdm5xTDg3R0FMYkRLZ0lnMEVkeHU4WmV1dVc0WjBCT2R6VDhDc0hMMTZEaURfTjNCYk1FeW1qaGJUcHVWbU9YQXlaN1RXS2U5cnBfZ19QY3lIRE5QaWg3ZTUteTMx?oc=5",
+      "feed": "News - Taiwan and Korea",
+      "nid": "N25"
+     },
+     {
+      "title": "Stocks Pressured by Chipmaker Weakness and Rising Bond Yields - Nasdaq",
+      "summary": "",
+      "source": "Nasdaq",
+      "date": "2026-12-30",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2JqU0g2Nnl4aFlEVjFQUWRSbng1TWROR3dnRDd3NWNVYWJPMVZGbVpBekdNeTNiSVJzNEFjQloybWJ2OTVhc2NlUlV2SFE4UWwwX1BnNGdLVVpxekNoVzJmV3NpUGlZSEM5UmZwQzdBa0JpNEctbWcydW56bUF5YWhlc1pHdlVDZmxZcThnOERhckg0?oc=5",
+      "feed": "News - global rates and bonds",
+      "nid": "N32"
+     },
+     {
+      "title": "Why Institutional Money Is Rotating Into European Value Stocks Like Santander and TotalEnergies - Yahoo Finance",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "date": "2026-12-28",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTTFyNXQ1YUpGUUlzdTExcDBiYnEycXZpTjJMLWRUOGhFSWJzc084UmlrZW9QWFZUSGZJUi1tSEllNVpHNmxkaDhXdU94LTZkX3VyMkxGUGVLUWdNemJESEgwalVNNzMxcTBwSng1X3NjY3pyNWZTczN2dkdFZDB1VFViT3VyMzJ2SXZsV1VPUFNoM1Vib3M0TEtOU0pNQ21UVHZHTHZ3MVNvdw?oc=5",
+      "feed": "News - style rotation",
+      "nid": "N49"
+     },
+     {
+      "what": "Europe: MSCI Europe (EUNK)",
+      "week_pct": 0.82,
+      "return_3m_pct": 4.9,
+      "return_12m_pct": 15.2,
+      "did": "D04"
+     },
+     {
+      "what": "ECB deposit rate",
+      "date": "2026-12-30",
+      "value": 2.75,
+      "value_1m_ago": 2.5,
+      "value_1y_ago": 2.0,
+      "did": "D08"
+     },
+     {
+      "what": "Brent crude oil (USD)",
+      "latest": 87.03,
+      "change_1m_pct": -9.0,
+      "change_3m_pct": -14.9,
+      "change_12m_pct": 40.6,
+      "vs_200d_avg_pct": -9.5,
+      "did": "D16"
+     }
+    ],
+    "created": "2026-12-30",
+    "history": [
+     [
+      "2026-12-30",
+      0.475
+     ]
+    ]
+   }
+  ],
+  "view_sources": [
+   {
+    "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+    "summary": "",
+    "source": "Federal Reserve",
+    "date": "2026-12-30",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+    "feed": "Federal Reserve",
+    "nid": "N01"
+   },
+   {
+    "title": "The bond market warns China's economy is in freefall and recession risk is on Wall Street's radar - Fortune",
+    "summary": "",
+    "source": "Fortune",
+    "date": "2026-12-26",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQelctRlBrZGd1LWJQVDF3UXF6Z1NyNVoxVElnWjUxVWg4UF8tc2NOVmRRWXlvSUZpeGl4WXNWaF9VRFdIMVplSDIxamJTTVROb2JEMWdzakkwS0xfWW1BNHBEaDU4ak5yRXgwWkZ1a2lhbHFVd1RuRmpvT3J4RGMtc0tfMHBqNV9KTXhhU3AxaVRwazZWd3pKWFF0VmxYRWFoV19sM3dsdUtteVlyZ3NpX1Jn?oc=5",
+    "feed": "News - China",
+    "nid": "N07"
+   },
+   {
+    "title": "“The stock market correction has already begun”: South Korea and Taiwan face the biggest blow if the AI bubble bursts; preemptive action urgently needed to avert a financial crisis - economy.ac",
+    "summary": "",
+    "source": "economy.ac",
+    "date": "2026-12-29",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5SV0xKRWQyd3I4Uk5kT1Z5MUI3d0ZkZTF5YVN4M091TGlQU0FDSkN3eW9NVVZYMnVpYmhIOU1uOGFINjNYcUZfLUtwZzZMNk9IQkxvWUxhOA?oc=5",
+    "feed": "News - Taiwan and Korea",
+    "nid": "N09"
+   },
+   {
+    "title": "Tech Lifts Emerging Market Stocks as Dollar Haven Bid Fades - Bloomberg.com",
+    "summary": "",
+    "source": "Bloomberg.com",
+    "date": "2026-12-29",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdk41UDFfalA3SnFNMlkzWVNibXN4OUVoTTNrRVdKYldaYnFaVmt4bEFMaWYxYUxXNF9nZ3ZVMmdtVlVmWm8wb280UDhKSlJJTFhxX29jRGxRZldtSWp2WHZWT3JiRDQ0QmxncW5UQjFaZnFFMy1KX01vOWlFRjdmb1BrZC1hMDlDcUJpQnhSUVhURy1TWGhtNUFpamJ4Q1Jib2NxdHBwQzhmNkFSaEdr?oc=5",
+    "feed": "News - emerging markets",
+    "nid": "N12"
+   },
+   {
+    "title": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
+    "summary": "",
+    "source": "Reuters",
+    "date": "2026-12-24",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+    "feed": "News - trade and tariffs",
+    "nid": "N13"
+   },
+   {
+    "title": "Small-Cap Value ETFs Beat the Market in 2026. Can They Keep Winning in 2027? - 24/7 Wall St.",
+    "summary": "",
+    "source": "24/7 Wall St.",
+    "date": "2026-12-30",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRWNkSFd1OHZkc3Z3d0h3Ti1xWThBMkVSSFUxajZBaUtTVlh2LXl0dmF2ajBTQzM2UmkwTzR6eTgyTW5seXAzRU55a0hkdTB1RWxXOGJkakNxNGJ6NTJqMTBmMzMwVDZfeFYtdWRCdHNwLVhxMUZqZjRuQUhsaGtlbDNvWUtYVERwZ0Z5NVcyaXdPNUhKT1N6WHZlNUtsY3RVWnhIUlJhS2dRYmg1dUgxNHpzZ0xwZDgzSERqNEZZMA?",
+    "feed": "News - style rotation",
+    "nid": "N17"
+   },
+   {
+    "title": "China to Speed Fiscal Spending in 2027 - Briefs Finance",
+    "summary": "China to Speed Fiscal Spending in 2027    Briefs Finance",
+    "source": "Briefs Finance",
+    "date": "2026-12-26",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMmJpd0dvcXpJVnRyZjlVTmU3eXE2d0w5MElDYjlUamVKYmEyVGt6ZEpDVkhQWWdNbUpVLW1GQkxMbHlfOVZpNk92NGRycG1LSmZRZUd6RVExMmVVYUxfeW1UNlEtQktLb0RyYXZvcjFPc3dNcGJaNnZ1RGlJUDd1cHcwbWR2NnU1RVpVU3M3cC1nQQ?oc=5",
+    "feed": "News - China",
+    "nid": "N23"
+   },
+   {
+    "title": "Asian chip stocks slide as Trump lets sweeping U.S. export-control bill become law without his signature - Fortune",
+    "summary": "",
+    "source": "Fortune",
+    "date": "2026-12-28",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMTFmeFRxeVd1V01yU3NFbFFBQ2FQREgzeTlvOEtSbnRWUEFKdm5xTDg3R0FMYkRLZ0lnMEVkeHU4WmV1dVc0WjBCT2R6VDhDc0hMMTZEaURfTjNCYk1FeW1qaGJUcHVWbU9YQXlaN1RXS2U5cnBfZ19QY3lIRE5QaWg3ZTUteTMx?oc=5",
+    "feed": "News - Taiwan and Korea",
+    "nid": "N25"
+   },
+   {
+    "title": "World stocks under pressure, dollar gains after US strike on Cuba - Reuters",
+    "summary": "",
+    "source": "Reuters",
+    "date": "2026-12-28",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
+    "feed": "News - emerging markets",
+    "nid": "N28"
+   },
+   {
+    "title": "Stocks Pressured by Chipmaker Weakness and Rising Bond Yields - Nasdaq",
+    "summary": "",
+    "source": "Nasdaq",
+    "date": "2026-12-30",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2JqU0g2Nnl4aFlEVjFQUWRSbng1TWROR3dnRDd3NWNVYWJPMVZGbVpBekdNeTNiSVJzNEFjQloybWJ2OTVhc2NlUlV2SFE4UWwwX1BnNGdLVVpxekNoVzJmV3NpUGlZSEM5UmZwQzdBa0JpNEctbWcydW56bUF5YWhlc1pHdlVDZmxZcThnOERhckg0?oc=5",
+    "feed": "News - global rates and bonds",
+    "nid": "N32"
+   },
+   {
+    "title": "Asia stocks rebound as investors shrug off U.S. strikes on Cuba, chip curbs - Yahoo Finance",
+    "summary": "",
+    "source": "Yahoo Finance",
+    "date": "2026-12-29",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYnBaNzdqekR5RG9ObkNBZzZiclF6TVZnYmtlVGxRalJkMGdlbEMwMDRKclNLWDk3eHV2VGs3OHhFZW84MGR1bm4tTnVWTmdKSUJRV0Q0R0ZPdmlYVk5fbi1acWJLQWV4YTA4ZXYwLVRtTHVVQmt4Wm0wd2dHeHdBSUZjSllIN0dndk83Z3JKamJORVRWT0tMampoSmlVRmdWZkQwNFBFeXZDY00?oc=5",
+    "feed": "News - Taiwan and Korea",
+    "nid": "N41"
+   },
+   {
+    "title": "Why Borrowing Is More Expensive Around The World Heading Into 2027 - Forbes Middle East",
+    "summary": "",
+    "source": "Forbes Middle East",
+    "date": "2026-12-30",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOWcwTDZhVkxqQ3JIbDhJdVRPQ3J1S253UkdjalpHVmRNeUIzMnVOZ3FMblZVQ2NKWElxOFM1SFdGTkR4MXNlbnl5QWpfSUx1bERGWHdRUjBrRlZwWFpqaEFzM2E4OGdWUU1aQUl6V3lwN0YyU3hCMGkyTERiSHlfUlNPQTZXU2ViXy10NldPQXdIQ1ZsbXk3Q1RiMnZ1ZkhmUG5Nb2dZUEN5WFk2QlR4QTd6bTI5QnN5YmEwZ2VXaw?",
+    "feed": "News - global rates and bonds",
+    "nid": "N48"
+   },
+   {
+    "title": "Why Institutional Money Is Rotating Into European Value Stocks Like Santander and TotalEnergies - Yahoo Finance",
+    "summary": "",
+    "source": "Yahoo Finance",
+    "date": "2026-12-28",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTTFyNXQ1YUpGUUlzdTExcDBiYnEycXZpTjJMLWRUOGhFSWJzc084UmlrZW9QWFZUSGZJUi1tSEllNVpHNmxkaDhXdU94LTZkX3VyMkxGUGVLUWdNemJESEgwalVNNzMxcTBwSng1X3NjY3pyNWZTczN2dkdFZDB1VFViT3VyMzJ2SXZsV1VPUFNoM1Vib3M0TEtOU0pNQ21UVHZHTHZ3MVNvdw?oc=5",
+    "feed": "News - style rotation",
+    "nid": "N49"
+   },
+   {
+    "title": "China’s central bank flags bond-market risks after yields slide - The Business Times",
+    "summary": "",
+    "source": "The Business Times",
+    "date": "2026-12-26",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVUI1M1BZLVVETFQyZlhObFJEcnFiX213a3VvSkwwQzZlNTVWaUJmX1ZJSWRGOHFzY2gzblVyYVRlbEtSeWJkYzBtMzlsc1B5ZGRtYk9rRFpzdnJUckxTNG9FVHR0aVllQ0dwVWQwLVpYaFVCckc1SkRvRXJBYXBPYndybm1jRnZUSW9sV3ZzalpFRVVHUlZFUzRYYi1TTGJ2Q0p5QndIMDZ6RGRQN3c?oc=5",
+    "feed": "News - global rates and bonds",
+    "nid": "N64"
+   }
+  ]
+ }
+}

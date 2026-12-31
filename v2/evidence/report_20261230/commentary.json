@@ -1,0 +1,36 @@
+{
+ "source": {
+  "en": "ai:claude-sonnet:attempt1",
+  "nl": "ai:claude-sonnet:attempt1"
+ },
+ "problems": {
+  "en": [],
+  "nl": []
+ },
+ "en": {
+  "headline": "The portfolio is up 2.41% since the start, behind its benchmark's 3.57%.",
+  "what_happened": "This week the portfolio gained 1.23%, against 1.63% for the benchmark, 100% Vanguard FTSE All-World (VWCE). Since the start it is up 2.41%, against 3.57%, a difference of 1.15 points.",
+  "why": "iShares MSCI India (QDV5), 8.0% at the start, returned -2.19% and cost 0.49 points. Xtrackers FTSE 100 (XDUK), 8.0% at the start, returned -0.14% and cost 0.29 points. This week India again weighed most, at 0.26 points.",
+  "what_we_do": "The rules made no trades and deferred no changes this week. World shares are in an upward trend and market breadth is 73.9%, above the 40% threshold. In this supportive setting the rules provide for five smaller positions alongside the core fund, which the portfolio holds.",
+  "trades": [],
+  "markets": "Over the week, world shares rose 1.63%, the US S&P 500 1.78%, Europe 0.82%, the Netherlands 1.22%, Japan 1.61% and emerging markets 0.79%. The European Central Bank deposit rate is 2.75%, against 2.5% a month earlier. Euro area inflation was 3.7% in the November 2026 reading.",
+  "watch": [
+   "Xtrackers Switzerland (XSMI) has the lowest score among the ranked holdings, at 55, ranking 11th.",
+   "iShares World Quality Factor (IS3Q), not held, scores 73; the replacement margin is 25 points.",
+   "iShares MSCI India ranks 6th with an upward trend, despite being the largest drag since the start."
+  ]
+ },
+ "nl": {
+  "headline": "Sinds de start steeg de portefeuille 2,41%, minder dan de benchmark.",
+  "what_happened": "Deze week steeg de portefeuille 1,23%, tegen 1,63% voor de benchmark. Sinds de start op 9 december 2026 is dat 2,41% tegen 3,57%, een verschil van -1,15 procentpunt.",
+  "why": "iShares MSCI India (startgewicht 8,0%) daalde sinds de start 2,19% en droeg -0,49 procentpunt bij aan het verschil. Xtrackers FTSE 100 (startgewicht 8,0%) daalde 0,14% en droeg -0,29 procentpunt bij.",
+  "what_we_do": "Deze week zijn er geen transacties en geen uitgestelde wijzigingen. De regels staan in de gunstige marktstand: de wereldwijde aandelentrend is omhoog en de marktbreedte is 73,9%, boven de drempel van 40%. Daarbij horen vijf aanvullende posities naast de kernpositie.",
+  "trades": [],
+  "markets": "Deze week stegen wereldaandelen 1,63%, de S&P 500 1,78%, Europa 0,82%, de AEX 1,22%, Japan 1,61% en opkomende markten 0,79%. De ECB-depositorente staat op 2,75%, de Amerikaanse beleidsrente (effectief) op 4,14%. De inflatie in de eurozone was in november 3,7%.",
+  "watch": [
+   "Xtrackers Switzerland (XSMI) staat op rang 11, met score 55.",
+   "iShares World Quality Factor (IS3Q), niet in portefeuille, heeft score 73; vervanging vraagt 25 punten voorsprong.",
+   "iShares MSCI India (QDV5) daalde deze week 1,64%; de trend is nog omhoog."
+  ]
+ }
+}
